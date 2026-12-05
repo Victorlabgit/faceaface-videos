@@ -51,3 +51,7 @@ Icônes disponibles : hourglass, euro, passport, bank, chart, clock, shield, che
 ### Légende type
 
 `<Thème> : <Candidat A> ou <Candidat B> ? Les programmes comparés en 90 s. Sources : <médias>, <date>. #presidentielle2027 #politique #<theme>`
+
+## Miniature TikTok
+
+La 1re image des vidéos est noire. Dans Buffer, toujours régler `thumbnailOffset: 3000` (ms), l'écran où l'on voit les deux noms avec le VS et les pions.
