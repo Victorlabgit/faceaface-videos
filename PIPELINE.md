@@ -55,3 +55,14 @@ Icônes disponibles : hourglass, euro, passport, bank, chart, clock, shield, che
 ## Miniature TikTok
 
 TikTok ignore le réglage de miniature de Buffer et prend une image vers 1 s. render2.py fige donc les 1,5 premières secondes sur l'écran complet « noms + VS » (seek à 1,5 s). Dans Buffer, laisser `thumbnailOffset: 0`.
+
+## Formats depuis le 6/12/2026
+
+**TikTok est en pause** (décision de l'utilisateur le 6/12). Les publications se font sur la chaîne **YouTube Shorts « FaceàFace »** (Buffer 6b15ac795ead0a865d3663df), 3 par jour à 12 h, 17 h et 21 h.
+
+Toutes les vidéos durent **au moins 1 min 01** (61,6 s) et l'image 0 montre déjà l'accroche complète (miniature).
+
+1. **Solo « Si X gagne en 2027, voilà ce qui change pour toi »** : `tools/solo.html`, `tools/gen_solo.py`, `tools/render_solo.py`, une config par candidat dans `tools/solo/<nom>.json` (5 mesures en « tu », avec un chiffre chacune, la dernière annoncée par « Et attends la dernière mesure, celle-là te concerne directement », une carte « comment il/elle paie », puis « Team X ou team contre ? »). Lancer : `DUELS=solo/x.json python3 gen_solo.py <id> && DUELS=solo/x.json python3 render_solo.py <id>`.
+2. **Duel accéléré** : `tools/template_v2.html`, `tools/gen_v2.py`, `tools/render_v2.py`, configs dans `tools/v2.json` (champs `hq` = question affichée en haut, `hook2` = 2 phrases d'accroche centrées sur « toi », par exemple « Ta retraite, à quel âge ? Ça dépend de qui gagne : X ou Y. » + « Attends le dernier point, il te concerne directement. »). Pas d'écran « Qui sont-ils ? ». Voix +22 %.
+
+Les vidéos sont dans `videos/solo/` et `videos/v2/`.
