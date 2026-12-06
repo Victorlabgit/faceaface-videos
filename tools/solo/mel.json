@@ -1,0 +1,101 @@
+[
+ {
+  "id": "solo-melenchon",
+  "file": "Si Melenchon gagne en 2027",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Source : L'Essentiel de l'Éco, 28/11/2026, d'après le programme L'Avenir en commun",
+  "hook": [
+   "Si Mélenchon gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "num": 1700,
+    "suf": " €",
+    "sub": "net par mois au SMIC, contre 1 502 € aujourd'hui",
+    "s": [
+     "Ton salaire.",
+     "Au SMIC : mille-sept-cents euros net par mois, contre mille-cinq-cents aujourd'hui.",
+     "La hausse, c'est l'employeur qui la paie."
+    ]
+   },
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "num": 62,
+    "suf": " ans",
+    "sub": "tout de suite. 60 ans après 40 ans de cotisation : plus tard, sans date",
+    "s": [
+     "Ta retraite.",
+     "Retour à soixante-deux ans, tout de suite.",
+     "Soixante ans après quarante annuités : plus tard, sans date."
+    ]
+   },
+   {
+    "title": "TON PLEIN",
+    "icon": "pump",
+    "num": 1.7,
+    "dec": 2,
+    "suf": " €",
+    "sub": "le litre de gazole, fixé par décret (2,12 € aujourd'hui)",
+    "s": [
+     "Ton plein.",
+     "Le gazole bloqué à un euro soixante-dix le litre, contre deux euros douze.",
+     "Vingt et un euros de moins par plein."
+    ]
+   },
+   {
+    "title": "TES IMPÔTS",
+    "icon": "bank",
+    "num": 14,
+    "suf": " tranches",
+    "sub": "au lieu de 5 : moins d'impôt sous 4 000 € net par mois, plus au-dessus",
+    "s": [
+     "Tes impôts.",
+     "Quatorze tranches au lieu de cinq.",
+     "Moins d'impôt sous quatre-mille euros net par mois, plus au-dessus."
+    ]
+   },
+   {
+    "title": "TON LOYER",
+    "icon": "house",
+    "txt": "GELÉ",
+    "sub": "partout en France, et en baisse dans les grandes villes",
+    "s": [
+     "Et la dernière : ton loyer.",
+     "Gelé partout en France,",
+     "et en baisse dans les grandes villes."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "num": 106,
+   "suf": " Md€",
+   "sub": "de recettes nouvelles promises. Des économistes, dont l'OFCE, les jugent surestimées.",
+   "s": [
+    "Pour payer, LFI promet cent-six milliards de recettes.",
+    "Des économistes, dont l'OFCE, jugent ce chiffre surestimé."
+   ]
+  },
+  "outro": {
+   "team": "Team LFI ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Attal",
+    "Lisnard"
+   ],
+   "s": [
+    "Team LFI ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

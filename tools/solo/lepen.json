@@ -1,0 +1,23 @@
+[{
+ "id": "solo-lepen",
+ "file": "Si Le Pen gagne en 2027",
+ "C": {"name": "Marine Le Pen", "short": "LE PEN", "ini": "MLP", "party": "Rassemblement national"},
+ "source": "Sources : Public Sénat (6/10 et 17/11/2026), LCP (6/10/2026)",
+ "hook": ["Si Marine Le Pen gagne en 2027, voilà ce qui change pour toi.", "Et attends la dernière mesure, celle-là te concerne directement."],
+ "mesures": [
+  {"title": "TA RETRAITE", "icon": "hourglass", "txt": "60 à 62 ans", "sub": "selon l'âge où tu as commencé à travailler",
+   "s": ["Ta retraite.", "Départ entre soixante et soixante-deux ans, selon l'âge où tu as commencé à travailler.", "Mais il faudrait au moins un mi-temps pour valider un trimestre."]},
+  {"title": "TES IMPÔTS", "icon": "bank", "num": 0, "suf": " €", "sub": "d'impôt sur le revenu avant 30 ans, jusqu'à 4 fois le SMIC",
+   "s": ["Tes impôts.", "Si tu as moins de trente ans : zéro impôt sur le revenu, jusqu'à quatre fois le SMIC.", "Coût annoncé : deux milliards par an."]},
+  {"title": "TON PERMIS", "icon": "car", "txt": "GRATUIT", "sub": "demandé l'année de tes 18 ans, avec un casier judiciaire vierge",
+   "s": ["Ton permis.", "Gratuit, si tu le demandes l'année de tes dix-huit ans,", "et avec un casier judiciaire vierge."]},
+  {"title": "TES ENFANTS", "icon": "family", "txt": "1 PART", "sub": "fiscale entière dès le 2e enfant, au lieu d'une demi-part",
+   "s": ["Tes enfants.", "Une part fiscale entière dès le deuxième enfant, au lieu d'une demi-part.", "Coût estimé : trois milliards et demi."]},
+  {"title": "TA RETRAITE DEMAIN", "icon": "chart", "num": 900, "suf": " Md€", "sub": "visés pour un fonds par capitalisation, obligatoire si tu as 52 ans ou moins",
+   "s": ["Et la dernière : ta retraite de demain.", "Un étage par capitalisation, obligatoire si tu as cinquante-deux ans ou moins,", "avec un fonds visé de près de neuf-cents milliards en une génération."]}
+ ],
+ "proof": {"title": "CE QUI RESTE À PROUVER", "num": 140, "suf": " Md€", "sub": "d'économies promises d'ici 2032. Le mécanisme de la capitalisation n'est pas encore détaillé.",
+   "s": ["Pour payer, le RN promet cent-quarante milliards d'économies d'ici 2032, dont un cinquième sur l'immigration.", "Mais le fonctionnement de la capitalisation n'est pas encore détaillé."]},
+ "outro": {"team": "Team RN ou team contre ?", "next": ["Attal", "Philippe", "Retailleau"],
+   "s": ["Team RN ou team contre ? Dis-le en commentaire.", "Le prochain, tu veux qui ?"]}
+}]
