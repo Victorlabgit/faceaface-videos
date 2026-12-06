@@ -38,8 +38,8 @@ with sync_playwright() as p:
         n = int(TL["total"]*FPS); vid = os.path.join(OUT, "v.mp4")
         ff = subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","image2pipe","-framerate",str(FPS),"-c:v","mjpeg","-i","-",
                                "-c:v","libx264","-preset","veryfast","-crf","18","-pix_fmt","yuv420p",vid], stdin=subprocess.PIPE)
-        for f in range(n):  # image 0 = ecran noms+VS (miniature TikTok)
-            pg.evaluate(f"seek({(f/FPS) if f else 3.0})"); ff.stdin.write(pg.screenshot(type="jpeg", quality=94))
+        for f in range(n):  # 1,5 premieres s = ecran noms+VS fixe (miniature TikTok)
+            pg.evaluate(f"seek({max(f/FPS, 1.5)})"); ff.stdin.write(pg.screenshot(type="jpeg", quality=94))
         ff.stdin.close(); ff.wait()
     b.close()
 if not only:
