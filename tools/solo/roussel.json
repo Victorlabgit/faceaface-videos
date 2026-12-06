@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-roussel",
+  "file": "Si Roussel gagne en 2027",
+  "C": {
+   "name": "Fabien Roussel",
+   "short": "ROUSSEL",
+   "ini": "FR",
+   "party": "Parti communiste"
+  },
+  "source": "Sources : SeLoger (28/09/2026), Acteurs publics (25/11/2026)",
+  "hook": [
+   "Si Fabien Roussel gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA FACTURE",
+    "icon": "pump",
+    "sub": "de TVA sur l'énergie au lieu de 20 %",
+    "s": [
+     "Ta facture d'énergie.",
+     "La TVA passerait de vingt à cinq virgule cinq pour cent."
+    ],
+    "num": 5.5,
+    "suf": " %",
+    "dec": 1
+   },
+   {
+    "title": "TON LOYER",
+    "icon": "house",
+    "sub": "de tes revenus maximum pour le loyer, avec encadrement partout",
+    "s": [
+     "Ton loyer.",
+     "Encadré dans toutes les communes,",
+     "avec un objectif : jamais plus de vingt pour cent de tes revenus."
+    ],
+    "num": 20,
+    "suf": " %"
+   },
+   {
+    "title": "TON LOGEMENT",
+    "icon": "house",
+    "sub": "logements sociaux par an, dont 60 000 très sociaux",
+    "s": [
+     "Ton logement.",
+     "Deux-cent-mille logements sociaux construits chaque année."
+    ],
+    "num": 200000,
+    "suf": ""
+   },
+   {
+    "title": "TES ÉTUDES",
+    "icon": "school",
+    "sub": "places en résidence Crous en cinq ans, contre 175 000",
+    "s": [
+     "Tes études.",
+     "Cinq-cent-vingt-cinq-mille places en résidence Crous en cinq ans,",
+     "trois fois plus qu'aujourd'hui."
+    ],
+    "num": 525000,
+    "suf": ""
+   },
+   {
+    "title": "TON CHAUFFAGE",
+    "icon": "leaf",
+    "sub": "passoires thermiques rénovées pour 10 Md€",
+    "s": [
+     "Et la dernière : ton chauffage.",
+     "Sept-cent-mille passoires thermiques rénovées, pour dix milliards d'euros."
+    ],
+    "num": 700000,
+    "suf": ""
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "programme complet pas encore publié",
+   "s": [
+    "Et le financement ?",
+    "Son programme complet n'est pas encore publié."
+   ],
+   "txt": "PAS ENCORE CHIFFRÉ"
+  },
+  "outro": {
+   "team": "Team Roussel ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Glucksmann",
+    "Tondelier"
+   ],
+   "s": [
+    "Team Roussel ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

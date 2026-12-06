@@ -1,0 +1,97 @@
+[
+ {
+  "id": "solo-retailleau",
+  "file": "Si Retailleau gagne en 2027",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Sources : Public Sénat (30/09, 12/10 et 16/11/2026)",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "sub": "minimum, avec 7 % de décote par an avant 65 ans",
+    "s": [
+     "Ta retraite.",
+     "Soixante-trois ans minimum,",
+     "avec sept pour cent de décote par année avant soixante-cinq ans."
+    ],
+    "num": 63,
+    "suf": " ans"
+   },
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "sub": "exonérées : 21 Md€ rendus aux ménages",
+    "s": [
+     "Ton salaire.",
+     "Tes heures sup exonérées de cotisations :",
+     "vingt et un milliards rendus aux ménages."
+    ],
+    "txt": "HEURES SUP"
+   },
+   {
+    "title": "TES AIDES",
+    "icon": "family",
+    "sub": "du SMIC au maximum pour le cumul des aides sociales",
+    "s": [
+     "Tes aides.",
+     "Le cumul des aides sociales plafonné à soixante-dix pour cent du SMIC."
+    ],
+    "num": 70,
+    "suf": " %"
+   },
+   {
+    "title": "TA FACTURE",
+    "icon": "pump",
+    "sub": "promis sur le prix de l'électricité, nucléaire en priorité",
+    "s": [
+     "Ta facture.",
+     "Moins dix pour cent sur le prix de l'électricité,",
+     "avec le nucléaire en priorité."
+    ],
+    "num": -10,
+    "suf": " %"
+   },
+   {
+    "title": "TA RETRAITE DEMAIN",
+    "icon": "chart",
+    "sub": "des retraites des nouveaux entrants par capitalisation",
+    "s": [
+     "Et la dernière : ta retraite de demain.",
+     "Si tu commences à travailler, vingt-cinq à trente pour cent de ta retraite viendraient de la capitalisation."
+    ],
+    "txt": "25 À 30 %"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "d'économies sur cinq ans, et 400 000 départs à la retraite non remplacés",
+   "s": [
+    "Pour payer, il promet cent-quatre-vingt-dix-sept milliards d'économies sur cinq ans,",
+    "et quatre-cent-mille départs de fonctionnaires non remplacés."
+   ],
+   "num": 197,
+   "suf": " Md€"
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Lisnard",
+    "Zemmour",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

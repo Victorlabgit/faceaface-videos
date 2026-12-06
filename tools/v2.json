@@ -1,0 +1,3660 @@
+[
+ {
+  "id": "lepen-melenchon",
+  "file": "Le Pen vs Melenchon - programmes 2027",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "hook": "Le Pen ou Mélenchon : le duel de second tour que dessinent les sondages. On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Jean-Luc Mélenchon, candidat de La France insoumise."
+  ],
+  "themes": [
+   {
+    "title": "Les retraites",
+    "chip": "Retraites",
+    "icon": "hourglass",
+    "s": [
+     "Les retraites.",
+     "Le Pen revient à soixante-deux ans, et soixante ans pour les carrières longues.",
+     "Mélenchon revient à soixante-deux ans, puis vise soixante ans à taux plein.",
+     "Point commun : tous les deux abrogent la réforme de 2023."
+    ],
+    "L": {
+     "num": 62,
+     "suf": " ans",
+     "sub": "60 ans pour les carrières<br>commencées avant 20 ans"
+    },
+    "R": {
+     "txt": "62 → 60 ans",
+     "sub": "60 ans à taux plein<br>après 40 annuités"
+    },
+    "banner": {
+     "txt": "Point commun : abroger la réforme de 2023",
+     "si": 3,
+     "dt": 0
+    }
+   },
+   {
+    "title": "Le pouvoir d'achat",
+    "chip": "Pouvoir d'achat",
+    "icon": "euro",
+    "s": [
+     "Le pouvoir d'achat.",
+     "Le Pen baisse la TVA à cinq virgule cinq pour cent sur le gaz, l'électricité et le fioul.",
+     "Mélenchon porte le Smic à mille sept cents euros nets, et veut bloquer les prix."
+    ],
+    "L": {
+     "num": 5.5,
+     "dec": 1,
+     "suf": " %",
+     "sub": "de TVA sur gaz, électricité,<br>fioul (au lieu de 20 %)"
+    },
+    "R": {
+     "num": 1700,
+     "suf": " €",
+     "sub": "de Smic net par mois<br>+ blocage des prix"
+    }
+   },
+   {
+    "title": "L'immigration",
+    "chip": "Immigration",
+    "icon": "passport",
+    "s": [
+     "L'immigration.",
+     "Le Pen veut un référendum, et la priorité nationale pour le logement social.",
+     "Mélenchon veut régulariser les travailleurs sans papiers, les étudiants et les parents d'enfants scolarisés."
+    ],
+    "L": {
+     "txt": "Référendum",
+     "sub": "+ priorité nationale<br>pour le logement social"
+    },
+    "R": {
+     "txt": "Régularisation",
+     "sub": "travailleurs sans papiers, étudiants,<br>parents d'enfants scolarisés"
+    }
+   },
+   {
+    "title": "Les impôts",
+    "chip": "Impôts",
+    "icon": "bank",
+    "s": [
+     "Les impôts.",
+     "Le Pen vise cent quarante milliards d'économies d'ici 2032, et trente milliards de baisses d'impôts.",
+     "Mélenchon rétablit l'ISF avec un volet climatique, et taxe les patrimoines de plus de cent millions."
+    ],
+    "L": {
+     "num": 140,
+     "suf": " Md€",
+     "sub": "d'économies d'ici 2032<br>+ 30 Md€ de baisses d'impôts"
+    },
+    "R": {
+     "txt": "ISF climatique",
+     "sub": "+ impôt plancher sur les<br>patrimoines de plus de 100 M€"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, priorité nationale et baisse des taxes sur l'énergie.",
+    "Mélenchon, Smic à mille sept cents euros et taxation des plus riches."
+   ],
+   "L": {
+    "txt": "Priorité nationale",
+    "sub": "et TVA réduite sur l'énergie"
+   },
+   "R": {
+    "txt": "Smic à 1 700 €",
+    "sub": "et taxation des plus riches"
+   }
+  },
+  "hq": "CE QUI CHANGE POUR TOI",
+  "hook2": [
+   "Retraite, salaire, impôts : ce qui change pour toi selon qui gagne, Le Pen ou Mélenchon.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "philippe-lisnard",
+  "file": "Philippe vs Lisnard - programmes 2027",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "hook": "Philippe ou Lisnard : deux maires candidats pour 2027. On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Édouard Philippe, maire du Havre, candidat d'Horizons.",
+   "David Lisnard, maire de Cannes, candidat de Nouvelle Énergie."
+  ],
+  "themes": [
+   {
+    "title": "Les retraites",
+    "chip": "Retraites",
+    "icon": "hourglass",
+    "s": [
+     "Les retraites.",
+     "Philippe repousse l'âge à soixante-cinq ans, avec quarante-cinq ans de cotisation.",
+     "Lisnard garde la réforme de 2023, sans nouvel âge légal.",
+     "Point commun : tous les deux veulent une dose de capitalisation."
+    ],
+    "L": {
+     "num": 65,
+     "suf": " ans",
+     "sub": "avec 45 ans<br>de cotisation"
+    },
+    "R": {
+     "txt": "Réforme 2023",
+     "sub": "conservée,<br>pas de nouvel âge légal"
+    },
+    "banner": {
+     "txt": "Point commun : une dose de capitalisation",
+     "si": 3,
+     "dt": 0
+    }
+   },
+   {
+    "title": "Le pouvoir d'achat",
+    "chip": "Pouvoir d'achat",
+    "icon": "euro",
+    "s": [
+     "Le pouvoir d'achat.",
+     "Philippe revient sur les trente-cinq heures, avec des heures supplémentaires défiscalisées.",
+     "Lisnard baisse les cotisations : environ deux cents euros nets de plus par mois."
+    ],
+    "L": {
+     "txt": "Fin des 35 h",
+     "sub": "heures supplémentaires<br>défiscalisées"
+    },
+    "R": {
+     "pre": "+",
+     "num": 200,
+     "suf": " €",
+     "sub": "nets par mois, via la<br>baisse des cotisations"
+    }
+   },
+   {
+    "title": "L'immigration",
+    "chip": "Immigration",
+    "icon": "passport",
+    "s": [
+     "L'immigration.",
+     "Philippe divise par deux les titres de séjour, et gèle le regroupement familial.",
+     "Lisnard limite l'AME aux urgences, et veut un référendum sur les règles européennes d'asile."
+    ],
+    "L": {
+     "txt": "Titres ÷ 2",
+     "sub": "+ moratoire sur le<br>regroupement familial"
+    },
+    "R": {
+     "txt": "AME → urgences",
+     "sub": "+ référendum sur les règles<br>européennes d'asile"
+    }
+   },
+   {
+    "title": "L'État",
+    "chip": "Dépense publique",
+    "icon": "chart",
+    "s": [
+     "La dépense publique.",
+     "Philippe supprime deux cent cinquante mille postes de fonctionnaires sur le quinquennat.",
+     "Lisnard vise quatre-vingts milliards d'économies dès la première année."
+    ],
+    "L": {
+     "pre": "−",
+     "num": 250000,
+     "suf": "",
+     "sub": "postes de fonctionnaires<br>sur le quinquennat"
+    },
+    "R": {
+     "num": 80,
+     "suf": " Md€",
+     "sub": "d'économies dès l'an 1,<br>puis 200 Md€ par an"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, retraite à soixante-cinq ans et fin des trente-cinq heures.",
+    "Lisnard, moins de dépense publique pour plus de salaire net."
+   ],
+   "L": {
+    "txt": "65 ans, fin des 35 h",
+    "sub": "et 250 000 postes en moins"
+   },
+   "R": {
+    "txt": "Plus de salaire net",
+    "sub": "grâce à moins de dépense publique"
+   }
+  },
+  "hq": "CE QUI CHANGE POUR TOI",
+  "hook2": [
+   "Retraite, salaire, impôts : ce qui change pour toi selon qui gagne, Philippe ou Lisnard.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "glucksmann-melenchon",
+  "file": "Glucksmann vs Melenchon - programmes 2027",
+  "L": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "R": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "hook": "Glucksmann ou Mélenchon : deux visions de la gauche pour 2027. On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Raphaël Glucksmann, candidat de Place publique et du Parti socialiste.",
+   "Jean-Luc Mélenchon, candidat de La France insoumise."
+  ],
+  "themes": [
+   {
+    "title": "Les retraites",
+    "chip": "Retraites",
+    "icon": "hourglass",
+    "s": [
+     "Les retraites : les deux abrogent la réforme de 2023.",
+     "Glucksmann ne promet pas les soixante ans : il veut tenir compte de la pénibilité.",
+     "Mélenchon revient à soixante-deux ans, puis vise soixante ans à taux plein."
+    ],
+    "L": {
+     "txt": "Selon la pénibilité",
+     "sub": "pas de retour général<br>à 60 ans"
+    },
+    "R": {
+     "txt": "62 → 60 ans",
+     "sub": "60 ans à taux plein<br>après 40 annuités"
+    },
+    "banner": {
+     "txt": "Point commun : abroger la réforme de 2023",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Les salaires",
+    "chip": "Salaires",
+    "icon": "euro",
+    "s": [
+     "Les salaires.",
+     "Glucksmann baisse la CSG sur les bas salaires, et taxe les plus gros héritages pour augmenter le net.",
+     "Mélenchon porte le Smic à mille sept cents euros nets."
+    ],
+    "L": {
+     "txt": "− CSG",
+     "sub": "sur les bas salaires<br>+ taxe sur les gros héritages"
+    },
+    "R": {
+     "num": 1700,
+     "suf": " €",
+     "sub": "de Smic net<br>par mois"
+    }
+   },
+   {
+    "title": "L'immigration",
+    "chip": "Immigration",
+    "icon": "passport",
+    "s": [
+     "L'immigration : les deux veulent régulariser les travailleurs sans papiers.",
+     "Glucksmann propose aussi une convention citoyenne, tirée au sort.",
+     "Mélenchon veut régulariser aussi les étudiants et les parents d'enfants scolarisés."
+    ],
+    "L": {
+     "txt": "Convention citoyenne",
+     "sub": "tirée au sort,<br>puis vote du Parlement"
+    },
+    "R": {
+     "txt": "Régularisation",
+     "sub": "+ étudiants et parents<br>d'enfants scolarisés"
+    },
+    "banner": {
+     "txt": "Point commun : régulariser les travailleurs",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Les grandes fortunes",
+    "chip": "Fiscalité",
+    "icon": "bank",
+    "s": [
+     "Les grandes fortunes.",
+     "Glucksmann veut une contribution exceptionnelle de cinq pour cent, pour financer deux cents milliards d'investissements.",
+     "Mélenchon crée un impôt plancher de deux pour cent par an, et rétablit l'ISF."
+    ],
+    "L": {
+     "num": 5,
+     "suf": " %",
+     "sub": "une fois, au-delà de 100 M€,<br>pour 200 Md€ d'investissements"
+    },
+    "R": {
+     "num": 2,
+     "suf": " %",
+     "sub": "par an au-delà de 100 M€<br>+ retour de l'ISF"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Glucksmann, République écologique et hausse du salaire net.",
+    "Mélenchon, Smic à mille sept cents euros et retraite à soixante ans."
+   ],
+   "L": {
+    "txt": "République écologique",
+    "sub": "et hausse du salaire net"
+   },
+   "R": {
+    "txt": "Smic à 1 700 €",
+    "sub": "et retraite à 60 ans"
+   }
+  },
+  "hq": "CE QUI CHANGE POUR TOI",
+  "hook2": [
+   "Retraite, salaire, impôts : ce qui change pour toi selon qui gagne, Glucksmann ou Mélenchon.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "retailleau-zemmour",
+  "file": "Retailleau vs Zemmour - programmes 2027",
+  "L": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Retailleau ou Zemmour : que proposent-ils pour 2027 ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Bruno Retailleau, candidat des Républicains.",
+   "Éric Zemmour, candidat de Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "Les retraites",
+    "chip": "Retraites",
+    "icon": "hourglass",
+    "s": [
+     "Les retraites.",
+     "Retailleau fixe un âge minimum de soixante-trois ans, avec une décote jusqu'à soixante-cinq ans.",
+     "Zemmour évoque soixante-quatre, voire soixante-cinq ans."
+    ],
+    "L": {
+     "num": 63,
+     "suf": " ans",
+     "sub": "minimum, avec décote<br>jusqu'à 65 ans"
+    },
+    "R": {
+     "txt": "64 – 65 ans",
+     "sub": "selon ses déclarations,<br>durée non précisée"
+    }
+   },
+   {
+    "title": "L'immigration",
+    "chip": "Immigration",
+    "icon": "passport",
+    "s": [
+     "L'immigration.",
+     "Retailleau veut supprimer le droit du sol, et réduire drastiquement le regroupement familial.",
+     "Zemmour veut une immigration négative, et l'expulsion des étrangers au chômage depuis un an."
+    ],
+    "L": {
+     "txt": "Fin du droit du sol",
+     "sub": "+ regroupement familial<br>réduit drastiquement"
+    },
+    "R": {
+     "txt": "Immigration négative",
+     "sub": "plus de départs que d'arrivées<br>+ expulsion des chômeurs étrangers"
+    }
+   },
+   {
+    "title": "Le travail",
+    "chip": "Travail",
+    "icon": "clock",
+    "s": [
+     "Le travail.",
+     "Retailleau exonère les heures supplémentaires de cotisations, et plafonne les aides sociales à soixante-dix pour cent du Smic.",
+     "Zemmour estime que le système punit le travail, et veut que les Français travaillent plus."
+    ],
+    "L": {
+     "txt": "Heures sup exonérées",
+     "sub": "+ aides sociales plafonnées<br>à 70 % du Smic"
+    },
+    "R": {
+     "txt": "Travailler plus",
+     "sub": "« le système punit<br>le travail »"
+    }
+   },
+   {
+    "title": "L'État",
+    "chip": "Dépense publique",
+    "icon": "chart",
+    "s": [
+     "La dépense publique.",
+     "Retailleau prévoit près de deux cents milliards d'économies, et quatre cent mille départs de fonctionnaires non remplacés.",
+     "Zemmour n'a pas encore chiffré son plan."
+    ],
+    "L": {
+     "num": 197,
+     "suf": " Md€",
+     "sub": "d'économies sur 5 ans<br>+ 400 000 départs non remplacés"
+    },
+    "R": {
+     "txt": "Pas encore chiffré",
+     "sub": "programme détaillé<br>attendu"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Retailleau, fin du droit du sol et près de deux cents milliards d'économies.",
+    "Zemmour, immigration négative et retraite plus tard."
+   ],
+   "L": {
+    "txt": "Fin du droit du sol",
+    "sub": "et 197 Md€ d'économies"
+   },
+   "R": {
+    "txt": "Immigration négative",
+    "sub": "et retraite à 64 – 65 ans"
+   }
+  },
+  "hq": "CE QUI CHANGE POUR TOI",
+  "hook2": [
+   "Retraite, salaire, impôts : ce qui change pour toi selon qui gagne, Retailleau ou Zemmour.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "attal-riner",
+  "file": "Attal vs Riner - programmes 2027",
+  "L": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "R": {
+   "name": "Teddy Riner",
+   "short": "RINER",
+   "ini": "TR",
+   "party": "Sans étiquette"
+  },
+  "hook": "Attal ou Riner : l'ancien Premier ministre face au judoka. On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Gabriel Attal, ancien Premier ministre, candidat de Renaissance.",
+   "Teddy Riner, quintuple champion olympique, qui se dit ni de droite, ni de gauche."
+  ],
+  "themes": [
+   {
+    "title": "Les retraites",
+    "chip": "Retraites",
+    "icon": "hourglass",
+    "s": [
+     "Les retraites.",
+     "Attal abandonne l'âge légal : tout passerait par la durée de cotisation.",
+     "Riner veut réformer le système, en gardant la répartition.",
+     "Point commun : aucun des deux n'exclut une part de capitalisation."
+    ],
+    "L": {
+     "txt": "Fin de l'âge légal",
+     "sub": "remplacé par la<br>durée de cotisation"
+    },
+    "R": {
+     "txt": "Réforme",
+     "sub": "répartition maintenue"
+    },
+    "banner": {
+     "txt": "Point commun : une part de capitalisation",
+     "si": 3,
+     "dt": 0
+    }
+   },
+   {
+    "title": "Les salaires",
+    "chip": "Salaires",
+    "icon": "euro",
+    "s": [
+     "Les salaires : les deux veulent rapprocher le net du brut.",
+     "Attal supprime la part salariale des cotisations vieillesse.",
+     "Riner veut alléger les charges, et sortir du cadre des trente-cinq heures."
+    ],
+    "L": {
+     "txt": "Droit au brut",
+     "sub": "fin de la part salariale<br>des cotisations vieillesse"
+    },
+    "R": {
+     "txt": "Moins de charges",
+     "sub": "+ sortir du cadre<br>des 35 heures"
+    },
+    "banner": {
+     "txt": "Point commun : rapprocher le net du brut",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Le budget",
+    "chip": "Budget",
+    "icon": "chart",
+    "s": [
+     "Le budget.",
+     "Attal veut jusqu'à cent cinquante milliards d'économies, sans hausse d'impôts, et cent mille postes de fonctionnaires en moins.",
+     "Riner veut dépenser moins, réinjecter mieux, et refuse les nouveaux impôts."
+    ],
+    "L": {
+     "txt": "120 – 150 Md€",
+     "sub": "d'économies sans hausse d'impôts<br>+ 100 000 postes en moins"
+    },
+    "R": {
+     "txt": "Dépenser moins",
+     "sub": "« réinjecter mieux »,<br>pas de nouveaux impôts"
+    }
+   },
+   {
+    "title": "La sécurité",
+    "chip": "Sécurité",
+    "icon": "shield",
+    "s": [
+     "La sécurité.",
+     "Attal résume sa ligne en une formule : tu casses, tu répares.",
+     "Riner veut rétablir l'autorité de l'État, et ne pas laisser la rue aux voyous."
+    ],
+    "L": {
+     "txt": "Tu casses, tu répares",
+     "sub": "sa formule sur<br>l'autorité"
+    },
+    "R": {
+     "txt": "Autorité de l'État",
+     "sub": "« ne pas laisser la rue<br>aux voyous »"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Attal mise sur l'école, les salaires, les frontières et l'IA.",
+    "Riner se veut rassembleur, et détaillera son programme plus tard."
+   ],
+   "L": {
+    "txt": "École, salaires, frontières, IA",
+    "sub": "ses quatre chantiers"
+   },
+   "R": {
+    "txt": "Ni droite, ni gauche",
+    "sub": "programme détaillé à venir"
+   }
+  },
+  "hq": "CE QUI CHANGE POUR TOI",
+  "hook2": [
+   "Retraite, salaire, impôts : ce qui change pour toi selon qui gagne, Attal ou Riner.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "01-retailleau-attal",
+  "file": "01 Retraites - Retailleau vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Retraites : Retailleau ou Attal ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Bruno Retailleau, candidat des Républicains.",
+   "Gabriel Attal, candidat de Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Retailleau fixe un âge minimum de soixante-trois ans.",
+     "Attal supprime l'âge légal : tout passerait par la durée de cotisation."
+    ],
+    "L": {
+     "num": 63,
+     "suf": " ans",
+     "sub": "âge minimum<br>de départ"
+    },
+    "R": {
+     "txt": "Fin de l'âge légal",
+     "sub": "remplacé par la<br>durée de cotisation"
+    }
+   },
+   {
+    "title": "Partir tôt ou tard",
+    "chip": "Partir tôt ou tard",
+    "icon": "clock",
+    "s": [
+     "Partir plus tôt ou plus tard.",
+     "Retailleau applique une décote de sept pour cent par an avant soixante-cinq ans.",
+     "Attal prévoit une décote pour un départ tôt, et une surcote pour un départ tard."
+    ],
+    "L": {
+     "num": 7,
+     "suf": " %",
+     "sub": "de décote par an<br>avant 65 ans"
+    },
+    "R": {
+     "txt": "Décote / surcote",
+     "sub": "selon l'âge<br>de départ choisi"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "euro",
+    "s": [
+     "La capitalisation : les deux en veulent.",
+     "Retailleau vise vingt-cinq à trente pour cent des retraites des nouveaux entrants.",
+     "Attal annonce un vrai pilier de capitalisation, encore à préciser."
+    ],
+    "L": {
+     "txt": "25 – 30 %",
+     "sub": "des retraites des<br>nouveaux entrants"
+    },
+    "R": {
+     "txt": "Un « vrai pilier »",
+     "sub": "modalités encore<br>à préciser"
+    },
+    "banner": {
+     "txt": "Point commun : une part de capitalisation",
+     "si": 0,
+     "dt": 1.0
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Retailleau, soixante-trois ans minimum et une part de capitalisation.",
+    "Attal, plus d'âge légal et un système fondé sur la durée de cotisation."
+   ],
+   "L": {
+    "txt": "63 ans minimum",
+    "sub": "+ 25 à 30 % de capitalisation"
+   },
+   "R": {
+    "txt": "Plus d'âge légal",
+    "sub": "place à la durée de cotisation"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Retailleau ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "02-philippe-glucksmann",
+  "file": "02 Retraites - Philippe vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "Retraites : Philippe ou Glucksmann ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Édouard Philippe, candidat d'Horizons.",
+   "Raphaël Glucksmann, candidat de Place publique et du Parti socialiste."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Philippe vise soixante-cinq ans, en moins de dix ans.",
+     "Glucksmann abroge la réforme de 2023, sans fixer d'âge."
+    ],
+    "L": {
+     "num": 65,
+     "suf": " ans",
+     "sub": "visés en moins<br>de dix ans"
+    },
+    "R": {
+     "txt": "Pas d'âge chiffré",
+     "sub": "abrogation de la<br>réforme de 2023"
+    }
+   },
+   {
+    "title": "La durée de travail",
+    "chip": "La durée de travail",
+    "icon": "clock",
+    "s": [
+     "La durée de travail.",
+     "Philippe porte la durée de cotisation à quarante-cinq ans.",
+     "Glucksmann veut faire partir plus tôt les carrières hachées et les métiers difficiles."
+    ],
+    "L": {
+     "num": 45,
+     "suf": " ans",
+     "sub": "de cotisation"
+    },
+    "R": {
+     "txt": "Selon la pénibilité",
+     "sub": "départ plus tôt pour les<br>métiers difficiles"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "euro",
+    "s": [
+     "La capitalisation.",
+     "Philippe crée un fonds obligatoire, et un plan d'épargne retraite abondé de cinq cents euros au premier emploi.",
+     "Glucksmann n'en fait pas mention dans ses propositions."
+    ],
+    "L": {
+     "txt": "Fonds obligatoire",
+     "sub": "+ épargne retraite abondée<br>de 500 € au 1er contrat"
+    },
+    "R": {
+     "txt": "Non mentionnée",
+     "sub": "dans ses propositions<br>publiées"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, soixante-cinq ans et quarante-cinq ans de cotisation.",
+    "Glucksmann, abrogation de la réforme de 2023 et départ selon la pénibilité."
+   ],
+   "L": {
+    "txt": "65 ans, 45 ans de cotisation",
+    "sub": "+ fonds de capitalisation"
+   },
+   "R": {
+    "txt": "Abrogation de 2023",
+    "sub": "départ selon la pénibilité"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Philippe ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "03-lepen-melenchon",
+  "file": "03 Retraites - Le Pen vs Melenchon",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "hook": "Retraites : Le Pen ou Mélenchon ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Jean-Luc Mélenchon, candidat de La France insoumise."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ : les deux reviennent à soixante-deux ans.",
+     "Le Pen y ajoute soixante ans pour ceux qui ont commencé avant vingt ans.",
+     "Mélenchon vise ensuite soixante ans pour tous, à taux plein."
+    ],
+    "L": {
+     "num": 62,
+     "suf": " ans",
+     "sub": "60 ans si carrière<br>commencée avant 20 ans"
+    },
+    "R": {
+     "txt": "62 → 60 ans",
+     "sub": "60 ans à taux plein<br>dans un second temps"
+    },
+    "banner": {
+     "txt": "Point commun : retour à 62 ans",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Les annuités",
+    "chip": "Les annuités",
+    "icon": "clock",
+    "s": [
+     "Les annuités.",
+     "Le Pen demande quarante-deux annuités, quarante pour les carrières longues.",
+     "Mélenchon demande quarante annuités pour partir à soixante ans à taux plein."
+    ],
+    "L": {
+     "num": 42,
+     "suf": " annuités",
+     "sub": "40 pour les<br>carrières longues"
+    },
+    "R": {
+     "num": 40,
+     "suf": " annuités",
+     "sub": "pour la retraite<br>à 60 ans"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "euro",
+    "s": [
+     "La capitalisation.",
+     "Le Pen crée une part de capitalisation obligatoire.",
+     "Mélenchon supprime les avantages fiscaux de la capitalisation."
+    ],
+    "L": {
+     "txt": "Part obligatoire",
+     "sub": "de capitalisation"
+    },
+    "R": {
+     "txt": "Avantages supprimés",
+     "sub": "pour l'épargne retraite<br>par capitalisation"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, soixante-deux ans et une part de capitalisation.",
+    "Mélenchon, soixante-deux puis soixante ans, sans capitalisation."
+   ],
+   "L": {
+    "txt": "62 ans",
+    "sub": "+ une part de capitalisation"
+   },
+   "R": {
+    "txt": "62 puis 60 ans",
+    "sub": "sans capitalisation"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Le Pen ou Mélenchon.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "04-lisnard-riner",
+  "file": "04 Retraites - Lisnard vs Riner",
+  "label": "POINT",
+  "L": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "R": {
+   "name": "Teddy Riner",
+   "short": "RINER",
+   "ini": "TR",
+   "party": "Sans étiquette"
+  },
+  "hook": "Retraites : Lisnard ou Riner ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "David Lisnard, candidat de Nouvelle Énergie.",
+   "Teddy Riner, candidat sans étiquette."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Lisnard garde la réforme de 2023, sans nouvel âge légal.",
+     "Riner veut réformer un système qu'il juge intenable, sans avoir chiffré d'âge."
+    ],
+    "L": {
+     "txt": "Réforme 2023",
+     "sub": "conservée, pas de<br>nouvel âge légal"
+    },
+    "R": {
+     "txt": "Pas encore chiffré",
+     "sub": "« le système actuel<br>ne tient pas »"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "euro",
+    "s": [
+     "La capitalisation : les deux ouvrent la porte.",
+     "Lisnard veut qu'environ un tiers des pensions vienne d'une capitalisation collective obligatoire.",
+     "Riner garde la répartition, sans exclure une part de capitalisation."
+    ],
+    "L": {
+     "txt": "≈ 1/3 des pensions",
+     "sub": "par capitalisation<br>collective obligatoire"
+    },
+    "R": {
+     "txt": "Répartition",
+     "sub": "+ une part de capitalisation<br>pas exclue"
+    },
+    "banner": {
+     "txt": "Point commun : une part de capitalisation",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Le financement",
+    "chip": "Le financement",
+    "icon": "bank",
+    "s": [
+     "Le financement.",
+     "Lisnard gèle la revalorisation des pensions au-dessus de deux mille euros par mois.",
+     "Riner n'a pas encore détaillé le financement de sa réforme."
+    ],
+    "L": {
+     "txt": "Pensions > 2 000 €",
+     "sub": "désindexées pour<br>financer la transition"
+    },
+    "R": {
+     "txt": "Pas encore chiffré",
+     "sub": "programme détaillé<br>annoncé plus tard"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Lisnard, réforme de 2023 conservée et un tiers de capitalisation.",
+    "Riner, une réforme annoncée, encore à détailler."
+   ],
+   "L": {
+    "txt": "Réforme 2023 + capitalisation",
+    "sub": "un tiers des pensions"
+   },
+   "R": {
+    "txt": "Réforme à détailler",
+    "sub": "répartition maintenue"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Lisnard ou Riner.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "05-retailleau-zemmour",
+  "file": "05 Retraites - Retailleau vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Retraites : Retailleau ou Zemmour ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Bruno Retailleau, candidat des Républicains.",
+   "Éric Zemmour, candidat de Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Retailleau fixe un âge minimum de soixante-trois ans.",
+     "Zemmour évoque soixante-quatre, voire soixante-cinq ans."
+    ],
+    "L": {
+     "num": 63,
+     "suf": " ans",
+     "sub": "âge minimum<br>de départ"
+    },
+    "R": {
+     "txt": "64 – 65 ans",
+     "sub": "selon ses<br>déclarations"
+    }
+   },
+   {
+    "title": "La décote",
+    "chip": "La décote",
+    "icon": "clock",
+    "s": [
+     "La décote.",
+     "Retailleau applique sept pour cent de décote par an avant soixante-cinq ans.",
+     "Zemmour n'a pas précisé la durée de cotisation ni la décote."
+    ],
+    "L": {
+     "num": 7,
+     "suf": " %",
+     "sub": "de décote par an<br>avant 65 ans"
+    },
+    "R": {
+     "txt": "Pas encore précisé",
+     "sub": "durée et décote<br>non détaillées"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "euro",
+    "s": [
+     "La capitalisation.",
+     "Retailleau vise vingt-cinq à trente pour cent des retraites des nouveaux entrants.",
+     "Zemmour n'a pas encore présenté de mesure sur ce point."
+    ],
+    "L": {
+     "txt": "25 – 30 %",
+     "sub": "des retraites des<br>nouveaux entrants"
+    },
+    "R": {
+     "txt": "Pas encore précisé",
+     "sub": "programme détaillé<br>attendu"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Retailleau, soixante-trois ans minimum et une part de capitalisation.",
+    "Zemmour, un départ à soixante-quatre ou soixante-cinq ans."
+   ],
+   "L": {
+    "txt": "63 ans minimum",
+    "sub": "+ 25 à 30 % de capitalisation"
+   },
+   "R": {
+    "txt": "64 – 65 ans",
+    "sub": "détails à venir"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Retailleau ou Zemmour.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "06-philippe-attal",
+  "file": "06 Retraites - Philippe vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Retraites : Philippe ou Attal ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Édouard Philippe, candidat d'Horizons.",
+   "Gabriel Attal, candidat de Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Philippe vise soixante-cinq ans, en moins de dix ans.",
+     "Attal supprime l'âge légal : tout passerait par la durée de cotisation."
+    ],
+    "L": {
+     "num": 65,
+     "suf": " ans",
+     "sub": "visés en moins<br>de dix ans"
+    },
+    "R": {
+     "txt": "Fin de l'âge légal",
+     "sub": "remplacé par la<br>durée de cotisation"
+    }
+   },
+   {
+    "title": "Le système",
+    "chip": "Le système",
+    "icon": "clock",
+    "s": [
+     "Le système.",
+     "Philippe porte la cotisation à quarante-cinq ans, puis confie le pilotage aux partenaires sociaux.",
+     "Attal propose un système universel à points, avec décote et surcote."
+    ],
+    "L": {
+     "num": 45,
+     "suf": " ans",
+     "sub": "de cotisation, puis<br>pilotage paritaire"
+    },
+    "R": {
+     "txt": "Système à points",
+     "sub": "universel, avec<br>décote et surcote"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "euro",
+    "s": [
+     "La capitalisation : les deux en veulent.",
+     "Philippe crée un fonds obligatoire, et une épargne retraite abondée de cinq cents euros au premier emploi.",
+     "Attal annonce un vrai pilier de capitalisation, encore à préciser."
+    ],
+    "L": {
+     "txt": "Fonds obligatoire",
+     "sub": "+ 500 € au<br>premier contrat"
+    },
+    "R": {
+     "txt": "Un « vrai pilier »",
+     "sub": "modalités encore<br>à préciser"
+    },
+    "banner": {
+     "txt": "Point commun : une part de capitalisation",
+     "si": 0,
+     "dt": 1.0
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, soixante-cinq ans et quarante-cinq ans de cotisation.",
+    "Attal, plus d'âge légal et un système universel à points."
+   ],
+   "L": {
+    "txt": "65 ans, 45 ans de cotisation",
+    "sub": "+ fonds de capitalisation"
+   },
+   "R": {
+    "txt": "Système à points",
+    "sub": "sans âge légal"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Philippe ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "07-melenchon-riner",
+  "file": "07 Retraites - Melenchon vs Riner",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Teddy Riner",
+   "short": "RINER",
+   "ini": "TR",
+   "party": "Sans étiquette"
+  },
+  "hook": "Retraites : Mélenchon ou Riner ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Jean-Luc Mélenchon, candidat de La France insoumise.",
+   "Teddy Riner, candidat sans étiquette."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Mélenchon revient à soixante-deux ans, puis vise soixante ans à taux plein.",
+     "Riner veut réformer un système qu'il juge intenable, sans avoir chiffré d'âge."
+    ],
+    "L": {
+     "txt": "62 → 60 ans",
+     "sub": "60 ans à taux plein<br>après 40 annuités"
+    },
+    "R": {
+     "txt": "Pas encore chiffré",
+     "sub": "« le système actuel<br>ne tient pas »"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "euro",
+    "s": [
+     "La capitalisation.",
+     "Mélenchon supprime ses avantages fiscaux.",
+     "Riner garde la répartition, sans exclure une part de capitalisation."
+    ],
+    "L": {
+     "txt": "Avantages supprimés",
+     "sub": "pour l'épargne retraite<br>par capitalisation"
+    },
+    "R": {
+     "txt": "Pas exclue",
+     "sub": "répartition maintenue<br>en base"
+    }
+   },
+   {
+    "title": "Le coût",
+    "chip": "Le coût",
+    "icon": "bank",
+    "s": [
+     "Le coût.",
+     "Son mouvement chiffre le retour à soixante-deux ans à neuf milliards d'euros.",
+     "Riner n'a pas encore chiffré sa réforme."
+    ],
+    "L": {
+     "num": 9,
+     "suf": " Md€",
+     "sub": "pour le retour<br>à 62 ans"
+    },
+    "R": {
+     "txt": "Pas encore chiffré",
+     "sub": "programme détaillé<br>annoncé plus tard"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, soixante-deux puis soixante ans.",
+    "Riner, une réforme annoncée, encore à détailler."
+   ],
+   "L": {
+    "txt": "62 puis 60 ans",
+    "sub": "sans capitalisation"
+   },
+   "R": {
+    "txt": "Réforme à détailler",
+    "sub": "répartition maintenue"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Mélenchon ou Riner.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "08-lepen-lisnard",
+  "file": "08 Retraites - Le Pen vs Lisnard",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "hook": "Retraites : Le Pen ou Lisnard ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "David Lisnard, candidat de Nouvelle Énergie."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Le Pen revient à soixante-deux ans, et soixante pour les carrières longues.",
+     "Lisnard garde la réforme de 2023, sans nouvel âge légal."
+    ],
+    "L": {
+     "num": 62,
+     "suf": " ans",
+     "sub": "60 ans si carrière<br>commencée avant 20 ans"
+    },
+    "R": {
+     "txt": "Réforme 2023",
+     "sub": "conservée, pas de<br>nouvel âge légal"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "euro",
+    "s": [
+     "La capitalisation : les deux en veulent.",
+     "Le Pen crée une part de capitalisation obligatoire.",
+     "Lisnard veut qu'environ un tiers des pensions en vienne."
+    ],
+    "L": {
+     "txt": "Part obligatoire",
+     "sub": "de capitalisation"
+    },
+    "R": {
+     "txt": "≈ 1/3 des pensions",
+     "sub": "par capitalisation<br>collective obligatoire"
+    },
+    "banner": {
+     "txt": "Point commun : une part de capitalisation",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Le financement",
+    "chip": "Le financement",
+    "icon": "bank",
+    "s": [
+     "Le financement.",
+     "Le Pen chiffre le coût de sa réforme à neuf milliards d'euros par an.",
+     "Lisnard gèle la revalorisation des pensions au-dessus de deux mille euros par mois."
+    ],
+    "L": {
+     "num": 9,
+     "suf": " Md€",
+     "sub": "par an,<br>selon son chiffrage"
+    },
+    "R": {
+     "txt": "Pensions > 2 000 €",
+     "sub": "désindexées pour<br>financer la transition"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, retour à soixante-deux ans.",
+    "Lisnard, réforme de 2023 conservée et un tiers de capitalisation."
+   ],
+   "L": {
+    "txt": "62 ans",
+    "sub": "+ une part de capitalisation"
+   },
+   "R": {
+    "txt": "Réforme 2023 + capitalisation",
+    "sub": "un tiers des pensions"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Le Pen ou Lisnard.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "10-philippe-lisnard",
+  "file": "10 Pouvoir d'achat - Philippe vs Lisnard",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "hook": "Pouvoir d'achat : Philippe ou Lisnard ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Édouard Philippe, candidat d'Horizons.",
+   "David Lisnard, candidat de Nouvelle Énergie."
+  ],
+  "themes": [
+   {
+    "title": "Le salaire",
+    "chip": "Le salaire",
+    "icon": "euro",
+    "s": [
+     "Le salaire.",
+     "Philippe exonère de cotisations les heures supplémentaires, et revient sur les trente-cinq heures.",
+     "Lisnard baisse les cotisations : environ deux cents euros nets de plus par mois, puis quatre cents."
+    ],
+    "L": {
+     "txt": "Heures sup",
+     "sub": "exonérées · retour<br>sur les 35 heures"
+    },
+    "R": {
+     "pre": "+",
+     "num": 200,
+     "suf": " €",
+     "sub": "nets par mois,<br>puis 400 € à terme"
+    }
+   },
+   {
+    "title": "Les familles",
+    "chip": "Les familles",
+    "icon": "clock",
+    "s": [
+     "Les familles.",
+     "Philippe crée une allocation de trois cent cinquante euros dès le premier enfant, selon les revenus.",
+     "Lisnard fusionne les aides dans une allocation sociale unique, plafonnée."
+    ],
+    "L": {
+     "num": 350,
+     "suf": " €",
+     "sub": "d'allocation dès<br>le premier enfant"
+    },
+    "R": {
+     "txt": "Allocation unique",
+     "sub": "fusion des aides,<br>avec un plafond"
+    }
+   },
+   {
+    "title": "Le logement et l'impôt",
+    "chip": "Le logement et l'impôt",
+    "icon": "bank",
+    "s": [
+     "Le logement et l'impôt.",
+     "Philippe supprime les frais de notaire pour un premier achat avant trente-cinq ans.",
+     "Lisnard baisse les impôts de production avec une partie des économies."
+    ],
+    "L": {
+     "txt": "0 frais de notaire",
+     "sub": "premier achat<br>avant 35 ans"
+    },
+    "R": {
+     "txt": "Impôts de production",
+     "sub": "en baisse, financés<br>par les économies"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe mise sur le travail et les familles.",
+    "Lisnard, sur la baisse des cotisations pour augmenter le net."
+   ],
+   "L": {
+    "txt": "Travail et familles",
+    "sub": "heures sup, 350 € par enfant"
+   },
+   "R": {
+    "txt": "Plus de salaire net",
+    "sub": "cotisations en baisse"
+   }
+  },
+  "hq": "TON SALAIRE EN 2027 ?",
+  "hook2": [
+   "Ton salaire en 2027 ? Ça dépend de qui gagne : Philippe ou Lisnard.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "13-glucksmann-attal",
+  "file": "13 Pouvoir d'achat - Glucksmann vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Pouvoir d'achat : Glucksmann ou Attal ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Raphaël Glucksmann, candidat de Place publique et du Parti socialiste.",
+   "Gabriel Attal, candidat de Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "Le salaire net",
+    "chip": "Le salaire net",
+    "icon": "euro",
+    "s": [
+     "Le salaire net : les deux veulent l'augmenter.",
+     "Glucksmann baisse la CSG sur les bas salaires.",
+     "Attal supprime la part salariale des cotisations vieillesse."
+    ],
+    "L": {
+     "txt": "− CSG",
+     "sub": "sur les<br>bas salaires"
+    },
+    "R": {
+     "txt": "Droit au brut",
+     "sub": "fin de la part salariale<br>des cotisations vieillesse"
+    },
+    "banner": {
+     "txt": "Point commun : augmenter le net",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Le financement",
+    "chip": "Le financement",
+    "icon": "bank",
+    "s": [
+     "Le financement.",
+     "Glucksmann taxe le pour cent des plus gros héritages, pour quinze milliards d'euros.",
+     "Attal finance par des économies sur les dépenses sociales et une réforme de l'assurance chômage."
+    ],
+    "L": {
+     "num": 15,
+     "suf": " Md€",
+     "sub": "via les 1 % des plus<br>gros héritages"
+    },
+    "R": {
+     "txt": "Économies sociales",
+     "sub": "+ réforme de<br>l'assurance chômage"
+    }
+   },
+   {
+    "title": "Les autres leviers",
+    "chip": "Les autres leviers",
+    "icon": "chart",
+    "s": [
+     "Les autres leviers.",
+     "Glucksmann prévoit un chèque énergie de cinq cents euros pour six millions de familles.",
+     "Attal vise un salaire médian au niveau de celui des États-Unis."
+    ],
+    "L": {
+     "num": 500,
+     "suf": " €",
+     "sub": "de chèque énergie pour<br>6 millions de familles"
+    },
+    "R": {
+     "txt": "Salaire médian",
+     "sub": "visé au niveau<br>des États-Unis"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Glucksmann, moins de CSG et taxation des gros héritages.",
+    "Attal, des cotisations en moins et des économies sociales."
+   ],
+   "L": {
+    "txt": "− CSG, + taxe héritages",
+    "sub": "et chèque énergie"
+   },
+   "R": {
+    "txt": "Droit au brut",
+    "sub": "financé par des économies"
+   }
+  },
+  "hq": "TON SALAIRE EN 2027 ?",
+  "hook2": [
+   "Ton salaire en 2027 ? Ça dépend de qui gagne : Glucksmann ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "21-lepen-philippe",
+  "file": "21 Immigration - Le Pen vs Philippe",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "hook": "Immigration : Le Pen ou Philippe ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Édouard Philippe, candidat d'Horizons."
+  ],
+  "themes": [
+   {
+    "title": "Le regroupement familial",
+    "chip": "Le regroupement familial",
+    "icon": "passport",
+    "s": [
+     "Le regroupement familial : les deux veulent le stopper.",
+     "Le Pen veut y mettre fin.",
+     "Philippe instaure un moratoire."
+    ],
+    "L": {
+     "txt": "Fin",
+     "sub": "du regroupement<br>familial"
+    },
+    "R": {
+     "txt": "Moratoire",
+     "sub": "sur le regroupement<br>familial"
+    },
+    "banner": {
+     "txt": "Point commun : stopper le regroupement familial",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Les entrées",
+    "chip": "Les entrées",
+    "icon": "chart",
+    "s": [
+     "Les entrées.",
+     "Le Pen veut un référendum pour arrêter l'immigration incontrôlée.",
+     "Philippe divise par deux le nombre de titres de séjour délivrés."
+    ],
+    "L": {
+     "txt": "Référendum",
+     "sub": "sur l'immigration"
+    },
+    "R": {
+     "txt": "Titres ÷ 2",
+     "sub": "de séjour délivrés<br>chaque année"
+    }
+   },
+   {
+    "title": "Les priorités",
+    "chip": "Les priorités",
+    "icon": "bank",
+    "s": [
+     "Les priorités.",
+     "Le Pen défend la priorité nationale, notamment pour le logement social et les APL.",
+     "Philippe veut une immigration choisie par quotas, dans la restauration, les hôpitaux et l'agriculture."
+    ],
+    "L": {
+     "txt": "Priorité nationale",
+     "sub": "logement social,<br>APL réservées aux Français"
+    },
+    "R": {
+     "txt": "Immigration choisie",
+     "sub": "quotas : restauration,<br>hôpitaux, agriculture"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, référendum et priorité nationale.",
+    "Philippe, deux fois moins de titres de séjour et des quotas par métier."
+   ],
+   "L": {
+    "txt": "Référendum",
+    "sub": "+ priorité nationale"
+   },
+   "R": {
+    "txt": "Titres ÷ 2",
+    "sub": "+ quotas par métier"
+   }
+  },
+  "hq": "IMMIGRATION : ÇA CHANGE QUOI ?",
+  "hook2": [
+   "Immigration : ce qui changerait vraiment selon qui gagne, Le Pen ou Philippe.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "22-melenchon-zemmour",
+  "file": "22 Immigration - Melenchon vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Immigration : Mélenchon ou Zemmour ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Jean-Luc Mélenchon, candidat de La France insoumise.",
+   "Éric Zemmour, candidat de Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "Les sans-papiers et les chômeurs",
+    "chip": "Les sans-papiers et les chômeurs",
+    "icon": "passport",
+    "s": [
+     "Les étrangers sans emploi ou sans papiers.",
+     "Mélenchon veut régulariser les travailleurs sans papiers, les étudiants et les parents d'enfants scolarisés.",
+     "Zemmour veut qu'un étranger au chômage depuis un an quitte la France, même en situation régulière."
+    ],
+    "L": {
+     "txt": "Régularisation",
+     "sub": "travailleurs, étudiants,<br>parents d'enfants scolarisés"
+    },
+    "R": {
+     "txt": "Expulsion",
+     "sub": "des étrangers au chômage<br>depuis un an"
+    }
+   },
+   {
+    "title": "Les titres de séjour",
+    "chip": "Les titres de séjour",
+    "icon": "chart",
+    "s": [
+     "Les titres de séjour.",
+     "Mélenchon fait de la carte de dix ans le titre de référence.",
+     "Zemmour veut une immigration négative : plus de départs que d'arrivées."
+    ],
+    "L": {
+     "txt": "Carte de 10 ans",
+     "sub": "comme titre<br>de référence"
+    },
+    "R": {
+     "txt": "Immigration négative",
+     "sub": "plus de départs<br>que d'arrivées"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, régularisation et titres de séjour longs.",
+    "Zemmour, plus de départs que d'arrivées."
+   ],
+   "L": {
+    "txt": "Régulariser",
+    "sub": "et stabiliser les titres"
+   },
+   "R": {
+    "txt": "Immigration négative",
+    "sub": "et expulsion des chômeurs étrangers"
+   }
+  },
+  "hq": "IMMIGRATION : ÇA CHANGE QUOI ?",
+  "hook2": [
+   "Immigration : ce qui changerait vraiment selon qui gagne, Mélenchon ou Zemmour.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "17-melenchon-glucksmann",
+  "file": "17 Immigration - Melenchon vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "Immigration : Mélenchon ou Glucksmann ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Jean-Luc Mélenchon, candidat de La France insoumise.",
+   "Raphaël Glucksmann, candidat de Place publique et du Parti socialiste."
+  ],
+  "themes": [
+   {
+    "title": "Les sans-papiers",
+    "chip": "Les sans-papiers",
+    "icon": "passport",
+    "s": [
+     "Les sans-papiers : les deux veulent régulariser ceux qui travaillent.",
+     "Mélenchon y ajoute les étudiants et les parents d'enfants scolarisés.",
+     "Glucksmann cible les sans-papiers qui travaillent."
+    ],
+    "L": {
+     "txt": "Régularisation large",
+     "sub": "travailleurs, étudiants,<br>parents d'enfants scolarisés"
+    },
+    "R": {
+     "txt": "Travailleurs",
+     "sub": "régularisation des<br>sans-papiers qui travaillent"
+    },
+    "banner": {
+     "txt": "Point commun : régulariser les travailleurs",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "La méthode",
+    "chip": "La méthode",
+    "icon": "chart",
+    "s": [
+     "La méthode.",
+     "Mélenchon fait de la carte de séjour de dix ans le titre de référence.",
+     "Glucksmann veut une convention citoyenne tirée au sort, dont le Parlement votera les propositions."
+    ],
+    "L": {
+     "txt": "Carte de 10 ans",
+     "sub": "comme titre<br>de référence"
+    },
+    "R": {
+     "txt": "Convention citoyenne",
+     "sub": "tirée au sort, puis<br>vote du Parlement"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, une régularisation large.",
+    "Glucksmann, des travailleurs régularisés et un débat confié aux citoyens."
+   ],
+   "L": {
+    "txt": "Régularisation large",
+    "sub": "+ carte de 10 ans"
+   },
+   "R": {
+    "txt": "Convention citoyenne",
+    "sub": "+ régularisation des travailleurs"
+   }
+  },
+  "hq": "IMMIGRATION : ÇA CHANGE QUOI ?",
+  "hook2": [
+   "Immigration : ce qui changerait vraiment selon qui gagne, Mélenchon ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "16-lisnard-retailleau",
+  "file": "16 Pouvoir d'achat - Lisnard vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Pouvoir d'achat : Lisnard ou Retailleau ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "David Lisnard, candidat de Nouvelle Énergie.",
+   "Bruno Retailleau, candidat des Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Le salaire",
+    "chip": "Le salaire",
+    "icon": "euro",
+    "s": [
+     "Le salaire.",
+     "Lisnard baisse les cotisations : environ deux cents euros nets de plus par mois.",
+     "Retailleau exonère les heures supplémentaires de cotisations, pour vingt et un milliards d'euros."
+    ],
+    "L": {
+     "pre": "+",
+     "num": 200,
+     "suf": " €",
+     "sub": "nets par mois,<br>puis 400 € à terme"
+    },
+    "R": {
+     "txt": "Heures sup",
+     "sub": "exonérées : 21 Md€<br>rendus aux ménages"
+    }
+   },
+   {
+    "title": "Les aides sociales",
+    "chip": "Les aides sociales",
+    "icon": "clock",
+    "s": [
+     "Les aides sociales : les deux veulent les plafonner.",
+     "Lisnard les fusionne dans une allocation unique, plafonnée.",
+     "Retailleau les plafonne à soixante-dix pour cent du Smic."
+    ],
+    "L": {
+     "txt": "Allocation unique",
+     "sub": "fusion des aides,<br>avec un plafond"
+    },
+    "R": {
+     "num": 70,
+     "suf": " %",
+     "sub": "du Smic au maximum<br>pour les aides"
+    },
+    "banner": {
+     "txt": "Point commun : plafonner les aides",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Les entreprises",
+    "chip": "Les entreprises",
+    "icon": "bank",
+    "s": [
+     "Les entreprises : les deux baissent les impôts de production.",
+     "Lisnard y consacre vingt pour cent des économies réalisées.",
+     "Retailleau les réduit de trente milliards d'euros."
+    ],
+    "L": {
+     "num": 20,
+     "suf": " %",
+     "sub": "des économies<br>pour les entreprises"
+    },
+    "R": {
+     "num": 30,
+     "suf": " Md€",
+     "sub": "d'impôts de<br>production en moins"
+    },
+    "banner": {
+     "txt": "Point commun : moins d'impôts de production",
+     "si": 0,
+     "dt": 1.0
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Lisnard mise sur la baisse des cotisations.",
+    "Retailleau, sur les heures supplémentaires exonérées."
+   ],
+   "L": {
+    "txt": "Plus de salaire net",
+    "sub": "cotisations en baisse"
+   },
+   "R": {
+    "txt": "Heures sup exonérées",
+    "sub": "aides plafonnées à 70 % du Smic"
+   }
+  },
+  "hq": "TON SALAIRE EN 2027 ?",
+  "hook2": [
+   "Ton salaire en 2027 ? Ça dépend de qui gagne : Lisnard ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "12-melenchon-retailleau",
+  "file": "12 Pouvoir d'achat - Melenchon vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Pouvoir d'achat : Mélenchon ou Retailleau ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Jean-Luc Mélenchon, candidat de La France insoumise.",
+   "Bruno Retailleau, candidat des Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Le salaire",
+    "chip": "Le salaire",
+    "icon": "euro",
+    "s": [
+     "Le salaire.",
+     "Mélenchon porte le Smic à mille sept cents euros nets.",
+     "Retailleau exonère les heures supplémentaires de cotisations."
+    ],
+    "L": {
+     "num": 1700,
+     "suf": " €",
+     "sub": "de Smic net<br>par mois"
+    },
+    "R": {
+     "txt": "Heures sup",
+     "sub": "exonérées de<br>cotisations"
+    }
+   },
+   {
+    "title": "Les aides",
+    "chip": "Les aides",
+    "icon": "clock",
+    "s": [
+     "Les aides.",
+     "Mélenchon crée une garantie d'autonomie au niveau du seuil de pauvreté, mille trois cent trente-sept euros.",
+     "Retailleau plafonne les aides sociales à soixante-dix pour cent du Smic."
+    ],
+    "L": {
+     "num": 1337,
+     "suf": " €",
+     "sub": "de garantie<br>d'autonomie"
+    },
+    "R": {
+     "num": 70,
+     "suf": " %",
+     "sub": "du Smic au maximum<br>pour les aides"
+    }
+   },
+   {
+    "title": "Les prix et le logement",
+    "chip": "Les prix et le logement",
+    "icon": "bank",
+    "s": [
+     "Les prix et le logement.",
+     "Mélenchon veut bloquer les prix, et augmenter les APL de dix pour cent.",
+     "Retailleau rend vingt et un milliards d'euros aux ménages via les heures supplémentaires."
+    ],
+    "L": {
+     "txt": "Prix bloqués",
+     "sub": "+ APL et point<br>d'indice + 10 %"
+    },
+    "R": {
+     "num": 21,
+     "suf": " Md€",
+     "sub": "rendus aux ménages<br>via les heures sup"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon augmente le Smic et bloque les prix.",
+    "Retailleau mise sur les heures supplémentaires et plafonne les aides."
+   ],
+   "L": {
+    "txt": "Smic à 1 700 €",
+    "sub": "et prix bloqués"
+   },
+   "R": {
+    "txt": "Heures sup exonérées",
+    "sub": "aides plafonnées"
+   }
+  },
+  "hq": "TON SALAIRE EN 2027 ?",
+  "hook2": [
+   "Ton salaire en 2027 ? Ça dépend de qui gagne : Mélenchon ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "34-melenchon-lisnard",
+  "file": "34 Budget - Melenchon vs Lisnard",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "hook": "Budget : Mélenchon ou Lisnard ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Jean-Luc Mélenchon, candidat de La France insoumise.",
+   "David Lisnard, candidat de Nouvelle Énergie."
+  ],
+  "themes": [
+   {
+    "title": "Dépenses ou économies",
+    "chip": "Dépenses ou économies",
+    "icon": "chart",
+    "s": [
+     "Dépenses ou économies.",
+     "Mélenchon prévoit cent six milliards de recettes en plus, et quatre-vingt-deux milliards de dépenses nouvelles.",
+     "Lisnard vise quatre-vingts milliards d'économies dès la première année."
+    ],
+    "L": {
+     "num": 106,
+     "suf": " Md€",
+     "sub": "de recettes en plus,<br>82 Md€ de dépenses"
+    },
+    "R": {
+     "num": 80,
+     "suf": " Md€",
+     "sub": "d'économies dès l'an 1,<br>puis 200 Md€ par an"
+    }
+   },
+   {
+    "title": "Les impôts",
+    "chip": "Les impôts",
+    "icon": "bank",
+    "s": [
+     "Les impôts.",
+     "Mélenchon rétablit l'ISF avec un volet climatique, et crée quatorze tranches d'impôt sur le revenu.",
+     "Lisnard baisse les impôts de production."
+    ],
+    "L": {
+     "txt": "ISF climatique",
+     "sub": "+ 14 tranches<br>d'impôt sur le revenu"
+    },
+    "R": {
+     "txt": "Impôts de production",
+     "sub": "en baisse"
+    }
+   },
+   {
+    "title": "La dette",
+    "chip": "La dette",
+    "icon": "euro",
+    "s": [
+     "La dette.",
+     "Mélenchon veut geler la dette détenue par la Banque centrale européenne, puis la convertir en dette perpétuelle à taux zéro.",
+     "Lisnard consacre une partie des économies au désendettement."
+    ],
+    "L": {
+     "txt": "Dette perpétuelle",
+     "sub": "part détenue par la BCE,<br>à taux zéro"
+    },
+    "R": {
+     "txt": "Désendettement",
+     "sub": "financé par une part<br>des économies"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, plus de recettes et plus de dépenses publiques.",
+    "Lisnard, moins de dépense publique et moins d'impôts."
+   ],
+   "L": {
+    "txt": "Plus de recettes",
+    "sub": "ISF et taxe sur les grandes fortunes"
+   },
+   "R": {
+    "txt": "Moins de dépenses",
+    "sub": "80 Md€ d'économies dès l'an 1"
+   }
+  },
+  "hq": "TES IMPÔTS EN 2027 ?",
+  "hook2": [
+   "Tes impôts et la dette en 2027 ? Ça dépend de qui gagne : Mélenchon ou Lisnard.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "36-philippe-retailleau",
+  "file": "36 Budget - Philippe vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Budget : Philippe ou Retailleau ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Édouard Philippe, candidat d'Horizons.",
+   "Bruno Retailleau, candidat des Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Les fonctionnaires",
+    "chip": "Les fonctionnaires",
+    "icon": "chart",
+    "s": [
+     "Les fonctionnaires : les deux réduisent les effectifs.",
+     "Philippe supprime deux cent cinquante mille postes sur le quinquennat.",
+     "Retailleau ne remplace pas quatre cent mille départs à la retraite."
+    ],
+    "L": {
+     "pre": "−",
+     "num": 250000,
+     "suf": "",
+     "sub": "postes sur<br>le quinquennat"
+    },
+    "R": {
+     "num": 400000,
+     "suf": "",
+     "sub": "départs à la retraite<br>non remplacés"
+    },
+    "banner": {
+     "txt": "Point commun : moins de fonctionnaires",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Les impôts de production",
+    "chip": "Les impôts de production",
+    "icon": "bank",
+    "s": [
+     "Les impôts de production : les deux les baissent.",
+     "Philippe les réduit de cinquante milliards, en baissant d'autant les aides aux entreprises.",
+     "Retailleau les réduit de trente milliards d'euros."
+    ],
+    "L": {
+     "num": 50,
+     "suf": " Md€",
+     "sub": "en moins, financés par<br>moins d'aides aux entreprises"
+    },
+    "R": {
+     "num": 30,
+     "suf": " Md€",
+     "sub": "d'impôts de<br>production en moins"
+    },
+    "banner": {
+     "txt": "Point commun : moins d'impôts de production",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "La règle d'or",
+    "chip": "La règle d'or",
+    "icon": "euro",
+    "s": [
+     "La règle d'or : les deux en veulent une.",
+     "Philippe instaure une double règle d'or budgétaire.",
+     "Retailleau l'inscrit dans la Constitution par référendum."
+    ],
+    "L": {
+     "txt": "Double règle d'or",
+     "sub": "déficit visé :<br>2 à 2,5 %"
+    },
+    "R": {
+     "txt": "Règle d'or",
+     "sub": "dans la Constitution,<br>par référendum"
+    },
+    "banner": {
+     "txt": "Point commun : une règle d'or",
+     "si": 0,
+     "dt": 1.0
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, deux cent cinquante mille postes en moins.",
+    "Retailleau, près de deux cents milliards d'économies sur cinq ans."
+   ],
+   "L": {
+    "txt": "250 000 postes en moins",
+    "sub": "+ 50 Md€ d'impôts en moins"
+   },
+   "R": {
+    "txt": "197 Md€ d'économies",
+    "sub": "+ règle d'or par référendum"
+   }
+  },
+  "hq": "TES IMPÔTS EN 2027 ?",
+  "hook2": [
+   "Tes impôts et la dette en 2027 ? Ça dépend de qui gagne : Philippe ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "40-melenchon-attal",
+  "file": "40 Budget - Melenchon vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Budget : Mélenchon ou Attal ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Jean-Luc Mélenchon, candidat de La France insoumise.",
+   "Gabriel Attal, candidat de Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "Dépenses ou économies",
+    "chip": "Dépenses ou économies",
+    "icon": "chart",
+    "s": [
+     "Dépenses ou économies.",
+     "Mélenchon prévoit quatre-vingt-deux milliards de dépenses nouvelles, financées par de nouvelles recettes.",
+     "Attal vise cent vingt à cent cinquante milliards d'économies, sans hausse d'impôts."
+    ],
+    "L": {
+     "num": 82,
+     "suf": " Md€",
+     "sub": "de dépenses nouvelles,<br>106 Md€ de recettes"
+    },
+    "R": {
+     "txt": "120 – 150 Md€",
+     "sub": "d'économies, sans<br>hausse d'impôts"
+    }
+   },
+   {
+    "title": "Les fonctionnaires",
+    "chip": "Les fonctionnaires",
+    "icon": "clock",
+    "s": [
+     "Les fonctionnaires.",
+     "Mélenchon augmente le point d'indice de dix pour cent.",
+     "Attal supprime cent mille postes, hors école, armées, justice et intérieur."
+    ],
+    "L": {
+     "pre": "+",
+     "num": 10,
+     "suf": " %",
+     "sub": "sur le point<br>d'indice"
+    },
+    "R": {
+     "pre": "−",
+     "num": 100000,
+     "suf": "",
+     "sub": "postes, hors école,<br>armées, justice, intérieur"
+    }
+   },
+   {
+    "title": "La dette",
+    "chip": "La dette",
+    "icon": "euro",
+    "s": [
+     "La dette.",
+     "Mélenchon veut transformer la dette détenue par la Banque centrale européenne en dette perpétuelle à taux zéro.",
+     "Attal vise un déficit sous trois pour cent avant 2032, et zéro en 2037."
+    ],
+    "L": {
+     "txt": "Dette perpétuelle",
+     "sub": "part détenue par la BCE,<br>à taux zéro"
+    },
+    "R": {
+     "txt": "Déficit à 0 %",
+     "sub": "en 2037, sous 3 %<br>avant 2032"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, plus de dépenses et de nouvelles recettes.",
+    "Attal, des économies sans hausse d'impôts."
+   ],
+   "L": {
+    "txt": "Plus de dépenses",
+    "sub": "financées par de nouveaux impôts"
+   },
+   "R": {
+    "txt": "Plus d'économies",
+    "sub": "sans hausse d'impôts"
+   }
+  },
+  "hq": "TES IMPÔTS EN 2027 ?",
+  "hook2": [
+   "Tes impôts et la dette en 2027 ? Ça dépend de qui gagne : Mélenchon ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "39-lepen-retailleau",
+  "file": "39 Budget - Le Pen vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Budget : Le Pen ou Retailleau ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Bruno Retailleau, candidat des Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Les économies",
+    "chip": "Les économies",
+    "icon": "chart",
+    "s": [
+     "Les économies.",
+     "Le Pen vise cent quarante milliards d'économies nettes d'ici 2032.",
+     "Retailleau prévoit cent quatre-vingt-dix-sept milliards d'économies sur cinq ans."
+    ],
+    "L": {
+     "num": 140,
+     "suf": " Md€",
+     "sub": "d'économies nettes<br>d'ici 2032"
+    },
+    "R": {
+     "num": 197,
+     "suf": " Md€",
+     "sub": "d'économies<br>sur cinq ans"
+    }
+   },
+   {
+    "title": "Les baisses d'impôts",
+    "chip": "Les baisses d'impôts",
+    "icon": "euro",
+    "s": [
+     "Les baisses d'impôts.",
+     "Le Pen promet trente milliards de baisses d'impôts.",
+     "Retailleau rend cinquante-six milliards en allègements, pour les entreprises et les ménages."
+    ],
+    "L": {
+     "num": 30,
+     "suf": " Md€",
+     "sub": "de baisses<br>d'impôts"
+    },
+    "R": {
+     "num": 56,
+     "suf": " Md€",
+     "sub": "d'allègements : entreprises<br>et ménages"
+    }
+   },
+   {
+    "title": "La règle d'or",
+    "chip": "La règle d'or",
+    "icon": "bank",
+    "s": [
+     "La règle d'or : les deux passent par un référendum.",
+     "Le Pen inscrirait la règle d'or dans la Constitution dès la première année.",
+     "Retailleau l'inscrirait aussi dans la Constitution par référendum."
+    ],
+    "L": {
+     "txt": "Règle d'or",
+     "sub": "référendum dès<br>la première année"
+    },
+    "R": {
+     "txt": "Règle d'or",
+     "sub": "dans la Constitution,<br>par référendum"
+    },
+    "banner": {
+     "txt": "Point commun : une règle d'or par référendum",
+     "si": 0,
+     "dt": 1.0
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, cent quarante milliards d'économies d'ici 2032.",
+    "Retailleau, près de deux cents milliards sur cinq ans."
+   ],
+   "L": {
+    "txt": "140 Md€ d'économies",
+    "sub": "+ 30 Md€ de baisses d'impôts"
+   },
+   "R": {
+    "txt": "197 Md€ d'économies",
+    "sub": "+ 56 Md€ d'allègements"
+   }
+  },
+  "hq": "TES IMPÔTS EN 2027 ?",
+  "hook2": [
+   "Tes impôts et la dette en 2027 ? Ça dépend de qui gagne : Le Pen ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "33-lepen-glucksmann",
+  "file": "33 Budget - Le Pen vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "Budget : Le Pen ou Glucksmann ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Raphaël Glucksmann, candidat de Place publique et du Parti socialiste."
+  ],
+  "themes": [
+   {
+    "title": "Le grand chiffre",
+    "chip": "Le grand chiffre",
+    "icon": "chart",
+    "s": [
+     "Le grand chiffre.",
+     "Le Pen vise cent quarante milliards d'économies d'ici 2032.",
+     "Glucksmann veut deux cents milliards d'investissements publics dès le début du quinquennat."
+    ],
+    "L": {
+     "num": 140,
+     "suf": " Md€",
+     "sub": "d'économies nettes<br>d'ici 2032"
+    },
+    "R": {
+     "num": 200,
+     "suf": " Md€",
+     "sub": "d'investissements<br>publics"
+    }
+   },
+   {
+    "title": "Les impôts",
+    "chip": "Les impôts",
+    "icon": "bank",
+    "s": [
+     "Les impôts.",
+     "Le Pen promet trente milliards de baisses d'impôts.",
+     "Glucksmann crée une contribution exceptionnelle de cinq pour cent sur les patrimoines de plus de cent millions."
+    ],
+    "L": {
+     "pre": "−",
+     "num": 30,
+     "suf": " Md€",
+     "sub": "d'impôts"
+    },
+    "R": {
+     "num": 5,
+     "suf": " %",
+     "sub": "une fois, sur les<br>patrimoines > 100 M€"
+    }
+   },
+   {
+    "title": "L'Europe",
+    "chip": "L'Europe",
+    "icon": "euro",
+    "s": [
+     "L'Europe.",
+     "Le Pen veut réduire de près de neuf milliards la contribution française au budget européen.",
+     "Glucksmann veut une taxe européenne sur les superprofits pétroliers et gaziers."
+    ],
+    "L": {
+     "pre": "−",
+     "num": 8.9,
+     "dec": 1,
+     "suf": " Md€",
+     "sub": "de contribution<br>au budget de l'UE"
+    },
+    "R": {
+     "txt": "Taxe européenne",
+     "sub": "sur les superprofits<br>pétroliers et gaziers"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, des économies et des baisses d'impôts.",
+    "Glucksmann, des investissements financés par les plus grandes fortunes."
+   ],
+   "L": {
+    "txt": "Économies",
+    "sub": "+ 30 Md€ de baisses d'impôts"
+   },
+   "R": {
+    "txt": "Investissements",
+    "sub": "financés par les grandes fortunes"
+   }
+  },
+  "hq": "TES IMPÔTS EN 2027 ?",
+  "hook2": [
+   "Tes impôts et la dette en 2027 ? Ça dépend de qui gagne : Le Pen ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "53-philippe-glucksmann",
+  "file": "53 Europe et Ukraine - Philippe vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "Europe et Ukraine : Philippe ou Glucksmann ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Édouard Philippe, candidat d'Horizons.",
+   "Raphaël Glucksmann, candidat de Place publique et du Parti socialiste."
+  ],
+  "themes": [
+   {
+    "title": "Les avoirs russes",
+    "chip": "Les avoirs russes",
+    "icon": "bank",
+    "s": [
+     "Les avoirs russes gelés : les deux veulent les saisir.",
+     "Philippe y est favorable, comme à des troupes européennes après la paix.",
+     "Glucksmann veut saisir les deux cent dix milliards d'avoirs russes gelés."
+    ],
+    "L": {
+     "txt": "Saisie",
+     "sub": "+ troupes européennes<br>après la paix"
+    },
+    "R": {
+     "num": 210,
+     "suf": " Md€",
+     "sub": "d'avoirs russes<br>à saisir"
+    },
+    "banner": {
+     "txt": "Point commun : saisir les avoirs russes",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "L'avenir de l'Ukraine",
+    "chip": "L'avenir de l'Ukraine",
+    "icon": "shield",
+    "s": [
+     "L'avenir de l'Ukraine.",
+     "Philippe veut que l'Ukraine puisse entrer dans l'OTAN.",
+     "Glucksmann est favorable à son entrée dans l'Union européenne."
+    ],
+    "L": {
+     "txt": "Dans l'OTAN",
+     "sub": "« sa meilleure<br>garantie de sécurité »"
+    },
+    "R": {
+     "txt": "Dans l'UE",
+     "sub": "favorable à<br>l'adhésion"
+    }
+   },
+   {
+    "title": "L'aide",
+    "chip": "L'aide",
+    "icon": "euro",
+    "s": [
+     "L'aide.",
+     "Philippe promet un soutien plein à l'Ukraine.",
+     "Glucksmann veut l'augmenter, et un prêt européen commun de cinq cents milliards pour la défense."
+    ],
+    "L": {
+     "txt": "Soutien plein",
+     "sub": "inscrit dans<br>son programme"
+    },
+    "R": {
+     "num": 500,
+     "suf": " Md€",
+     "sub": "de prêt européen<br>pour la défense"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, l'Ukraine dans l'OTAN.",
+    "Glucksmann, l'Ukraine dans l'Union européenne et plus d'aide."
+   ],
+   "L": {
+    "txt": "Ukraine dans l'OTAN",
+    "sub": "+ saisie des avoirs russes"
+   },
+   "R": {
+    "txt": "Ukraine dans l'UE",
+    "sub": "+ prêt européen de 500 Md€"
+   }
+  },
+  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hook2": [
+   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Philippe ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "49-philippe-zemmour",
+  "file": "49 Europe et Ukraine - Philippe vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Europe et Ukraine : Philippe ou Zemmour ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Édouard Philippe, candidat d'Horizons.",
+   "Éric Zemmour, candidat de Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "L'aide à l'Ukraine",
+    "icon": "euro",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Philippe promet un soutien plein à l'Ukraine.",
+     "Zemmour veut couper toute forme de soutien, et privilégier la diplomatie."
+    ],
+    "L": {
+     "txt": "Soutien plein",
+     "sub": "inscrit dans<br>son programme"
+    },
+    "R": {
+     "txt": "Fin du soutien",
+     "sub": "priorité à<br>la diplomatie"
+    }
+   },
+   {
+    "title": "La Russie",
+    "chip": "La Russie",
+    "icon": "shield",
+    "s": [
+     "La Russie.",
+     "Philippe veut saisir les avoirs russes gelés.",
+     "Zemmour plaide pour une levée des sanctions contre la Russie."
+    ],
+    "L": {
+     "txt": "Avoirs saisis",
+     "sub": "les avoirs russes<br>gelés en Europe"
+    },
+    "R": {
+     "txt": "Sanctions levées",
+     "sub": "contre<br>la Russie"
+    }
+   },
+   {
+    "title": "L'OTAN",
+    "chip": "L'OTAN",
+    "icon": "bank",
+    "s": [
+     "L'OTAN.",
+     "Philippe veut que l'Ukraine puisse y entrer.",
+     "Zemmour n'a pas détaillé sa position sur ce point."
+    ],
+    "L": {
+     "txt": "Ukraine dans l'OTAN",
+     "sub": "« sa meilleure<br>garantie de sécurité »"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "sur ce point<br>à ce jour"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, soutien plein et fermeté face à la Russie.",
+    "Zemmour, fin du soutien et levée des sanctions."
+   ],
+   "L": {
+    "txt": "Soutien plein",
+    "sub": "+ saisie des avoirs russes"
+   },
+   "R": {
+    "txt": "Fin du soutien",
+    "sub": "+ levée des sanctions"
+   }
+  },
+  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hook2": [
+   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Philippe ou Zemmour.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "54-retailleau-zemmour",
+  "file": "54 Europe et Ukraine - Retailleau vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Europe et Ukraine : Retailleau ou Zemmour ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Bruno Retailleau, candidat des Républicains.",
+   "Éric Zemmour, candidat de Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "L'aide à l'Ukraine",
+    "icon": "euro",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Retailleau veut la maintenir au même niveau.",
+     "Zemmour veut couper toute forme de soutien."
+    ],
+    "L": {
+     "txt": "Aide maintenue",
+     "sub": "au même<br>niveau"
+    },
+    "R": {
+     "txt": "Fin du soutien",
+     "sub": "sous toutes<br>ses formes"
+    }
+   },
+   {
+    "title": "La paix",
+    "chip": "La paix",
+    "icon": "shield",
+    "s": [
+     "La paix.",
+     "Retailleau estime qu'elle ne viendra que si Poutine est convaincu de ne pas pouvoir gagner.",
+     "Zemmour plaide pour la diplomatie et une levée des sanctions contre la Russie."
+    ],
+    "L": {
+     "txt": "Rapport de force",
+     "sub": "« Poutine ne doit pas<br>pouvoir gagner »"
+    },
+    "R": {
+     "txt": "Sanctions levées",
+     "sub": "et priorité à<br>la diplomatie"
+    }
+   },
+   {
+    "title": "L'agriculture",
+    "chip": "L'agriculture",
+    "icon": "bank",
+    "s": [
+     "L'agriculture.",
+     "Retailleau refuse d'intégrer l'Ukraine au marché agricole européen.",
+     "Zemmour n'a pas détaillé sa position sur ce point."
+    ],
+    "L": {
+     "txt": "Non à la PAC",
+     "sub": "pour l'Ukraine"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "sur ce point<br>à ce jour"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Retailleau, aide maintenue face à la Russie.",
+    "Zemmour, fin du soutien et levée des sanctions."
+   ],
+   "L": {
+    "txt": "Aide maintenue",
+    "sub": "mais pas dans la PAC"
+   },
+   "R": {
+    "txt": "Fin du soutien",
+    "sub": "+ levée des sanctions"
+   }
+  },
+  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hook2": [
+   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Retailleau ou Zemmour.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "52-lepen-attal",
+  "file": "52 Europe et Ukraine - Le Pen vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Europe et Ukraine : Le Pen ou Attal ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Gabriel Attal, candidat de Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "L'aide à l'Ukraine",
+    "icon": "euro",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Le Pen veut arrêter l'aide financière dans les six mois, en gardant un soutien matériel.",
+     "Attal reste sur une ligne de soutien, proche de celle d'Édouard Philippe."
+    ],
+    "L": {
+     "num": 6,
+     "suf": " mois",
+     "sub": "pour arrêter l'aide financière,<br>soutien matériel gardé"
+    },
+    "R": {
+     "txt": "Soutien",
+     "sub": "ligne proche<br>d'Édouard Philippe"
+    }
+   },
+   {
+    "title": "La Russie",
+    "chip": "La Russie",
+    "icon": "shield",
+    "s": [
+     "La Russie.",
+     "Le Pen n'a pas détaillé sa position sur les avoirs russes gelés.",
+     "Attal est favorable à leur saisie."
+    ],
+    "L": {
+     "txt": "Non détaillé",
+     "sub": "sur les avoirs<br>russes gelés"
+    },
+    "R": {
+     "txt": "Avoirs saisis",
+     "sub": "favorable à<br>leur saisie"
+    }
+   },
+   {
+    "title": "L'Union européenne",
+    "chip": "L'Union européenne",
+    "icon": "bank",
+    "s": [
+     "L'Union européenne.",
+     "Le Pen veut réduire de près de neuf milliards la contribution française.",
+     "Attal défend une volonté de puissance européenne."
+    ],
+    "L": {
+     "pre": "−",
+     "num": 8.9,
+     "dec": 1,
+     "suf": " Md€",
+     "sub": "de contribution<br>au budget de l'UE"
+    },
+    "R": {
+     "txt": "Puissance européenne",
+     "sub": "au cœur de<br>son projet"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, fin de l'aide financière et moins de contribution à l'UE.",
+    "Attal, soutien à l'Ukraine et Europe puissance."
+   ],
+   "L": {
+    "txt": "Fin de l'aide financière",
+    "sub": "+ contribution UE réduite"
+   },
+   "R": {
+    "txt": "Soutien à l'Ukraine",
+    "sub": "+ Europe puissance"
+   }
+  },
+  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hook2": [
+   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Le Pen ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "91-lepen-melenchon",
+  "file": "91 Europe et Ukraine - Le Pen vs Melenchon",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "hook": "Europe et Ukraine : Le Pen ou Mélenchon ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Jean-Luc Mélenchon, candidat de La France insoumise."
+  ],
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "L'aide à l'Ukraine",
+    "icon": "euro",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Le Pen veut arrêter l'aide financière dans les six mois, en gardant un soutien matériel.",
+     "Mélenchon soutient l'Ukraine tant que dure l'agression russe, avec trois lignes rouges."
+    ],
+    "L": {
+     "num": 6,
+     "suf": " mois",
+     "sub": "pour arrêter l'aide financière,<br>soutien matériel gardé"
+    },
+    "R": {
+     "txt": "3 lignes rouges",
+     "sub": "missiles longue portée, troupes<br>au sol, adhésion à l'UE"
+    }
+   },
+   {
+    "title": "L'OTAN",
+    "chip": "L'OTAN",
+    "icon": "shield",
+    "s": [
+     "L'OTAN.",
+     "Le Pen n'a pas détaillé sa position dans ses dernières annonces.",
+     "Mélenchon quitte le commandement intégré, puis l'OTAN par étapes."
+    ],
+    "L": {
+     "txt": "Non détaillé",
+     "sub": "dans ses dernières<br>annonces"
+    },
+    "R": {
+     "txt": "Sortie par étapes",
+     "sub": "d'abord du commandement<br>intégré"
+    }
+   },
+   {
+    "title": "L'Union européenne",
+    "chip": "L'Union européenne",
+    "icon": "bank",
+    "s": [
+     "L'Union européenne.",
+     "Le Pen veut réduire de près de neuf milliards la contribution française.",
+     "Mélenchon veut suspendre quatre règles européennes, dont le libre-échange."
+    ],
+    "L": {
+     "pre": "−",
+     "num": 8.9,
+     "dec": 1,
+     "suf": " Md€",
+     "sub": "de contribution<br>au budget de l'UE"
+    },
+    "R": {
+     "txt": "4 règles suspendues",
+     "sub": "dont le<br>libre-échange"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, fin de l'aide financière et moins de contribution à l'UE.",
+    "Mélenchon, sortie de l'OTAN et règles européennes suspendues."
+   ],
+   "L": {
+    "txt": "Fin de l'aide financière",
+    "sub": "+ contribution UE réduite"
+   },
+   "R": {
+    "txt": "Sortie de l'OTAN",
+    "sub": "+ règles européennes suspendues"
+   }
+  },
+  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hook2": [
+   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Le Pen ou Mélenchon.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "50-retailleau-attal",
+  "file": "50 Europe et Ukraine - Retailleau vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Europe et Ukraine : Retailleau ou Attal ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Bruno Retailleau, candidat des Républicains.",
+   "Gabriel Attal, candidat de Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "L'aide à l'Ukraine",
+    "icon": "euro",
+    "s": [
+     "L'aide à l'Ukraine : les deux la maintiennent.",
+     "Retailleau veut la garder au même niveau.",
+     "Attal reste sur une ligne de soutien, proche de celle d'Édouard Philippe."
+    ],
+    "L": {
+     "txt": "Aide maintenue",
+     "sub": "au même<br>niveau"
+    },
+    "R": {
+     "txt": "Soutien",
+     "sub": "ligne proche<br>d'Édouard Philippe"
+    },
+    "banner": {
+     "txt": "Point commun : soutenir l'Ukraine",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "La Russie",
+    "chip": "La Russie",
+    "icon": "shield",
+    "s": [
+     "La Russie.",
+     "Retailleau estime que la paix ne viendra que si Poutine est convaincu de ne pas pouvoir gagner.",
+     "Attal est favorable à la saisie des avoirs russes gelés."
+    ],
+    "L": {
+     "txt": "Rapport de force",
+     "sub": "« Poutine ne doit pas<br>pouvoir gagner »"
+    },
+    "R": {
+     "txt": "Avoirs saisis",
+     "sub": "favorable à<br>leur saisie"
+    }
+   },
+   {
+    "title": "L'agriculture",
+    "chip": "L'agriculture",
+    "icon": "bank",
+    "s": [
+     "L'agriculture.",
+     "Retailleau refuse d'intégrer l'Ukraine au marché agricole européen.",
+     "Attal n'a pas détaillé sa position sur ce point."
+    ],
+    "L": {
+     "txt": "Non à la PAC",
+     "sub": "pour l'Ukraine"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "sur ce point<br>à ce jour"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Retailleau, aide maintenue mais pas dans la PAC.",
+    "Attal, soutien et saisie des avoirs russes."
+   ],
+   "L": {
+    "txt": "Aide maintenue",
+    "sub": "mais pas dans la PAC"
+   },
+   "R": {
+    "txt": "Soutien",
+    "sub": "+ saisie des avoirs russes"
+   }
+  },
+  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hook2": [
+   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Retailleau ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "44-glucksmann-retailleau",
+  "file": "44 Energie - Glucksmann vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Énergie : Glucksmann ou Retailleau ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Raphaël Glucksmann, candidat de Place publique et du Parti socialiste.",
+   "Bruno Retailleau, candidat des Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Éolien et solaire",
+    "chip": "Éolien et solaire",
+    "icon": "chart",
+    "s": [
+     "L'éolien et le solaire.",
+     "Glucksmann défend leur développement.",
+     "Retailleau supprime leurs subventions : le nucléaire passe en priorité."
+    ],
+    "L": {
+     "txt": "Développement",
+     "sub": "des énergies<br>renouvelables"
+    },
+    "R": {
+     "txt": "Subventions supprimées",
+     "sub": "le nucléaire<br>en priorité"
+    }
+   },
+   {
+    "title": "La facture",
+    "chip": "La facture",
+    "icon": "euro",
+    "s": [
+     "La facture.",
+     "Glucksmann crée un chèque énergie de cinq cents euros pour six millions de familles.",
+     "Retailleau abroge le plan énergie du gouvernement, et promet dix pour cent de baisse du prix de l'électricité."
+    ],
+    "L": {
+     "num": 500,
+     "suf": " €",
+     "sub": "de chèque énergie pour<br>6 millions de familles"
+    },
+    "R": {
+     "pre": "−",
+     "num": 10,
+     "suf": " %",
+     "sub": "sur le prix de<br>l'électricité promis"
+    }
+   },
+   {
+    "title": "Les transports",
+    "chip": "Les transports",
+    "icon": "clock",
+    "s": [
+     "Les transports.",
+     "Glucksmann propose une voiture électrique en location sociale à cent euros par mois.",
+     "Retailleau n'a pas détaillé ce point."
+    ],
+    "L": {
+     "num": 100,
+     "suf": " €",
+     "sub": "par mois : voiture électrique<br>en location sociale"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "sur ce point<br>à ce jour"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Glucksmann mise sur les renouvelables et les aides.",
+    "Retailleau, sur le nucléaire et une électricité moins chère."
+   ],
+   "L": {
+    "txt": "Renouvelables",
+    "sub": "+ chèque énergie"
+   },
+   "R": {
+    "txt": "Nucléaire d'abord",
+    "sub": "+ 10 % de baisse promise"
+   }
+  },
+  "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ta facture d'énergie en 2027 ? Ça dépend de qui gagne : Glucksmann ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "92-lepen-retailleau",
+  "file": "92 Energie - Le Pen vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Énergie : Le Pen ou Retailleau ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Bruno Retailleau, candidat des Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Éolien et solaire",
+    "chip": "Éolien et solaire",
+    "icon": "chart",
+    "s": [
+     "L'éolien et le solaire : les deux coupent les subventions.",
+     "Le Pen veut arrêter de les subventionner à perte.",
+     "Retailleau supprime leurs subventions, et met le nucléaire en priorité."
+    ],
+    "L": {
+     "txt": "Fin des subventions",
+     "sub": "« à perte » pour l'éolien<br>et le solaire"
+    },
+    "R": {
+     "txt": "Subventions supprimées",
+     "sub": "le nucléaire<br>en priorité"
+    },
+    "banner": {
+     "txt": "Point commun : fin des subventions",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "La facture",
+    "chip": "La facture",
+    "icon": "euro",
+    "s": [
+     "La facture.",
+     "Le Pen baisse la TVA à cinq virgule cinq pour cent sur l'électricité, le gaz et le fioul.",
+     "Retailleau promet dix pour cent de baisse du prix de l'électricité."
+    ],
+    "L": {
+     "num": 5.5,
+     "dec": 1,
+     "suf": " %",
+     "sub": "de TVA sur électricité,<br>gaz, fioul"
+    },
+    "R": {
+     "pre": "−",
+     "num": 10,
+     "suf": " %",
+     "sub": "sur le prix de<br>l'électricité promis"
+    }
+   },
+   {
+    "title": "Le climat",
+    "chip": "Le climat",
+    "icon": "clock",
+    "s": [
+     "Le climat.",
+     "Le Pen vise la neutralité carbone avant 2050, avec un prêt à taux zéro pour les voitures propres.",
+     "Retailleau abroge le plan énergie du gouvernement, qui ferait selon lui monter les prix."
+    ],
+    "L": {
+     "txt": "Neutralité 2050",
+     "sub": "+ prêt à taux zéro<br>voitures propres"
+    },
+    "R": {
+     "txt": "Plan énergie abrogé",
+     "sub": "la programmation<br>du gouvernement"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, moins de TVA sur l'énergie.",
+    "Retailleau, le nucléaire d'abord et une électricité moins chère."
+   ],
+   "L": {
+    "txt": "TVA à 5,5 %",
+    "sub": "sur l'énergie"
+   },
+   "R": {
+    "txt": "Nucléaire d'abord",
+    "sub": "+ 10 % de baisse promise"
+   }
+  },
+  "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ta facture d'énergie en 2027 ? Ça dépend de qui gagne : Le Pen ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "46-lepen-glucksmann",
+  "file": "46 Energie - Le Pen vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "Énergie : Le Pen ou Glucksmann ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Raphaël Glucksmann, candidat de Place publique et du Parti socialiste."
+  ],
+  "themes": [
+   {
+    "title": "Éolien et solaire",
+    "chip": "Éolien et solaire",
+    "icon": "chart",
+    "s": [
+     "L'éolien et le solaire.",
+     "Le Pen veut arrêter de les subventionner à perte.",
+     "Glucksmann défend leur développement."
+    ],
+    "L": {
+     "txt": "Fin des subventions",
+     "sub": "« à perte » pour l'éolien<br>et le solaire"
+    },
+    "R": {
+     "txt": "Développement",
+     "sub": "des énergies<br>renouvelables"
+    }
+   },
+   {
+    "title": "La facture",
+    "chip": "La facture",
+    "icon": "euro",
+    "s": [
+     "La facture.",
+     "Le Pen baisse la TVA à cinq virgule cinq pour cent sur l'électricité, le gaz et le fioul.",
+     "Glucksmann crée un chèque énergie de cinq cents euros pour six millions de familles."
+    ],
+    "L": {
+     "num": 5.5,
+     "dec": 1,
+     "suf": " %",
+     "sub": "de TVA sur électricité,<br>gaz, fioul"
+    },
+    "R": {
+     "num": 500,
+     "suf": " €",
+     "sub": "de chèque énergie pour<br>6 millions de familles"
+    }
+   },
+   {
+    "title": "La voiture",
+    "chip": "La voiture",
+    "icon": "clock",
+    "s": [
+     "La voiture.",
+     "Le Pen ouvre le prêt à taux zéro aux voitures propres.",
+     "Glucksmann propose une voiture électrique en location sociale à cent euros par mois."
+    ],
+    "L": {
+     "txt": "Prêt à taux zéro",
+     "sub": "pour les<br>voitures propres"
+    },
+    "R": {
+     "num": 100,
+     "suf": " €",
+     "sub": "par mois : voiture électrique<br>en location sociale"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, moins de TVA sur l'énergie.",
+    "Glucksmann, des renouvelables et un chèque énergie."
+   ],
+   "L": {
+    "txt": "TVA à 5,5 %",
+    "sub": "sur l'énergie"
+   },
+   "R": {
+    "txt": "Chèque énergie",
+    "sub": "+ renouvelables"
+   }
+  },
+  "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ta facture d'énergie en 2027 ? Ça dépend de qui gagne : Le Pen ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "15-philippe-riner",
+  "file": "15 Pouvoir d'achat - Philippe vs Riner",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Teddy Riner",
+   "short": "RINER",
+   "ini": "TR",
+   "party": "Sans étiquette"
+  },
+  "hook": "Pouvoir d'achat : Philippe ou Riner ? On compare en quatre-vingt-dix secondes.",
+  "profils": [
+   "Édouard Philippe, candidat d'Horizons.",
+   "Teddy Riner, candidat sans étiquette."
+  ],
+  "themes": [
+   {
+    "title": "Le temps de travail",
+    "chip": "Le temps de travail",
+    "icon": "clock",
+    "s": [
+     "Le temps de travail : les deux veulent dépasser les trente-cinq heures.",
+     "Philippe revient sur les trente-cinq heures.",
+     "Riner veut sortir de leur cadre, sans les remettre en cause."
+    ],
+    "L": {
+     "txt": "Fin des 35 h",
+     "sub": "retour sur la<br>durée légale"
+    },
+    "R": {
+     "txt": "Hors du cadre",
+     "sub": "des 35 heures, sans<br>les supprimer"
+    },
+    "banner": {
+     "txt": "Point commun : dépasser les 35 heures",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Le salaire",
+    "chip": "Le salaire",
+    "icon": "euro",
+    "s": [
+     "Le salaire.",
+     "Philippe exonère de cotisations les heures supplémentaires.",
+     "Riner veut réduire l'écart entre le brut et le net, en allégeant les charges."
+    ],
+    "L": {
+     "txt": "Heures sup",
+     "sub": "exonérées de<br>cotisations"
+    },
+    "R": {
+     "txt": "Brut → net",
+     "sub": "écart réduit,<br>charges allégées"
+    }
+   },
+   {
+    "title": "Les familles",
+    "chip": "Les familles",
+    "icon": "bank",
+    "s": [
+     "Les familles.",
+     "Philippe crée une allocation de trois cent cinquante euros dès le premier enfant.",
+     "Riner n'a pas encore détaillé ce point."
+    ],
+    "L": {
+     "num": 350,
+     "suf": " €",
+     "sub": "d'allocation dès<br>le premier enfant"
+    },
+    "R": {
+     "txt": "Pas encore détaillé",
+     "sub": "programme complet<br>annoncé plus tard"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, travail et familles.",
+    "Riner, gagner plus en travaillant plus."
+   ],
+   "L": {
+    "txt": "Travail et familles",
+    "sub": "heures sup, 350 € par enfant"
+   },
+   "R": {
+    "txt": "Travailler plus",
+    "sub": "pour gagner plus"
+   }
+  },
+  "hq": "TON SALAIRE EN 2027 ?",
+  "hook2": [
+   "Ton salaire en 2027 ? Ça dépend de qui gagne : Philippe ou Riner.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ }
+]

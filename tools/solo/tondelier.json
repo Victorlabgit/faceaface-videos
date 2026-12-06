@@ -1,0 +1,94 @@
+[
+ {
+  "id": "solo-tondelier",
+  "file": "Si Tondelier gagne en 2027",
+  "C": {
+   "name": "Marine Tondelier",
+   "short": "TONDELIER",
+   "ini": "MT",
+   "party": "Les Écologistes"
+  },
+  "source": "Source : projet 2027 des Écologistes, via votons-2027.fr",
+  "hook": [
+   "Si Marine Tondelier gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "sub": "brut par mois de salaire minimum dès 2027",
+    "s": [
+     "Ton salaire.",
+     "Un salaire minimum à deux-mille euros brut par mois, dès 2027."
+    ],
+    "num": 2000,
+    "suf": " €"
+   },
+   {
+    "title": "TON LOYER",
+    "icon": "house",
+    "sub": "encadrement des loyers généralisé et pérennisé",
+    "s": [
+     "Ton loyer.",
+     "L'encadrement des loyers généralisé, partout."
+    ],
+    "txt": "ENCADRÉ"
+   },
+   {
+    "title": "TA VOITURE",
+    "icon": "car",
+    "sub": "maximum sur autoroute pour les voitures thermiques",
+    "s": [
+     "Ta voiture.",
+     "Si elle roule à l'essence ou au diesel, cent-dix kilomètres-heure maximum sur l'autoroute."
+    ],
+    "num": 110,
+    "suf": " km/h"
+   },
+   {
+    "title": "TON ASSIETTE",
+    "icon": "leaf",
+    "sub": "dans les cantines, et PFAS interdits",
+    "s": [
+     "Ton assiette.",
+     "Plus de produits ultra-transformés dans les cantines,",
+     "et les polluants éternels interdits."
+    ],
+    "txt": "0 ULTRA-TRANSFORMÉ"
+   },
+   {
+    "title": "TA SANTÉ",
+    "icon": "health",
+    "sub": "nouveaux centres de santé d'ici 2030",
+    "s": [
+     "Et la dernière : ta santé.",
+     "Deux-mille nouveaux centres de santé d'ici 2030."
+    ],
+    "num": 2000,
+    "suf": ""
+   }
+  ],
+  "proof": {
+   "title": "COMMENT ELLE PAIE",
+   "sub": "rétablissement de la fiscalité sur la grande fortune",
+   "s": [
+    "Pour payer, elle veut rétablir la fiscalité sur les grandes fortunes.",
+    "Le chiffrage complet n'est pas présenté sur ces mesures."
+   ],
+   "txt": "GRANDES FORTUNES"
+  },
+  "outro": {
+   "team": "Team Tondelier ou team contre ?",
+   "next": [
+    "Glucksmann",
+    "Mélenchon",
+    "Roussel"
+   ],
+   "s": [
+    "Team Tondelier ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

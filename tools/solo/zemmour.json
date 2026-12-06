@@ -1,0 +1,93 @@
+[
+ {
+  "id": "solo-zemmour",
+  "file": "Si Zemmour gagne en 2027",
+  "C": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "source": "Sources : Observ'Algérie (29/11/2026), L'Essentiel de l'Éco (sept. 2026), Public Sénat (16/11/2026), Selectra/CNews (3/10/2026)",
+  "hook": [
+   "Si Éric Zemmour gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "sub": "selon ses déclarations ; durée et décote pas encore précisées",
+    "s": [
+     "Ta retraite.",
+     "Soixante-quatre à soixante-cinq ans, selon ses déclarations.",
+     "La durée de cotisation n'est pas encore précisée."
+    ],
+    "txt": "64 À 65 ANS"
+   },
+   {
+    "title": "L'IMMIGRATION",
+    "icon": "passport",
+    "sub": "plus de départs que d'arrivées chaque année",
+    "s": [
+     "L'immigration.",
+     "Son objectif : plus de départs que d'arrivées chaque année."
+    ],
+    "txt": "IMMIGRATION NÉGATIVE"
+   },
+   {
+    "title": "L'EMPLOI",
+    "icon": "bank",
+    "sub": "des étrangers au chômage depuis un an",
+    "s": [
+     "L'emploi.",
+     "Les étrangers au chômage depuis un an seraient expulsés."
+    ],
+    "txt": "EXPULSION"
+   },
+   {
+    "title": "L'UKRAINE",
+    "icon": "globe",
+    "sub": "à l'Ukraine, et sanctions contre la Russie levées",
+    "s": [
+     "L'Ukraine.",
+     "Fin du soutien à l'Ukraine,",
+     "et levée des sanctions contre la Russie."
+    ],
+    "txt": "FIN DU SOUTIEN"
+   },
+   {
+    "title": "TON TRAVAIL",
+    "icon": "clock",
+    "sub": "« le système punit le travail »",
+    "s": [
+     "Et la dernière : ton travail.",
+     "Il dit que le système punit le travail, et veut qu'on travaille plus.",
+     "Les mesures précises ne sont pas encore publiées."
+    ],
+    "txt": "TRAVAILLER PLUS"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "son programme détaillé n'est pas encore publié",
+   "s": [
+    "Et pour payer ?",
+    "Son programme chiffré n'est pas encore publié."
+   ],
+   "txt": "PAS ENCORE CHIFFRÉ"
+  },
+  "outro": {
+   "team": "Team Zemmour ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Le Pen",
+    "Lisnard"
+   ],
+   "s": [
+    "Team Zemmour ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

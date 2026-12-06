@@ -1,0 +1,99 @@
+[
+ {
+  "id": "solo-villepin",
+  "file": "Si Villepin gagne en 2027",
+  "C": {
+   "name": "Dominique de Villepin",
+   "short": "VILLEPIN",
+   "ini": "DV",
+   "party": "La France humaniste"
+  },
+  "source": "Sources : Médi@terranée (22/11/2026), LCP (20/11/2026), d'après le programme « Réussir à nouveau »",
+  "hook": [
+   "Si Dominique de Villepin gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "sub": "nets en plus par mois en moyenne, à terme ; plus de 100 € au SMIC",
+    "s": [
+     "Ton salaire.",
+     "Deux-cents euros nets en plus par mois en moyenne, à terme,",
+     "en basculant des cotisations sur la CSG."
+    ],
+    "num": 200,
+    "suf": " €"
+   },
+   {
+    "title": "TON PLEIN",
+    "icon": "pump",
+    "sub": "au-dessus de ce prix au litre, les taxes sur le carburant baisseraient",
+    "s": [
+     "Ton plein.",
+     "Si le litre dépasse deux euros cinquante, les taxes baissent automatiquement."
+    ],
+    "num": 2.5,
+    "suf": " €",
+    "dec": 2
+   },
+   {
+    "title": "TES ÉTUDES",
+    "icon": "school",
+    "sub": "par mois de bourse d'autonomie de 18 à 25 ans, remboursable à taux zéro sous conditions",
+    "s": [
+     "Tes études.",
+     "Une bourse d'autonomie de quatre-cents euros par mois, de dix-huit à vingt-cinq ans,",
+     "remboursable à taux zéro selon tes revenus."
+    ],
+    "num": 400,
+    "suf": " €"
+   },
+   {
+    "title": "TA FACTURE",
+    "icon": "pump",
+    "sub": "annoncé sur la facture d'électricité",
+    "s": [
+     "Ta facture.",
+     "Moins quinze pour cent annoncés sur l'électricité,",
+     "avec des contrats basés sur le vrai coût de production."
+    ],
+    "num": -15,
+    "suf": " %"
+   },
+   {
+    "title": "TON HÉRITAGE",
+    "icon": "family",
+    "sub": "d'héritage en ligne directe sans droits de succession",
+    "s": [
+     "Et la dernière : ton héritage.",
+     "Jusqu'à un million d'euros transmis à tes enfants, zéro droit de succession."
+    ],
+    "num": 1000000,
+    "suf": " €"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "fiscales et sociales, et retour d'un impôt sur la fortune",
+   "s": [
+    "Pour payer, il veut supprimer les niches fiscales et sociales,",
+    "et rétablir un impôt sur la fortune."
+   ],
+   "txt": "FIN DES NICHES"
+  },
+  "outro": {
+   "team": "Team Villepin ou team contre ?",
+   "next": [
+    "Philippe",
+    "Attal",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Villepin ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

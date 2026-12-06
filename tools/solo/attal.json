@@ -1,0 +1,95 @@
+[
+ {
+  "id": "solo-attal",
+  "file": "Si Attal gagne en 2027",
+  "C": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "source": "Sources : Public Sénat (30/09 et 12/10/2026), Moneyvox (3/07/2026)",
+  "hook": [
+   "Si Gabriel Attal gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "sub": "remplacé par la durée de cotisation, avec décote et surcote",
+    "s": [
+     "Ta retraite.",
+     "Plus d'âge légal : c'est ta durée de cotisation qui compte,",
+     "avec une décote ou une surcote selon le moment où tu pars."
+    ],
+    "txt": "FIN DE L'ÂGE LÉGAL"
+   },
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "sub": "fin de la part salariale des cotisations vieillesse",
+    "s": [
+     "Ton salaire.",
+     "La part salariale des cotisations vieillesse supprimée :",
+     "il appelle ça le droit au brut."
+    ],
+    "txt": "DROIT AU BRUT"
+   },
+   {
+    "title": "TES IMPÔTS",
+    "icon": "bank",
+    "sub": "de hausse d'impôts promise",
+    "s": [
+     "Tes impôts.",
+     "Aucune hausse d'impôts promise,",
+     "malgré des économies massives."
+    ],
+    "num": 0,
+    "suf": " €"
+   },
+   {
+    "title": "TA SÉCURITÉ",
+    "icon": "shield",
+    "sub": "sa formule sur l'autorité",
+    "s": [
+     "Ta sécurité.",
+     "Sa règle : tu casses, tu répares."
+    ],
+    "txt": "TU CASSES, TU RÉPARES"
+   },
+   {
+    "title": "TA RETRAITE DEMAIN",
+    "icon": "chart",
+    "sub": "de capitalisation, modalités encore à préciser",
+    "s": [
+     "Et la dernière : ta retraite de demain.",
+     "Un vrai pilier par capitalisation,",
+     "mais les modalités ne sont pas encore précisées."
+    ],
+    "txt": "UN VRAI PILIER"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "d'économies sans hausse d'impôts, et 100 000 postes publics en moins",
+   "s": [
+    "Pour payer, il vise cent-vingt à cent-cinquante milliards d'économies,",
+    "et cent-mille postes publics en moins, hors école, armées, justice et police."
+   ],
+   "txt": "120 À 150 Md€"
+  },
+  "outro": {
+   "team": "Team Attal ou team contre ?",
+   "next": [
+    "Philippe",
+    "Glucksmann",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Attal ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

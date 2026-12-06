@@ -1,0 +1,96 @@
+[
+ {
+  "id": "solo-lisnard",
+  "file": "Si Lisnard gagne en 2027",
+  "C": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "source": "Sources : L'Essentiel de l'Éco, Public Sénat (12/10/2026), Euronews (9/10/2026)",
+  "hook": [
+   "Si David Lisnard gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "sub": "nets en plus par mois via la baisse des cotisations, puis 400 € à terme",
+    "s": [
+     "Ton salaire.",
+     "Deux-cents euros nets en plus par mois, grâce à la baisse des cotisations.",
+     "Et jusqu'à quatre-cents euros à terme."
+    ],
+    "num": 200,
+    "suf": " €"
+   },
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "sub": "conservée : pas de nouvel âge légal",
+    "s": [
+     "Ta retraite.",
+     "Pas de nouvel âge légal : la réforme de 2023 est conservée."
+    ],
+    "txt": "RÉFORME 2023"
+   },
+   {
+    "title": "TES AIDES",
+    "icon": "family",
+    "sub": "fusion des aides sociales, avec un plafond",
+    "s": [
+     "Tes aides.",
+     "Toutes les aides fusionnées en une allocation unique,",
+     "avec un plafond."
+    ],
+    "txt": "ALLOCATION UNIQUE"
+   },
+   {
+    "title": "TA SANTÉ",
+    "icon": "health",
+    "sub": "l'aide médicale d'État limitée aux soins urgents",
+    "s": [
+     "Ta santé.",
+     "L'aide médicale d'État pour les étrangers sans papiers serait limitée aux urgences."
+    ],
+    "txt": "AME → URGENCES"
+   },
+   {
+    "title": "TA PENSION",
+    "icon": "chart",
+    "sub": "au-dessus de ce montant, les pensions seraient désindexées",
+    "s": [
+     "Et la dernière : ta pension.",
+     "Au-dessus de deux-mille euros, les retraites ne suivraient plus l'inflation,",
+     "pour financer le passage à un tiers de capitalisation."
+    ],
+    "num": 2000,
+    "suf": " €"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "d'économies dès la première année, puis 200 Md€ par an",
+   "s": [
+    "Pour payer, il promet quatre-vingts milliards d'économies dès la première année,",
+    "puis deux-cents milliards par an."
+   ],
+   "num": 80,
+   "suf": " Md€"
+  },
+  "outro": {
+   "team": "Team Lisnard ou team contre ?",
+   "next": [
+    "Philippe",
+    "Retailleau",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Lisnard ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

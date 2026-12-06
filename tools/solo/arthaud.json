@@ -1,0 +1,92 @@
+[
+ {
+  "id": "solo-arthaud",
+  "file": "Si Arthaud gagne en 2027",
+  "C": {
+   "name": "Nathalie Arthaud",
+   "short": "ARTHAUD",
+   "ini": "NA",
+   "party": "Lutte ouvrière"
+  },
+  "source": "Source : dépliant de campagne de Lutte ouvrière (nov. 2026), via votons-2027.fr",
+  "hook": [
+   "Si Nathalie Arthaud gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "sub": "de SMIC, et salaires indexés sur l'inflation",
+    "s": [
+     "Ton salaire.",
+     "Un SMIC à deux-mille-deux-cents euros,",
+     "et des salaires qui suivent l'inflation."
+    ],
+    "num": 2200,
+    "suf": " €"
+   },
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "sub": "retraites et pensions augmentées et indexées sur l'inflation",
+    "s": [
+     "Ta retraite.",
+     "Retraites et pensions augmentées, et indexées sur les prix."
+    ],
+    "txt": "INDEXÉE"
+   },
+   {
+    "title": "TON EMPLOI",
+    "icon": "bank",
+    "sub": "licenciements et suppressions d'emplois interdits",
+    "s": [
+     "Ton emploi.",
+     "Licenciements et suppressions d'emplois interdits."
+    ],
+    "txt": "0 LICENCIEMENT"
+   },
+   {
+    "title": "TES TRAJETS",
+    "icon": "car",
+    "sub": "transports en commun gratuits",
+    "s": [
+     "Tes trajets.",
+     "Bus, métro, tram : les transports en commun gratuits."
+    ],
+    "txt": "GRATUITS"
+   },
+   {
+    "title": "TA SANTÉ",
+    "icon": "health",
+    "sub": "des maternités et hôpitaux de proximité fermés",
+    "s": [
+     "Et la dernière : ta santé.",
+     "Les maternités et hôpitaux de proximité fermés seraient rouverts."
+    ],
+    "txt": "RÉOUVERTURE"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT ELLE PAIE",
+   "sub": "des grandes entreprises, pour les salaires et les services publics",
+   "s": [
+    "Pour payer, elle veut prendre sur les profits des grandes entreprises,",
+    "et sur le budget de l'armée."
+   ],
+   "txt": "LES PROFITS"
+  },
+  "outro": {
+   "team": "Team Arthaud ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Roussel",
+    "Tondelier"
+   ],
+   "s": [
+    "Team Arthaud ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

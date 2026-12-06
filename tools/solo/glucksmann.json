@@ -1,0 +1,95 @@
+[
+ {
+  "id": "solo-glucksmann",
+  "file": "Si Glucksmann gagne en 2027",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "source": "Sources : Public Sénat (24/08 et 9/11/2026), Sud Radio, Les Énergies Renouvelables (28/08/2026)",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "sub": "sur les bas salaires : plus de net sur ta fiche de paie",
+    "s": [
+     "Ton salaire.",
+     "Moins de CSG sur les bas salaires, donc plus de net sur ta fiche de paie."
+    ],
+    "txt": "− CSG"
+   },
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "sub": "abrogée, avec des départs plus tôt pour les métiers pénibles",
+    "s": [
+     "Ta retraite.",
+     "La réforme de 2023 abrogée,",
+     "et des départs plus tôt pour les métiers pénibles."
+    ],
+    "txt": "RÉFORME 2023"
+   },
+   {
+    "title": "TA FACTURE",
+    "icon": "pump",
+    "sub": "de chèque énergie pour 6 millions de familles",
+    "s": [
+     "Ta facture d'énergie.",
+     "Un chèque énergie de cinq-cents euros pour six millions de familles."
+    ],
+    "num": 500,
+    "suf": " €"
+   },
+   {
+    "title": "TA VOITURE",
+    "icon": "car",
+    "sub": "par mois pour une voiture électrique en location sociale",
+    "s": [
+     "Ta voiture.",
+     "Une voiture électrique en location sociale, à cent euros par mois."
+    ],
+    "num": 100,
+    "suf": " €"
+   },
+   {
+    "title": "TES PAPIERS",
+    "icon": "passport",
+    "sub": "des sans-papiers qui travaillent, après une convention citoyenne",
+    "s": [
+     "Et la dernière : l'immigration.",
+     "Régularisation des sans-papiers qui travaillent,",
+     "et une convention citoyenne tirée au sort avant le vote du Parlement."
+    ],
+    "txt": "RÉGULARISATION"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "une fois sur les patrimoines au-delà de 100 M€, pour 200 Md€ d'investissements",
+   "s": [
+    "Pour payer, il veut taxer une fois à cinq pour cent les patrimoines au-delà de cent millions,",
+    "pour financer deux-cents milliards d'investissements."
+   ],
+   "num": 5,
+   "suf": " %"
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Philippe",
+    "Attal"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

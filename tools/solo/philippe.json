@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-philippe",
+  "file": "Si Philippe gagne en 2027",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "source": "Sources : Public Sénat (12/10 et 18/11/2026), Euronews (9/10/2026)",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "sub": "visés en moins de dix ans, avec 45 ans de cotisation",
+    "s": [
+     "Ta retraite.",
+     "Soixante-cinq ans, visés en moins de dix ans.",
+     "Avec quarante-cinq années de cotisation."
+    ],
+    "num": 65,
+    "suf": " ans"
+   },
+   {
+    "title": "TON TRAVAIL",
+    "icon": "clock",
+    "sub": "comme durée légale, et heures sup exonérées de cotisations",
+    "s": [
+     "Ton temps de travail.",
+     "Fin des trente-cinq heures comme durée légale.",
+     "Et tes heures sup seraient exonérées de cotisations."
+    ],
+    "txt": "FIN DES 35 H"
+   },
+   {
+    "title": "TES ENFANTS",
+    "icon": "family",
+    "sub": "d'allocation dès le premier enfant",
+    "s": [
+     "Tes enfants.",
+     "Une allocation de trois-cent-cinquante euros dès le premier enfant.",
+     "Aujourd'hui, les allocations familiales commencent au deuxième."
+    ],
+    "num": 350,
+    "suf": " €"
+   },
+   {
+    "title": "TON LOGEMENT",
+    "icon": "house",
+    "sub": "pour un premier achat avant 35 ans",
+    "s": [
+     "Ton premier logement.",
+     "Zéro frais de notaire pour un premier achat avant trente-cinq ans."
+    ],
+    "txt": "0 € DE NOTAIRE"
+   },
+   {
+    "title": "TON ÉPARGNE",
+    "icon": "euro",
+    "sub": "offerts à l'ouverture de ton premier contrat d'épargne retraite",
+    "s": [
+     "Et la dernière : ton épargne retraite.",
+     "Un fonds par capitalisation obligatoire,",
+     "et cinq-cents euros offerts à l'ouverture de ton premier contrat."
+    ],
+    "num": 500,
+    "suf": " €"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "postes de fonctionnaires en moins sur cinq ans, et une double règle d'or sur le déficit",
+   "s": [
+    "Pour payer, il prévoit deux-cent-cinquante-mille postes de fonctionnaires en moins sur cinq ans,",
+    "et une double règle d'or pour limiter le déficit."
+   ],
+   "num": 250000,
+   "suf": ""
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Attal",
+    "Lisnard",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

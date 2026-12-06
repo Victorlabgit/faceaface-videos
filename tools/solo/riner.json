@@ -1,0 +1,94 @@
+[
+ {
+  "id": "solo-riner",
+  "file": "Si Riner gagne en 2027",
+  "C": {
+   "name": "Teddy Riner",
+   "short": "RINER",
+   "ini": "TR",
+   "party": "Sans étiquette"
+  },
+  "source": "Sources : LCP (10/11/2026), Public Sénat (18/11/2026)",
+  "hook": [
+   "Si Teddy Riner gagne en 2027, voilà ce qui change pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "sub": "écart réduit grâce à moins de charges",
+    "s": [
+     "Ton salaire.",
+     "Moins de charges, pour réduire l'écart entre ton brut et ton net."
+    ],
+    "txt": "BRUT → NET"
+   },
+   {
+    "title": "TON TRAVAIL",
+    "icon": "clock",
+    "sub": "possible, sans supprimer les 35 heures",
+    "s": [
+     "Ton temps de travail.",
+     "Pouvoir sortir du cadre des trente-cinq heures,",
+     "sans les supprimer."
+    ],
+    "txt": "HORS DES 35 H"
+   },
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "sub": "maintenue, une part de capitalisation pas exclue",
+    "s": [
+     "Ta retraite.",
+     "La répartition maintenue, une part de capitalisation pas exclue.",
+     "Il dit que le système actuel ne tient pas."
+    ],
+    "txt": "RÉPARTITION"
+   },
+   {
+    "title": "TES IMPÔTS",
+    "icon": "bank",
+    "sub": "« dépenser moins, réinjecter mieux »",
+    "s": [
+     "Tes impôts.",
+     "Pas de nouveaux impôts.",
+     "Sa ligne : dépenser moins, réinjecter mieux."
+    ],
+    "txt": "0 NOUVEL IMPÔT"
+   },
+   {
+    "title": "TA SÉCURITÉ",
+    "icon": "shield",
+    "sub": "« ne pas laisser la rue aux voyous »",
+    "s": [
+     "Et la dernière : ta sécurité.",
+     "L'autorité de l'État d'abord :",
+     "ne pas laisser la rue aux voyous."
+    ],
+    "txt": "AUTORITÉ"
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "sub": "son programme complet est annoncé pour plus tard",
+   "s": [
+    "Et les chiffres ?",
+    "Son programme complet est annoncé pour plus tard."
+   ],
+   "txt": "PAS ENCORE CHIFFRÉ"
+  },
+  "outro": {
+   "team": "Team Riner ou team contre ?",
+   "next": [
+    "Attal",
+    "Philippe",
+    "Mélenchon"
+   ],
+   "s": [
+    "Team Riner ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

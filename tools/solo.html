@@ -93,7 +93,7 @@ R.hook=$(`<div class="scene">
 ORDER.push('hook');
 const prog=document.getElementById('prog');
 CFG.mesures.forEach((m,i)=>{const id='m'+i; prog.appendChild($('<i><b></b></i>'));
-  const len=(m.txt||fmtNum(m.num,m.dec)+(m.suf||'')).length; const fs=len>9?125:len>6?180:230;
+  const len=(m.txt||fmtNum(m.num,m.dec)+(m.suf||'')).length; const fs=Math.min(230,Math.floor(830/(len*0.64)));
   const sc=$(`<div class="scene"><div class="abs mtag">${i===NM-1?'LA DERNIÈRE':'MESURE '+(i+1)+' / '+NM}</div>
    <div class="abs H mtitle" style="font-size:${Math.min(120,Math.floor(760/(m.title.length*0.66)))}px">${m.title}</div>${icon(m.icon,'ticon')}
    <div class="abs vcard"><div class="bar"></div><div class="val" style="font-size:${fs}px"></div><div class="vsub">${m.sub}</div></div></div>`);
@@ -102,7 +102,7 @@ CFG.mesures.forEach((m,i)=>{const id='m'+i; prog.appendChild($('<i><b></b></i>')
 // PROOF
 {const m=CFG.proof;R.proof=$(`<div class="scene"><div class="abs mtag" style="color:var(--P)">${m.title}</div>
  <div class="abs H mtitle" style="font-size:80px">Le financement</div>${icon('scale','ticon')}
- <div class="abs vcard"><div class="bar" style="background:var(--P)"></div><div class="val" style="font-size:190px;color:var(--P)"></div><div class="vsub">${m.sub}</div></div></div>`);
+ <div class="abs vcard"><div class="bar" style="background:var(--P)"></div><div class="val" style="font-size:${Math.min(190,Math.floor(830/(((m.txt||fmtNum(m.num,m.dec)+(m.suf||"")).length)*0.64)))}px;color:var(--P)"></div><div class="vsub">${m.sub}</div></div></div>`);
  R.proof._val=R.proof.querySelector('.val');R.proof._card=R.proof.querySelector('.vcard');R.proof._ic=R.proof.querySelector('.ticon');ORDER.push('proof');}
 // OUTRO
 R.outro=$(`<div class="scene">
