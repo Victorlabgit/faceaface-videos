@@ -54,4 +54,4 @@ Icônes disponibles : hourglass, euro, passport, bank, chart, clock, shield, che
 
 ## Miniature TikTok
 
-La 1re image des vidéos est noire. Dans Buffer, toujours régler `thumbnailOffset: 3000` (ms), l'écran où l'on voit les deux noms avec le VS et les pions.
+TikTok ignore le réglage de miniature envoyé par Buffer et prend la 1re image. render2.py rend donc l'image 0 avec l'écran « noms + VS » (seek à 3 s), invisible à la lecture (1/30 s). Dans Buffer, laisser `thumbnailOffset: 0`.
