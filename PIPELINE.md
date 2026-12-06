@@ -46,7 +46,7 @@ Icônes disponibles : hourglass, euro, passport, bank, chart, clock, shield, che
 4. Copier les MP4 dans `videos/AAAA-MM-JJ/` (noms sans accents ni espaces), commit + push sur `main`. Lien public : `https://raw.githubusercontent.com/Victorlabgit/faceaface-videos/main/videos/…`.
 5. Mettre à jour le calendrier : statut « Produite », sources, date de publication prévue.
 6. Envoyer le lot à l'utilisateur pour validation (vidéos + sources + légendes). **Ne rien programmer avant son « ok ».**
-7. Après validation : programmer dans Buffer (organisation 682f7fb2792ca6778c6a2f85, chaîne TikTok mypharmaia 6b1467d58541f09ecb5b3c94), `mode: customScheduled`, `schedulingType: automatic`, `metadata.tiktok.isAiGenerated: true`, aux créneaux 8 h, 12 h, 17 h, 19 h, 21 h (Europe/Paris). L'offre Buffer gratuite limite à 10 posts programmés : ne pas dépasser. Passer les lignes en « Validée ».
+7. Après validation : programmer dans Buffer (organisation 682f7fb2792ca6778c6a2f85, chaîne TikTok mypharmaia 6b1467d58541f09ecb5b3c94), `mode: customScheduled`, `schedulingType: automatic`, `metadata.tiktok.isAiGenerated: true`, aux créneaux 12 h, 17 h, 21 h (Europe/Paris, 3 posts par jour depuis le 6/12/2026). L'offre Buffer gratuite limite à 10 posts programmés : ne pas dépasser. Passer les lignes en « Validée ».
 
 ### Légende type
 
