@@ -1,3 +1,5 @@
 tools/out/
 tools/final/
 __pycache__/
+tools/out_v2/
+tools/final_v2/
