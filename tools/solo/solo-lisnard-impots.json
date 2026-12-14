@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-lisnard-impots",
+  "file": "Si Lisnard gagne en 2027 - Impôts",
+  "C": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "source": "Sources : Planet (30/10/2026), L'Essentiel de l'Éco (15/11 et 9/12/2026)",
+  "hook": [
+   "Si David Lisnard gagne en 2027, voilà ce qui change pour tes impôts.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES COTISATIONS",
+    "icon": "euro",
+    "num": 47,
+    "suf": " %",
+    "sub": "du coût d'un salarié en prélèvements (35 % ailleurs) : il veut les baisser",
+    "s": [
+     "Tes cotisations.",
+     "Selon lui, les prélèvements pèsent quarante-sept pour cent du coût d'un salarié, contre trente-cinq ailleurs.",
+     "Il veut les baisser fortement."
+    ]
+   },
+   {
+    "title": "TON ÉPARGNE",
+    "icon": "chart",
+    "num": 25,
+    "suf": " %",
+    "sub": "de flat tax au lieu de 31,4 %, étendue aux revenus des loyers",
+    "s": [
+     "Ton épargne.",
+     "La flat tax sur tes placements descend à vingt-cinq pour cent,",
+     "et elle s'appliquerait aussi aux loyers."
+    ]
+   },
+   {
+    "title": "TA MAISON",
+    "icon": "house",
+    "txt": "FIN DES DROITS",
+    "sub": "de mutation, l'essentiel des frais de notaire quand tu achètes un logement",
+    "s": [
+     "Ta maison.",
+     "Suppression des droits de mutation, la plus grosse part des frais de notaire quand tu achètes.",
+     "L'IFI serait aussi supprimé."
+    ]
+   },
+   {
+    "title": "TON EMPLOYEUR",
+    "icon": "bank",
+    "txt": "11,5 MD€",
+    "sub": "d'impôts de production en moins : C3S puis CVAE supprimées",
+    "s": [
+     "Ton employeur.",
+     "Onze milliards et demi d'impôts de production en moins pour les entreprises,",
+     "avec la suppression de la C3S, puis de la CVAE."
+    ]
+   },
+   {
+    "title": "TON HÉRITAGE",
+    "icon": "family",
+    "num": 0,
+    "suf": " €",
+    "sub": "de droits de succession entre parents et enfants, sans plafond",
+    "s": [
+     "Et la dernière : ton héritage.",
+     "Zéro droit de succession entre parents et enfants, sans plafond.",
+     "Aujourd'hui, pour deux-cent-mille euros reçus par un enfant unique, c'est environ dix-huit mille euros d'impôt."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "10 À 14 MD€",
+   "sub": "par an perdus avec la fin des droits de succession ; détail des économies non publié",
+   "s": [
+    "La fin des droits de succession en ligne directe coûterait dix à quatorze milliards par an, selon Planet.",
+    "Il promet deux-cents milliards d'économies, mais leur détail n'est pas encore publié."
+   ]
+  },
+  "outro": {
+   "team": "Team Lisnard ou team contre ?",
+   "next": [
+    "Zemmour",
+    "Retailleau",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Lisnard ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

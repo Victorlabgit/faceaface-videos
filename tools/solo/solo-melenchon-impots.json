@@ -1,0 +1,99 @@
+[
+ {
+  "id": "solo-melenchon-impots",
+  "file": "Si Melenchon gagne en 2027 - Tes impots",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Sources : L'Essentiel de l'Éco (28/11 et 10/12/2026), programme L'Avenir en commun",
+  "hook": [
+   "Si Jean-Luc Mélenchon gagne en 2027, voilà ce qui change pour tes impôts.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TAXE D'HABITATION",
+    "icon": "house",
+    "num": 80,
+    "suf": " %",
+    "sub": "des ménages exonérés : elle revient, progressive selon tes revenus et ton logement",
+    "s": [
+     "Ta taxe d'habitation.",
+     "Elle revient, mais progressive, selon tes revenus et ton logement.",
+     "Quatre-vingts pour cent des ménages en seraient exonérés."
+    ]
+   },
+   {
+    "title": "TON ÉPARGNE",
+    "icon": "chart",
+    "txt": "FIN FLAT TAX",
+    "sub": "intérêts, dividendes et plus-values taxés comme ton salaire",
+    "s": [
+     "Ton épargne.",
+     "Fin de la flat tax : intérêts, dividendes et plus-values taxés comme ton salaire.",
+     "Recette attendue : neuf milliards."
+    ]
+   },
+   {
+    "title": "TON COUPLE",
+    "icon": "family",
+    "txt": "FIN QUOTIENT",
+    "sub": "conjugal pour les couples mariés ou pacsés, crédit d'impôt par enfant",
+    "s": [
+     "Ton couple.",
+     "Fin du quotient conjugal, qui calcule l'impôt du couple ensemble.",
+     "À la place, un crédit d'impôt par enfant, sans montant publié."
+    ]
+   },
+   {
+    "title": "LES GROS HÉRITAGES",
+    "icon": "bank",
+    "num": 12,
+    "suf": " M€",
+    "sub": "maximum hérités sur toute une vie, dons compris",
+    "s": [
+     "Les gros héritages.",
+     "Un plafond : douze millions d'euros maximum reçus sur toute une vie,",
+     "en comptant tous les dons."
+    ]
+   },
+   {
+    "title": "TON HÉRITAGE",
+    "icon": "euro",
+    "num": 150000,
+    "suf": " €",
+    "sub": "en dessous, zéro droit de succession",
+    "s": [
+     "Et la dernière : ton héritage.",
+     "Si tu hérites de moins de cent-cinquante-mille euros,",
+     "zéro droit de succession."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "num": 20,
+   "suf": " Md€",
+   "sub": "attendus des héritages dès 2027. Seuil de 150 000 € : par succession ou par héritier ? Non précisé.",
+   "s": [
+    "Sur les héritages, LFI attend vingt milliards dès 2027.",
+    "Mais le seuil de cent-cinquante-mille euros, par succession ou par héritier, n'est pas précisé."
+   ]
+  },
+  "outro": {
+   "team": "Team LFI ou team contre ?",
+   "next": [
+    "Glucksmann",
+    "Roussel",
+    "Le Pen"
+   ],
+   "s": [
+    "Team LFI ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

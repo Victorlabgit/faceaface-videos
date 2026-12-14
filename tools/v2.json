@@ -1357,35 +1357,36 @@
     "icon": "hourglass",
     "s": [
      "L'âge de départ.",
-     "Le Pen revient à soixante-deux ans, et soixante pour les carrières longues.",
-     "Lisnard garde la réforme de 2023, sans nouvel âge légal."
+     "Le Pen : entre soixante et soixante-deux ans, selon l'âge où tu as commencé à travailler.",
+     "Lisnard : âge légal à soixante-cinq ans, détail de sa réforme promis d'ici janvier."
     ],
     "L": {
-     "num": 62,
-     "suf": " ans",
-     "sub": "60 ans si carrière<br>commencée avant 20 ans"
+     "txt": "60 à 62 ans",
+     "sub": "selon l'âge de ton<br>premier emploi stable"
     },
     "R": {
-     "txt": "Réforme 2023",
-     "sub": "conservée, pas de<br>nouvel âge légal"
+     "num": 65,
+     "suf": " ans",
+     "sub": "âge légal visé,<br>détail d'ici janvier"
     }
    },
    {
     "title": "La capitalisation",
     "chip": "La capitalisation",
-    "icon": "euro",
+    "icon": "chart",
     "s": [
      "La capitalisation : les deux en veulent.",
-     "Le Pen crée une part de capitalisation obligatoire.",
-     "Lisnard veut qu'environ un tiers des pensions en vienne."
+     "Le Pen crée un compte obligatoire si tu as cinquante-deux ans ou moins, abondé d'environ cinq cents euros par an.",
+     "Lisnard bascule trois points de cotisation sur vingt-sept vers la capitalisation."
     ],
     "L": {
-     "txt": "Part obligatoire",
-     "sub": "de capitalisation"
+     "txt": "≤ 52 ans",
+     "sub": "compte obligatoire,<br>≈ 500 € par an"
     },
     "R": {
-     "txt": "≈ 1/3 des pensions",
-     "sub": "par capitalisation<br>collective obligatoire"
+     "num": 3,
+     "suf": " points",
+     "sub": "de cotisation sur 27<br>en capitalisation"
     },
     "banner": {
      "txt": "Point commun : une part de capitalisation",
@@ -1399,32 +1400,50 @@
     "icon": "bank",
     "s": [
      "Le financement.",
-     "Le Pen chiffre le coût de sa réforme à neuf milliards d'euros par an.",
-     "Lisnard gèle la revalorisation des pensions au-dessus de deux mille euros par mois."
+     "Le Pen chiffre sa réforme à dix-huit virgule six milliards bruts en 2032, dix virgule un nets selon le RN.",
+     "Lisnard estime la transition vers la capitalisation à trente milliards, payés par des économies."
     ],
     "L": {
-     "num": 9,
-     "suf": " Md€",
-     "sub": "par an,<br>selon son chiffrage"
+     "txt": "18,6 Md€",
+     "sub": "bruts en 2032,<br>10,1 nets selon le RN"
     },
     "R": {
-     "txt": "Pensions > 2 000 €",
-     "sub": "désindexées pour<br>financer la transition"
+     "num": 30,
+     "suf": " Md€",
+     "sub": "pour la transition,<br>payés par des économies"
+    }
+   },
+   {
+    "title": "Ta pension",
+    "chip": "Ta pension",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta pension.",
+     "Le Pen indexe toutes les pensions sur l'inflation pendant cinq ans.",
+     "Lisnard, en dernier recours, augmente moins que l'inflation les pensions au-dessus de deux mille deux cents euros."
+    ],
+    "L": {
+     "txt": "Indexées",
+     "sub": "toutes les pensions,<br>pendant 5 ans"
+    },
+    "R": {
+     "txt": "> 2 200 €",
+     "sub": "hausse sous l'inflation,<br>en dernier recours"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Le Pen, retour à soixante-deux ans.",
-    "Lisnard, réforme de 2023 conservée et un tiers de capitalisation."
+    "En résumé : Le Pen, départ entre soixante et soixante-deux ans, et un compte par capitalisation.",
+    "Lisnard, soixante-cinq ans, et trois points de cotisation en capitalisation."
    ],
    "L": {
-    "txt": "62 ans",
-    "sub": "+ une part de capitalisation"
+    "txt": "60 à 62 ans",
+    "sub": "+ capitalisation obligatoire"
    },
    "R": {
-    "txt": "Réforme 2023 + capitalisation",
-    "sub": "un tiers des pensions"
+    "txt": "65 ans",
+    "sub": "+ 3 points de capitalisation"
    }
   },
   "hq": "TA RETRAITE, À QUEL ÂGE ?",
@@ -1461,12 +1480,14 @@
     "icon": "euro",
     "s": [
      "Le salaire.",
-     "Philippe exonère de cotisations les heures supplémentaires, et revient sur les trente-cinq heures.",
-     "Lisnard baisse les cotisations : environ deux cents euros nets de plus par mois, puis quatre cents."
+     "Philippe exonère les heures au-delà de trente-cinq heures : plus de mille euros par an au Smic, pour deux heures de plus par semaine.",
+     "Lisnard baisse les cotisations : environ deux cents euros nets de plus par mois, puis quatre cents à terme."
     ],
     "L": {
-     "txt": "Heures sup",
-     "sub": "exonérées · retour<br>sur les 35 heures"
+     "pre": "+",
+     "num": 1000,
+     "suf": " €",
+     "sub": "par an au Smic,<br>pour 2 h de plus/sem."
     },
     "R": {
      "pre": "+",
@@ -1476,55 +1497,60 @@
     }
    },
    {
-    "title": "Les familles",
-    "chip": "Les familles",
+    "title": "Les allocations",
+    "chip": "Les allocations",
     "icon": "clock",
     "s": [
-     "Les familles.",
-     "Philippe crée une allocation de trois cent cinquante euros dès le premier enfant, selon les revenus.",
-     "Lisnard fusionne les aides dans une allocation sociale unique, plafonnée."
+     "Les allocations.",
+     "Philippe crée une allocation familiale de trois cent cinquante euros par mois, dès le premier enfant.",
+     "Lisnard fusionne les aides sociales en une allocation unique, plafonnée à une part du Smic."
     ],
     "L": {
      "num": 350,
      "suf": " €",
-     "sub": "d'allocation dès<br>le premier enfant"
+     "sub": "par mois dès<br>le premier enfant"
     },
     "R": {
      "txt": "Allocation unique",
-     "sub": "fusion des aides,<br>avec un plafond"
+     "sub": "aides fusionnées,<br>plafond lié au Smic"
     }
    },
    {
-    "title": "Le logement et l'impôt",
-    "chip": "Le logement et l'impôt",
+    "title": "Les frais de notaire",
+    "chip": "Les frais de notaire",
     "icon": "bank",
     "s": [
-     "Le logement et l'impôt.",
-     "Philippe supprime les frais de notaire pour un premier achat avant trente-cinq ans.",
-     "Lisnard baisse les impôts de production avec une partie des économies."
+     "Et le dernier point : les frais de notaire.",
+     "Philippe les supprime si tu as moins de trente-cinq ans.",
+     "Lisnard supprime les droits de mutation, la plus grosse part de ces frais."
     ],
     "L": {
      "txt": "0 frais de notaire",
-     "sub": "premier achat<br>avant 35 ans"
+     "sub": "si tu as<br>moins de 35 ans"
     },
     "R": {
-     "txt": "Impôts de production",
-     "sub": "en baisse, financés<br>par les économies"
+     "txt": "0 droit de mutation",
+     "sub": "la plus grosse part<br>des frais de notaire"
+    },
+    "banner": {
+     "txt": "Point commun : moins de frais de notaire",
+     "si": 0,
+     "dt": 1.0
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Philippe mise sur le travail et les familles.",
-    "Lisnard, sur la baisse des cotisations pour augmenter le net."
+    "En résumé : Philippe mise sur les heures en plus et les familles.",
+    "Lisnard, sur la baisse des cotisations et une allocation unique."
    ],
    "L": {
-    "txt": "Travail et familles",
-    "sub": "heures sup, 350 € par enfant"
+    "txt": "Heures sup + familles",
+    "sub": "350 € dès le 1er enfant"
    },
    "R": {
-    "txt": "Plus de salaire net",
-    "sub": "cotisations en baisse"
+    "txt": "Cotisations en baisse",
+    "sub": "+200 € nets par mois"
    }
   },
   "hq": "TON SALAIRE EN 2027 ?",
@@ -1560,20 +1586,24 @@
     "chip": "Le salaire net",
     "icon": "euro",
     "s": [
-     "Le salaire net : les deux veulent l'augmenter.",
-     "Glucksmann baisse la CSG sur les bas salaires.",
-     "Attal supprime la part salariale des cotisations vieillesse."
+     "Le salaire net : les deux baissent la CSG.",
+     "Glucksmann la rend progressive : jusqu'à cent cinquante euros nets de plus par mois, sous quatre mille euros.",
+     "Attal la supprime sur les salaires : jusqu'à deux cent soixante-dix euros nets de plus par mois."
     ],
     "L": {
-     "txt": "− CSG",
-     "sub": "sur les<br>bas salaires"
+     "pre": "+",
+     "num": 150,
+     "suf": " €",
+     "sub": "nets par mois au plus,<br>sous 4 000 € de salaire"
     },
     "R": {
-     "txt": "Droit au brut",
-     "sub": "fin de la part salariale<br>des cotisations vieillesse"
+     "pre": "+",
+     "num": 270,
+     "suf": " €",
+     "sub": "nets par mois au plus,<br>CSG supprimée"
     },
     "banner": {
-     "txt": "Point commun : augmenter le net",
+     "txt": "Point commun : baisser la CSG",
      "si": 0,
      "dt": 1.0
     }
@@ -1584,51 +1614,51 @@
     "icon": "bank",
     "s": [
      "Le financement.",
-     "Glucksmann taxe le pour cent des plus gros héritages, pour quinze milliards d'euros.",
-     "Attal finance par des économies sur les dépenses sociales et une réforme de l'assurance chômage."
+     "Glucksmann taxe les méga-héritages, environ un pour cent des héritiers, pour quinze milliards d'euros.",
+     "Attal chiffre sa mesure à cinquante milliards, couverts par des économies de fonctionnement."
     ],
     "L": {
      "num": 15,
      "suf": " Md€",
-     "sub": "via les 1 % des plus<br>gros héritages"
+     "sub": "de taxe sur les<br>méga-héritages"
     },
     "R": {
-     "txt": "Économies sociales",
-     "sub": "+ réforme de<br>l'assurance chômage"
+     "num": 50,
+     "suf": " Md€",
+     "sub": "de coût, couvert<br>par des économies"
     }
    },
    {
-    "title": "Les autres leviers",
-    "chip": "Les autres leviers",
-    "icon": "chart",
+    "title": "Les parents solos",
+    "chip": "Les parents solos",
+    "icon": "shield",
     "s": [
-     "Les autres leviers.",
-     "Glucksmann prévoit un chèque énergie de cinq cents euros pour six millions de familles.",
-     "Attal vise un salaire médian au niveau de celui des États-Unis."
+     "Et le dernier point : les parents solos.",
+     "Glucksmann veut un statut légal, avec des droits, pour les familles monoparentales.",
+     "Attal défiscalise les pensions alimentaires perçues par les mères seules."
     ],
     "L": {
-     "num": 500,
-     "suf": " €",
-     "sub": "de chèque énergie pour<br>6 millions de familles"
+     "txt": "Statut légal",
+     "sub": "pour les familles<br>monoparentales"
     },
     "R": {
-     "txt": "Salaire médian",
-     "sub": "visé au niveau<br>des États-Unis"
+     "txt": "0 impôt",
+     "sub": "sur les pensions<br>alimentaires perçues"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Glucksmann, moins de CSG et taxation des gros héritages.",
-    "Attal, des cotisations en moins et des économies sociales."
+    "En résumé : Glucksmann, une CSG progressive payée par les gros héritages.",
+    "Attal, la CSG supprimée sur les salaires, payée par des économies."
    ],
    "L": {
-    "txt": "− CSG, + taxe héritages",
-    "sub": "et chèque énergie"
+    "txt": "CSG progressive",
+    "sub": "+ taxe sur les méga-héritages"
    },
    "R": {
-    "txt": "Droit au brut",
-    "sub": "financé par des économies"
+    "txt": "CSG supprimée",
+    "sub": "+ économies de fonctionnement"
    }
   },
   "hq": "TON SALAIRE EN 2027 ?",
@@ -1662,11 +1692,11 @@
    {
     "title": "Le regroupement familial",
     "chip": "Le regroupement familial",
-    "icon": "passport",
+    "icon": "family",
     "s": [
      "Le regroupement familial : les deux veulent le stopper.",
      "Le Pen veut y mettre fin.",
-     "Philippe instaure un moratoire."
+     "Philippe propose un moratoire pendant tout le quinquennat."
     ],
     "L": {
      "txt": "Fin",
@@ -1674,7 +1704,7 @@
     },
     "R": {
      "txt": "Moratoire",
-     "sub": "sur le regroupement<br>familial"
+     "sub": "pendant<br>le quinquennat"
     },
     "banner": {
      "txt": "Point commun : stopper le regroupement familial",
@@ -1688,54 +1718,54 @@
     "icon": "chart",
     "s": [
      "Les entrées.",
-     "Le Pen veut un référendum pour arrêter l'immigration incontrôlée.",
-     "Philippe divise par deux le nombre de titres de séjour délivrés."
+     "Le Pen veut un référendum constitutionnel sur l'immigration.",
+     "Philippe veut diviser par deux l'immigration légale."
     ],
     "L": {
      "txt": "Référendum",
-     "sub": "sur l'immigration"
+     "sub": "constitutionnel<br>sur l'immigration"
     },
     "R": {
-     "txt": "Titres ÷ 2",
-     "sub": "de séjour délivrés<br>chaque année"
+     "txt": "Immigration ÷ 2",
+     "sub": "moins de 200 000<br>titres par an"
     }
    },
    {
-    "title": "Les priorités",
-    "chip": "Les priorités",
-    "icon": "bank",
+    "title": "Le travail",
+    "chip": "Le travail",
+    "icon": "passport",
     "s": [
-     "Les priorités.",
-     "Le Pen défend la priorité nationale, notamment pour le logement social et les APL.",
-     "Philippe veut une immigration choisie par quotas, dans la restauration, les hôpitaux et l'agriculture."
+     "Et le dernier : le travail.",
+     "Le Pen veut qu'un étranger sans emploi depuis un an quitte la France.",
+     "Philippe garde une immigration de travail : des dizaines de milliers de personnes."
     ],
     "L": {
-     "txt": "Priorité nationale",
-     "sub": "logement social,<br>APL réservées aux Français"
+     "txt": "1 an sans emploi",
+     "sub": "= départ<br>de France"
     },
     "R": {
-     "txt": "Immigration choisie",
-     "sub": "quotas : restauration,<br>hôpitaux, agriculture"
+     "txt": "Immigration de travail",
+     "sub": "maintenue : des dizaines<br>de milliers de personnes"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Le Pen, référendum et priorité nationale.",
-    "Philippe, deux fois moins de titres de séjour et des quotas par métier."
+    "En résumé : Le Pen, fin du regroupement familial et référendum.",
+    "Philippe, moratoire et immigration légale divisée par deux."
    ],
    "L": {
     "txt": "Référendum",
-    "sub": "+ priorité nationale"
+    "sub": "+ fin du regroupement familial"
    },
    "R": {
-    "txt": "Titres ÷ 2",
-    "sub": "+ quotas par métier"
+    "txt": "Immigration ÷ 2",
+    "sub": "+ moratoire sur le regroupement"
    }
   },
   "hq": "IMMIGRATION : ÇA CHANGE QUOI ?",
   "hook2": [
-   "Immigration : ce qui changerait vraiment selon qui gagne, Le Pen ou Philippe.",
+   "Tes papiers ou ton boulot en 2027 ? Ça dépend de qui gagne : Le Pen ou Philippe.",
    "Attends le dernier point, il te concerne directement."
   ]
  },
@@ -1762,13 +1792,13 @@
   ],
   "themes": [
    {
-    "title": "Les sans-papiers et les chômeurs",
-    "chip": "Les sans-papiers et les chômeurs",
+    "title": "Les sans-papiers",
+    "chip": "Les sans-papiers",
     "icon": "passport",
     "s": [
-     "Les étrangers sans emploi ou sans papiers.",
-     "Mélenchon veut régulariser les travailleurs sans papiers, les étudiants et les parents d'enfants scolarisés.",
-     "Zemmour veut qu'un étranger au chômage depuis un an quitte la France, même en situation régulière."
+     "Les sans-papiers.",
+     "Mélenchon régularise les travailleurs, les étudiants et les parents d'enfants scolarisés.",
+     "Zemmour expulse les sans-papiers, les déboutés de l'asile et les étrangers condamnés."
     ],
     "L": {
      "txt": "Régularisation",
@@ -1776,45 +1806,65 @@
     },
     "R": {
      "txt": "Expulsion",
-     "sub": "des étrangers au chômage<br>depuis un an"
+     "sub": "sans-papiers, déboutés,<br>étrangers condamnés"
     }
    },
    {
-    "title": "Les titres de séjour",
-    "chip": "Les titres de séjour",
+    "title": "Les expulsions",
+    "chip": "Les expulsions",
     "icon": "chart",
     "s": [
-     "Les titres de séjour.",
+     "Les expulsions.",
+     "Mélenchon supprime les centres de rétention administrative.",
+     "Zemmour vise deux millions d'immigrés en moins en cinq ans."
+    ],
+    "L": {
+     "txt": "Fin des CRA",
+     "sub": "remplacés par des<br>structures d'accompagnement"
+    },
+    "R": {
+     "pre": "−",
+     "num": 2,
+     "suf": " millions",
+     "sub": "d'immigrés<br>en cinq ans"
+    }
+   },
+   {
+    "title": "Ton titre de séjour",
+    "chip": "Ton titre de séjour",
+    "icon": "family",
+    "s": [
+     "Et le dernier : ton titre de séjour.",
      "Mélenchon fait de la carte de dix ans le titre de référence.",
-     "Zemmour veut une immigration négative : plus de départs que d'arrivées."
+     "Zemmour expulse les étrangers au chômage depuis plus de six mois, même en règle."
     ],
     "L": {
      "txt": "Carte de 10 ans",
      "sub": "comme titre<br>de référence"
     },
     "R": {
-     "txt": "Immigration négative",
-     "sub": "plus de départs<br>que d'arrivées"
+     "txt": "6 mois de chômage",
+     "sub": "= expulsion,<br>même en règle"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Mélenchon, régularisation et titres de séjour longs.",
-    "Zemmour, plus de départs que d'arrivées."
+    "En résumé : Mélenchon, régularisation et titres de dix ans.",
+    "Zemmour, expulsions et deux millions d'immigrés en moins."
    ],
    "L": {
     "txt": "Régulariser",
-    "sub": "et stabiliser les titres"
+    "sub": "+ carte de 10 ans"
    },
    "R": {
-    "txt": "Immigration négative",
-    "sub": "et expulsion des chômeurs étrangers"
+    "txt": "Expulser",
+    "sub": "+ 2 millions d'immigrés en moins"
    }
   },
   "hq": "IMMIGRATION : ÇA CHANGE QUOI ?",
   "hook2": [
-   "Immigration : ce qui changerait vraiment selon qui gagne, Mélenchon ou Zemmour.",
+   "Tes papiers en 2027 ? Ça dépend de qui gagne : Mélenchon ou Zemmour.",
    "Attends le dernier point, il te concerne directement."
   ]
  },
@@ -1847,15 +1897,16 @@
     "s": [
      "Les sans-papiers : les deux veulent régulariser ceux qui travaillent.",
      "Mélenchon y ajoute les étudiants et les parents d'enfants scolarisés.",
-     "Glucksmann cible les sans-papiers qui travaillent."
+     "Glucksmann vise environ trois cent mille travailleurs, avec six mois de travail."
     ],
     "L": {
      "txt": "Régularisation large",
      "sub": "travailleurs, étudiants,<br>parents d'enfants scolarisés"
     },
     "R": {
-     "txt": "Travailleurs",
-     "sub": "régularisation des<br>sans-papiers qui travaillent"
+     "num": 300000,
+     "suf": "",
+     "sub": "travailleurs environ,<br>6 mois d'activité"
     },
     "banner": {
      "txt": "Point commun : régulariser les travailleurs",
@@ -1869,36 +1920,54 @@
     "icon": "chart",
     "s": [
      "La méthode.",
-     "Mélenchon fait de la carte de séjour de dix ans le titre de référence.",
-     "Glucksmann veut une convention citoyenne tirée au sort, dont le Parlement votera les propositions."
+     "Mélenchon abroge les dernières lois sur l'asile et l'immigration.",
+     "Glucksmann veut une convention citoyenne tirée au sort, puis un vote du Parlement."
+    ],
+    "L": {
+     "txt": "Abrogation",
+     "sub": "des dernières lois<br>asile et immigration"
+    },
+    "R": {
+     "txt": "Convention citoyenne",
+     "sub": "tirée au sort, puis<br>vote du Parlement"
+    }
+   },
+   {
+    "title": "Ton titre de séjour",
+    "chip": "Ton titre de séjour",
+    "icon": "family",
+    "s": [
+     "Et le dernier : ton titre de séjour.",
+     "Mélenchon fait de la carte de dix ans le titre de référence.",
+     "Glucksmann donne une carte de séjour salarié aux travailleurs régularisés."
     ],
     "L": {
      "txt": "Carte de 10 ans",
      "sub": "comme titre<br>de référence"
     },
     "R": {
-     "txt": "Convention citoyenne",
-     "sub": "tirée au sort, puis<br>vote du Parlement"
+     "txt": "Carte salarié",
+     "sub": "pour les travailleurs<br>régularisés"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Mélenchon, une régularisation large.",
-    "Glucksmann, des travailleurs régularisés et un débat confié aux citoyens."
+    "En résumé : Mélenchon, une régularisation large et des titres de dix ans.",
+    "Glucksmann, des travailleurs régularisés et une convention citoyenne."
    ],
    "L": {
     "txt": "Régularisation large",
     "sub": "+ carte de 10 ans"
    },
    "R": {
-    "txt": "Convention citoyenne",
-    "sub": "+ régularisation des travailleurs"
+    "txt": "Travailleurs régularisés",
+    "sub": "+ convention citoyenne"
    }
   },
   "hq": "IMMIGRATION : ÇA CHANGE QUOI ?",
   "hook2": [
-   "Immigration : ce qui changerait vraiment selon qui gagne, Mélenchon ou Glucksmann.",
+   "Tes papiers en 2027 ? Ça dépend de qui gagne : Mélenchon ou Glucksmann.",
    "Attends le dernier point, il te concerne directement."
   ]
  },
@@ -1925,33 +1994,13 @@
   ],
   "themes": [
    {
-    "title": "Le salaire",
-    "chip": "Le salaire",
-    "icon": "euro",
-    "s": [
-     "Le salaire.",
-     "Lisnard baisse les cotisations : environ deux cents euros nets de plus par mois.",
-     "Retailleau exonère les heures supplémentaires de cotisations, pour vingt et un milliards d'euros."
-    ],
-    "L": {
-     "pre": "+",
-     "num": 200,
-     "suf": " €",
-     "sub": "nets par mois,<br>puis 400 € à terme"
-    },
-    "R": {
-     "txt": "Heures sup",
-     "sub": "exonérées : 21 Md€<br>rendus aux ménages"
-    }
-   },
-   {
     "title": "Les aides sociales",
     "chip": "Les aides sociales",
-    "icon": "clock",
+    "icon": "family",
     "s": [
      "Les aides sociales : les deux veulent les plafonner.",
      "Lisnard les fusionne dans une allocation unique, plafonnée.",
-     "Retailleau les plafonne à soixante-dix pour cent du Smic."
+     "Retailleau plafonne leur total à soixante-dix pour cent du Smic."
     ],
     "L": {
      "txt": "Allocation unique",
@@ -1973,39 +2022,59 @@
     "chip": "Les entreprises",
     "icon": "bank",
     "s": [
-     "Les entreprises : les deux baissent les impôts de production.",
-     "Lisnard y consacre vingt pour cent des économies réalisées.",
-     "Retailleau les réduit de trente milliards d'euros."
+     "Les entreprises : les deux suppriment des impôts de production.",
+     "Lisnard supprime la contribution sociale de solidarité et la CVAE.",
+     "Retailleau n'a pas encore précisé lesquels."
     ],
     "L": {
-     "num": 20,
-     "suf": " %",
-     "sub": "des économies<br>pour les entreprises"
+     "txt": "C3S + CVAE",
+     "sub": "supprimées"
     },
     "R": {
-     "num": 30,
-     "suf": " Md€",
-     "sub": "d'impôts de<br>production en moins"
+     "txt": "Non détaillé",
+     "sub": "impôts de production<br>visés pas précisés"
     },
     "banner": {
      "txt": "Point commun : moins d'impôts de production",
      "si": 0,
      "dt": 1.0
     }
+   },
+   {
+    "title": "Ton salaire",
+    "chip": "Ton salaire",
+    "icon": "euro",
+    "s": [
+     "Et le dernier : ton salaire net.",
+     "Lisnard baisse la CSG des actifs de trois points.",
+     "Retailleau baisse les cotisations : cinq cents euros nets par an au salaire médian."
+    ],
+    "L": {
+     "pre": "−",
+     "num": 3,
+     "suf": " pts",
+     "sub": "de CSG pour<br>les actifs"
+    },
+    "R": {
+     "pre": "+",
+     "num": 500,
+     "suf": " €",
+     "sub": "nets par an au<br>salaire médian"
+    }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Lisnard mise sur la baisse des cotisations.",
-    "Retailleau, sur les heures supplémentaires exonérées."
+    "En résumé : Lisnard, moins de CSG et une allocation unique.",
+    "Retailleau, moins de cotisations et des aides plafonnées."
    ],
    "L": {
-    "txt": "Plus de salaire net",
-    "sub": "cotisations en baisse"
+    "txt": "CSG − 3 points",
+    "sub": "+ allocation unique plafonnée"
    },
    "R": {
-    "txt": "Heures sup exonérées",
-    "sub": "aides plafonnées à 70 % du Smic"
+    "txt": "+ 500 € par an",
+    "sub": "+ aides plafonnées à 70 % du Smic"
    }
   },
   "hq": "TON SALAIRE EN 2027 ?",
@@ -2042,8 +2111,8 @@
     "icon": "euro",
     "s": [
      "Le salaire.",
-     "Mélenchon porte le Smic à mille sept cents euros nets.",
-     "Retailleau exonère les heures supplémentaires de cotisations."
+     "Mélenchon porte le Smic à mille sept cents euros nets, tout de suite.",
+     "Retailleau exonère les heures au-delà de trente-cinq heures : jusqu'à trois cents euros nets de plus par mois."
     ],
     "L": {
      "num": 1700,
@@ -2051,8 +2120,10 @@
      "sub": "de Smic net<br>par mois"
     },
     "R": {
-     "txt": "Heures sup",
-     "sub": "exonérées de<br>cotisations"
+     "pre": "+",
+     "num": 300,
+     "suf": " €",
+     "sub": "nets par mois au plus,<br>via les heures sup"
     }
    },
    {
@@ -2061,13 +2132,13 @@
     "icon": "clock",
     "s": [
      "Les aides.",
-     "Mélenchon crée une garantie d'autonomie au niveau du seuil de pauvreté, mille trois cent trente-sept euros.",
-     "Retailleau plafonne les aides sociales à soixante-dix pour cent du Smic."
+     "Mélenchon crée une garantie d'autonomie de mille trois cent trente-sept euros par mois, le seuil de pauvreté.",
+     "Retailleau plafonne le total des aides sociales à soixante-dix pour cent du Smic."
     ],
     "L": {
      "num": 1337,
      "suf": " €",
-     "sub": "de garantie<br>d'autonomie"
+     "sub": "de garantie<br>d'autonomie par mois"
     },
     "R": {
      "num": 70,
@@ -2076,37 +2147,38 @@
     }
    },
    {
-    "title": "Les prix et le logement",
-    "chip": "Les prix et le logement",
+    "title": "Ta facture d'énergie",
+    "chip": "Ta facture d'énergie",
     "icon": "bank",
     "s": [
-     "Les prix et le logement.",
-     "Mélenchon veut bloquer les prix, et augmenter les APL de dix pour cent.",
-     "Retailleau rend vingt et un milliards d'euros aux ménages via les heures supplémentaires."
+     "Et le dernier point : ta facture d'énergie.",
+     "Mélenchon rend gratuite une première tranche d'électricité, de gaz et d'eau.",
+     "Retailleau promet une baisse de dix pour cent du prix de l'électricité."
     ],
     "L": {
-     "txt": "Prix bloqués",
-     "sub": "+ APL et point<br>d'indice + 10 %"
+     "txt": "1re tranche gratuite",
+     "sub": "électricité, gaz<br>et eau"
     },
     "R": {
-     "num": 21,
-     "suf": " Md€",
-     "sub": "rendus aux ménages<br>via les heures sup"
+     "pre": "−",
+     "num": 10,
+     "suf": " %",
+     "sub": "sur le prix<br>de l'électricité"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Mélenchon augmente le Smic et bloque les prix.",
-    "Retailleau mise sur les heures supplémentaires et plafonne les aides."
+    "En résumé : Mélenchon, Smic à mille sept cents euros et une tranche d'énergie gratuite.",
+    "Retailleau, heures sup sans cotisations et aides plafonnées."
    ],
    "L": {
     "txt": "Smic à 1 700 €",
-    "sub": "et prix bloqués"
+    "sub": "+ 1re tranche d'énergie gratuite"
    },
    "R": {
     "txt": "Heures sup exonérées",
-    "sub": "aides plafonnées"
+    "sub": "+ aides plafonnées à 70 % du Smic"
    }
   },
   "hq": "TON SALAIRE EN 2027 ?",
@@ -2144,7 +2216,7 @@
     "s": [
      "Dépenses ou économies.",
      "Mélenchon prévoit cent six milliards de recettes en plus, et quatre-vingt-deux milliards de dépenses nouvelles.",
-     "Lisnard vise quatre-vingts milliards d'économies dès la première année."
+     "Lisnard vise quatre-vingts milliards d'économies dès la première année, puis deux cents milliards par an."
     ],
     "L": {
      "num": 106,
@@ -2164,15 +2236,15 @@
     "s": [
      "Les impôts.",
      "Mélenchon rétablit l'ISF avec un volet climatique, et crée quatorze tranches d'impôt sur le revenu.",
-     "Lisnard baisse les impôts de production."
+     "Lisnard ramène la flat tax à vingt-cinq pour cent, et baisse les impôts de production."
     ],
     "L": {
      "txt": "ISF climatique",
      "sub": "+ 14 tranches<br>d'impôt sur le revenu"
     },
     "R": {
-     "txt": "Impôts de production",
-     "sub": "en baisse"
+     "txt": "Flat tax à 25 %",
+     "sub": "+ impôts de production<br>en baisse"
     }
    },
    {
@@ -2181,16 +2253,18 @@
     "icon": "euro",
     "s": [
      "La dette.",
-     "Mélenchon veut geler la dette détenue par la Banque centrale européenne, puis la convertir en dette perpétuelle à taux zéro.",
-     "Lisnard consacre une partie des économies au désendettement."
+     "Mélenchon consacre vingt-cinq milliards à la dette en deux mille vingt-sept, et gèle la part détenue par la BCE.",
+     "Lisnard consacre quarante milliards par an à la dette, en fin de quinquennat."
     ],
     "L": {
-     "txt": "Dette perpétuelle",
-     "sub": "part détenue par la BCE,<br>à taux zéro"
+     "num": 25,
+     "suf": " Md€",
+     "sub": "pour la dette en 2027,<br>part BCE gelée"
     },
     "R": {
-     "txt": "Désendettement",
-     "sub": "financé par une part<br>des économies"
+     "num": 40,
+     "suf": " Md€",
+     "sub": "par an pour la dette,<br>fin de quinquennat"
     }
    }
   ],
@@ -2243,7 +2317,7 @@
     "s": [
      "Les fonctionnaires : les deux réduisent les effectifs.",
      "Philippe supprime deux cent cinquante mille postes sur le quinquennat.",
-     "Retailleau ne remplace pas quatre cent mille départs à la retraite."
+     "Retailleau ne remplace pas quatre cent mille départs à la retraite, d'ici deux mille trente-deux."
     ],
     "L": {
      "pre": "−",
@@ -2254,7 +2328,7 @@
     "R": {
      "num": 400000,
      "suf": "",
-     "sub": "départs à la retraite<br>non remplacés"
+     "sub": "départs à la retraite<br>non remplacés d'ici 2032"
     },
     "banner": {
      "txt": "Point commun : moins de fonctionnaires",
@@ -2268,18 +2342,18 @@
     "icon": "bank",
     "s": [
      "Les impôts de production : les deux les baissent.",
-     "Philippe les réduit de cinquante milliards, en baissant d'autant les aides aux entreprises.",
-     "Retailleau les réduit de trente milliards d'euros."
+     "Philippe les réduit de cinquante milliards par an, en baissant d'autant les aides aux entreprises.",
+     "Retailleau rend trente milliards aux entreprises, notamment en supprimant des impôts de production."
     ],
     "L": {
      "num": 50,
      "suf": " Md€",
-     "sub": "en moins, financés par<br>moins d'aides aux entreprises"
+     "sub": "par an, financés par<br>moins d'aides"
     },
     "R": {
      "num": 30,
      "suf": " Md€",
-     "sub": "d'impôts de<br>production en moins"
+     "sub": "rendus aux entreprises,<br>dont impôts de production"
     },
     "banner": {
      "txt": "Point commun : moins d'impôts de production",
@@ -2318,7 +2392,7 @@
    ],
    "L": {
     "txt": "250 000 postes en moins",
-    "sub": "+ 50 Md€ d'impôts en moins"
+    "sub": "+ 50 Md€ d'impôts de production en moins"
    },
    "R": {
     "txt": "197 Md€ d'économies",
@@ -2400,12 +2474,12 @@
     "icon": "euro",
     "s": [
      "La dette.",
-     "Mélenchon veut transformer la dette détenue par la Banque centrale européenne en dette perpétuelle à taux zéro.",
-     "Attal vise un déficit sous trois pour cent avant 2032, et zéro en 2037."
+     "Mélenchon gèle la dette détenue par la BCE, et consacre vingt-cinq milliards à la réduire en deux mille vingt-sept.",
+     "Attal vise un déficit sous trois pour cent avant deux mille trente-deux, et zéro en deux mille trente-sept."
     ],
     "L": {
-     "txt": "Dette perpétuelle",
-     "sub": "part détenue par la BCE,<br>à taux zéro"
+     "txt": "Part BCE gelée",
+     "sub": "+ 25 Md€ pour<br>la dette en 2027"
     },
     "R": {
      "txt": "Déficit à 0 %",
@@ -2461,8 +2535,8 @@
     "icon": "chart",
     "s": [
      "Les économies.",
-     "Le Pen vise cent quarante milliards d'économies nettes d'ici 2032.",
-     "Retailleau prévoit cent quatre-vingt-dix-sept milliards d'économies sur cinq ans."
+     "Le Pen vise cent quarante milliards d'économies nettes d'ici deux mille trente-deux.",
+     "Retailleau prévoit cent quatre-vingt-dix-sept milliards d'économies d'ici deux mille trente-deux."
     ],
     "L": {
      "num": 140,
@@ -2472,7 +2546,7 @@
     "R": {
      "num": 197,
      "suf": " Md€",
-     "sub": "d'économies<br>sur cinq ans"
+     "sub": "d'économies<br>d'ici 2032"
     }
    },
    {
@@ -2481,18 +2555,18 @@
     "icon": "euro",
     "s": [
      "Les baisses d'impôts.",
-     "Le Pen promet trente milliards de baisses d'impôts.",
-     "Retailleau rend cinquante-six milliards en allègements, pour les entreprises et les ménages."
+     "Le Pen promet au moins trente milliards de baisses d'impôts.",
+     "Retailleau rend cinquante et un milliards, aux entreprises et aux ménages."
     ],
     "L": {
      "num": 30,
      "suf": " Md€",
-     "sub": "de baisses<br>d'impôts"
+     "sub": "de baisses<br>d'impôts, au moins"
     },
     "R": {
-     "num": 56,
+     "num": 51,
      "suf": " Md€",
-     "sub": "d'allègements : entreprises<br>et ménages"
+     "sub": "rendus : 30 entreprises,<br>21 ménages"
     }
    },
    {
@@ -2501,12 +2575,12 @@
     "icon": "bank",
     "s": [
      "La règle d'or : les deux passent par un référendum.",
-     "Le Pen inscrirait la règle d'or dans la Constitution dès la première année.",
+     "Le Pen ferait voter la règle d'or par référendum, dans les douze mois après l'élection.",
      "Retailleau l'inscrirait aussi dans la Constitution par référendum."
     ],
     "L": {
      "txt": "Règle d'or",
-     "sub": "référendum dès<br>la première année"
+     "sub": "référendum dans<br>les 12 mois"
     },
     "R": {
      "txt": "Règle d'or",
@@ -2521,8 +2595,8 @@
   ],
   "recap": {
    "s": [
-    "En résumé : Le Pen, cent quarante milliards d'économies d'ici 2032.",
-    "Retailleau, près de deux cents milliards sur cinq ans."
+    "En résumé : Le Pen, cent quarante milliards d'économies d'ici deux mille trente-deux.",
+    "Retailleau, près de deux cents milliards d'économies sur cinq ans."
    ],
    "L": {
     "txt": "140 Md€ d'économies",
@@ -2530,7 +2604,7 @@
    },
    "R": {
     "txt": "197 Md€ d'économies",
-    "sub": "+ 56 Md€ d'allègements"
+    "sub": "+ 51 Md€ d'allègements"
    }
   },
   "hq": "TES IMPÔTS EN 2027 ?",
@@ -2567,8 +2641,8 @@
     "icon": "chart",
     "s": [
      "Le grand chiffre.",
-     "Le Pen vise cent quarante milliards d'économies d'ici 2032.",
-     "Glucksmann veut deux cents milliards d'investissements publics dès le début du quinquennat."
+     "Le Pen vise cent quarante milliards d'économies nettes d'ici deux mille trente-deux.",
+     "Glucksmann prévoit deux cents milliards d'investissements publics sur le quinquennat."
     ],
     "L": {
      "num": 140,
@@ -2578,7 +2652,7 @@
     "R": {
      "num": 200,
      "suf": " Md€",
-     "sub": "d'investissements<br>publics"
+     "sub": "d'investissements publics<br>sur le quinquennat"
     }
    },
    {
@@ -2587,14 +2661,14 @@
     "icon": "bank",
     "s": [
      "Les impôts.",
-     "Le Pen promet trente milliards de baisses d'impôts.",
-     "Glucksmann crée une contribution exceptionnelle de cinq pour cent sur les patrimoines de plus de cent millions."
+     "Le Pen promet trente milliards de baisses d'impôts sur le quinquennat.",
+     "Glucksmann prélève une fois cinq pour cent des patrimoines de plus de cent millions."
     ],
     "L": {
      "pre": "−",
      "num": 30,
      "suf": " Md€",
-     "sub": "d'impôts"
+     "sub": "d'impôts sur<br>le quinquennat"
     },
     "R": {
      "num": 5,
@@ -2607,8 +2681,8 @@
     "chip": "L'Europe",
     "icon": "euro",
     "s": [
-     "L'Europe.",
-     "Le Pen veut réduire de près de neuf milliards la contribution française au budget européen.",
+     "Et le dernier : l'Europe.",
+     "Le Pen veut réduire de huit virgule neuf milliards la contribution française à l'Union européenne.",
      "Glucksmann veut une taxe européenne sur les superprofits pétroliers et gaziers."
     ],
     "L": {
@@ -2627,7 +2701,7 @@
   "recap": {
    "s": [
     "En résumé : Le Pen, des économies et des baisses d'impôts.",
-    "Glucksmann, des investissements financés par les plus grandes fortunes."
+    "Glucksmann, des investissements et une contribution des plus grandes fortunes."
    ],
    "L": {
     "txt": "Économies",
@@ -2635,12 +2709,12 @@
    },
    "R": {
     "txt": "Investissements",
-    "sub": "financés par les grandes fortunes"
+    "sub": "+ 5 % une fois sur les patrimoines > 100 M€"
    }
   },
   "hq": "TES IMPÔTS EN 2027 ?",
   "hook2": [
-   "Tes impôts et la dette en 2027 ? Ça dépend de qui gagne : Le Pen ou Glucksmann.",
+   "Tes impôts en 2027 ? Ça dépend de qui gagne : Le Pen ou Glucksmann.",
    "Attends le dernier point, il te concerne directement."
   ]
  },
@@ -3581,20 +3655,20 @@
     "chip": "Le temps de travail",
     "icon": "clock",
     "s": [
-     "Le temps de travail : les deux veulent dépasser les trente-cinq heures.",
-     "Philippe revient sur les trente-cinq heures.",
-     "Riner veut sortir de leur cadre, sans les remettre en cause."
+     "Le temps de travail : les deux veulent assouplir les trente-cinq heures.",
+     "Philippe laisse chaque entreprise fixer sa durée du travail par accord.",
+     "Riner veut sortir du cadre figé des trente-cinq heures, sans le remettre en question."
     ],
     "L": {
-     "txt": "Fin des 35 h",
-     "sub": "retour sur la<br>durée légale"
+     "txt": "Par accord",
+     "sub": "durée fixée dans<br>chaque entreprise"
     },
     "R": {
      "txt": "Hors du cadre",
      "sub": "des 35 heures, sans<br>les supprimer"
     },
     "banner": {
-     "txt": "Point commun : dépasser les 35 heures",
+     "txt": "Point commun : assouplir les 35 heures",
      "si": 0,
      "dt": 1.0
     }
@@ -3605,12 +3679,12 @@
     "icon": "euro",
     "s": [
      "Le salaire.",
-     "Philippe exonère de cotisations les heures supplémentaires.",
+     "Philippe exonère d'impôt et de cotisations salariales les heures au-delà de trente-cinq heures.",
      "Riner veut réduire l'écart entre le brut et le net, en allégeant les charges."
     ],
     "L": {
      "txt": "Heures sup",
-     "sub": "exonérées de<br>cotisations"
+     "sub": "sans impôt ni<br>cotisations salariales"
     },
     "R": {
      "txt": "Brut → net",
@@ -3622,33 +3696,33 @@
     "chip": "Les familles",
     "icon": "bank",
     "s": [
-     "Les familles.",
-     "Philippe crée une allocation de trois cent cinquante euros dès le premier enfant.",
-     "Riner n'a pas encore détaillé ce point."
+     "Et le dernier point : les familles.",
+     "Philippe crée une allocation de trois cent cinquante euros par mois, dès le premier enfant.",
+     "Riner n'a pas encore détaillé ce point : son programme est annoncé prochainement."
     ],
     "L": {
      "num": 350,
      "suf": " €",
-     "sub": "d'allocation dès<br>le premier enfant"
+     "sub": "par mois dès<br>le premier enfant"
     },
     "R": {
      "txt": "Pas encore détaillé",
-     "sub": "programme complet<br>annoncé plus tard"
+     "sub": "programme annoncé<br>prochainement"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Philippe, travail et familles.",
-    "Riner, gagner plus en travaillant plus."
+    "En résumé : Philippe, des heures en plus exonérées et une aide dès le premier enfant.",
+    "Riner, sortir du cadre des trente-cinq heures et alléger les charges."
    ],
    "L": {
-    "txt": "Travail et familles",
-    "sub": "heures sup, 350 € par enfant"
+    "txt": "Heures sup + familles",
+    "sub": "350 € dès le 1er enfant"
    },
    "R": {
     "txt": "Travailler plus",
-    "sub": "pour gagner plus"
+    "sub": "charges allégées"
    }
   },
   "hq": "TON SALAIRE EN 2027 ?",

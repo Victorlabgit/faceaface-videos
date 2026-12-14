@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-arthaud-salaire",
+  "file": "Si Arthaud gagne en 2027 - Ton salaire",
+  "C": {
+   "name": "Nathalie Arthaud",
+   "short": "ARTHAUD",
+   "ini": "NA",
+   "party": "Lutte ouvrière"
+  },
+  "source": "Source : dépliant de campagne de Nathalie Arthaud (3/11/2026), lutte-ouvriere.org",
+  "hook": [
+   "Si Nathalie Arthaud gagne en 2027, voilà ce qui change pour ton salaire.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SMIC",
+    "icon": "euro",
+    "num": 2200,
+    "suf": " €",
+    "sub": "net minimum, et un salaire au-dessus de ce montant pour chacun",
+    "s": [
+     "Ton SMIC.",
+     "Deux-mille-deux-cents euros net minimum,",
+     "et un salaire au-dessus de ce montant pour chacun."
+    ]
+   },
+   {
+    "title": "TA FICHE DE PAIE",
+    "icon": "chart",
+    "txt": "INDEXÉE",
+    "sub": "salaires, retraites et pensions indexés sur l'inflation",
+    "s": [
+     "Ta fiche de paie.",
+     "Ton salaire serait indexé sur l'inflation :",
+     "quand les prix montent, il monte aussi."
+    ]
+   },
+   {
+    "title": "TA PETITE BOÎTE",
+    "icon": "bank",
+    "txt": "LES GROS",
+    "sub": "hausse payée par les donneurs d'ordre, bailleurs et banquiers des petites entreprises",
+    "s": [
+     "Tu bosses dans une petite boîte ?",
+     "Pour elle, la hausse doit être payée par les grosses entreprises qui la font travailler,",
+     "par ses bailleurs et par ses banquiers."
+    ]
+   },
+   {
+    "title": "TES HORAIRES",
+    "icon": "hourglass",
+    "txt": "SANS PERTE",
+    "sub": "le travail réparti entre tous contre le chômage, sans perte de salaire",
+    "s": [
+     "Tes horaires.",
+     "Le travail serait réparti entre tous, contre le chômage,",
+     "sans perte de salaire."
+    ]
+   },
+   {
+    "title": "LES COMPTES",
+    "icon": "scale",
+    "txt": "PUBLICS",
+    "sub": "fin du secret commercial et bancaire, comptes des entreprises rendus publics",
+    "s": [
+     "Et la dernière : les comptes de ta boîte.",
+     "Fin du secret commercial et bancaire.",
+     "Tu pourrais voir combien elle paie d'impôts, et où va l'argent."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT ELLE PAIE",
+   "num": 73.9,
+   "dec": 1,
+   "suf": " Md€",
+   "sub": "de dividendes versés au CAC 40 en 2025, selon elle. Coût des hausses non chiffré",
+   "s": [
+    "Pour payer, elle veut prendre sur les profits : près de soixante-quatorze milliards de dividendes au CAC quarante en deux-mille-vingt-cinq, selon elle.",
+    "Mais le coût de ces hausses de salaire n'est pas chiffré."
+   ]
+  },
+  "outro": {
+   "team": "Team Arthaud ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Roussel",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Arthaud ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

@@ -1,0 +1,95 @@
+[
+ {
+  "id": "solo-lepen-pouvoir-achat",
+  "file": "Si Le Pen gagne en 2027 - Pouvoir d'achat",
+  "C": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "source": "Sources : Le Monde (30/9/2026), TF1 (16/11/2026), Econostrum (23/11/2026), L'Essentiel de l'Éco (9/12/2026)",
+  "hook": [
+   "Si Marine Le Pen gagne en 2027, voilà ce qui change pour ton pouvoir d'achat.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON PLEIN",
+    "icon": "pump",
+    "num": -29,
+    "suf": " cts",
+    "sub": "par litre de gazole estimés, avec la TVA carburant de 20 % à 5,5 %",
+    "s": [
+     "Ton plein.",
+     "La TVA sur les carburants passe de vingt à cinq virgule cinq pour cent.",
+     "Environ vingt-neuf centimes de moins par litre de gazole, selon Le Monde."
+    ]
+   },
+   {
+    "title": "TES COURSES",
+    "icon": "euro",
+    "txt": "0 % DE TVA",
+    "sub": "sur les produits alimentaires et d'hygiène de première nécessité",
+    "s": [
+     "Tes courses.",
+     "Zéro TVA sur les produits alimentaires et d'hygiène de première nécessité."
+    ]
+   },
+   {
+    "title": "TA FACTURE",
+    "icon": "house",
+    "txt": "5,5 %",
+    "sub": "de TVA sur l'électricité, le gaz et le fioul, au lieu de 20 %",
+    "s": [
+     "Ta facture.",
+     "La TVA sur l'électricité, le gaz et le fioul tombe aussi à cinq virgule cinq pour cent."
+    ]
+   },
+   {
+    "title": "TON ÉLECTRICITÉ",
+    "icon": "chart",
+    "txt": "PRIX FRANÇAIS",
+    "sub": "fixé selon le nucléaire et l'hydraulique, renégocié avec l'Union européenne",
+    "s": [
+     "Ton électricité.",
+     "Un prix fixé en France, selon le coût du nucléaire et de l'hydraulique,",
+     "après une renégociation avec l'Union européenne."
+    ]
+   },
+   {
+    "title": "TON SALAIRE",
+    "icon": "bank",
+    "num": 10,
+    "suf": " %",
+    "sub": "de hausse sans cotisations patronales pendant 5 ans, jusqu'à 3 SMIC",
+    "s": [
+     "Et la dernière : ton salaire.",
+     "Si ton patron t'augmente de dix pour cent, il ne paie pas de cotisations dessus pendant cinq ans,",
+     "jusqu'à trois SMIC. Mais rien ne l'oblige à le faire."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "6 À 18 MD€",
+   "sub": "par an pour la TVA carburant. Le droit européen n'autorise pas ce taux réduit.",
+   "s": [
+    "La baisse de TVA sur les carburants coûterait six à dix-huit milliards par an, selon Le Monde.",
+    "Et le droit européen ne l'autorise pas aujourd'hui : il faudrait l'accord des vingt-sept pays."
+   ]
+  },
+  "outro": {
+   "team": "Team RN ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Zemmour",
+    "Lisnard"
+   ],
+   "s": [
+    "Team RN ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

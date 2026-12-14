@@ -1,0 +1,97 @@
+[
+ {
+  "id": "solo-villepin-vote",
+  "file": "Si Villepin gagne en 2027 - Ton vote",
+  "C": {
+   "name": "Dominique de Villepin",
+   "short": "VILLEPIN",
+   "ini": "DV",
+   "party": "La France humaniste"
+  },
+  "source": "Sources : LCP (20/11/2026), Médi@terranée (22/11/2026), Parlons Politique (30/11/2026)",
+  "hook": [
+   "Si Dominique de Villepin gagne en 2027, voilà ce qui change pour ton vote.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON VOTE À 16 ANS",
+    "icon": "school",
+    "num": 16,
+    "suf": " ans",
+    "sub": "âge du droit de vote, avec un vote possible dans ton établissement scolaire",
+    "s": [
+     "Ton vote.",
+     "Le droit de vote abaissé à seize ans,",
+     "avec la possibilité de voter dans ton établissement scolaire."
+    ]
+   },
+   {
+    "title": "TON VOTE BLANC",
+    "icon": "chart",
+    "num": 50,
+    "suf": " %",
+    "sub": "de votes blancs, et une nouvelle élection serait organisée",
+    "s": [
+     "Ton vote blanc.",
+     "Il serait reconnu et compté.",
+     "Et à cinquante pour cent de votes blancs, une nouvelle élection serait organisée."
+    ]
+   },
+   {
+    "title": "VOTE OBLIGATOIRE",
+    "icon": "scale",
+    "txt": "SANS SANCTION",
+    "sub": "voter deviendrait une obligation, sans sanction prévue",
+    "s": [
+     "Le vote obligatoire.",
+     "Voter deviendrait une obligation,",
+     "mais sans sanction."
+    ]
+   },
+   {
+    "title": "TES RÉFÉRENDUMS",
+    "icon": "bank",
+    "txt": "PAR PÉTITION",
+    "sub": "référendums réguliers, déclenchés par pétition, précédés d'un an de débat",
+    "s": [
+     "Tes référendums.",
+     "Des référendums réguliers, déclenchés par pétition citoyenne,",
+     "et précédés d'une année de débat."
+    ]
+   },
+   {
+    "title": "TA RETRAITE",
+    "icon": "hourglass",
+    "txt": "AVRIL 2028",
+    "sub": "référendum national sur la réforme des retraites, après un an de concertation",
+    "s": [
+     "Et la dernière : ta retraite.",
+     "Pas de réforme directe : une année de concertation,",
+     "puis c'est toi qui votes, par référendum, en avril deux-mille-vingt-huit."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "SEUIL NON FIXÉ",
+   "sub": "Nombre de signatures pour un référendum non fixé. Vote obligatoire non détaillé.",
+   "s": [
+    "Le nombre de signatures nécessaire pour déclencher un référendum n'est pas encore fixé.",
+    "Et les modalités du vote obligatoire ne sont pas encore détaillées."
+   ]
+  },
+  "outro": {
+   "team": "Team Villepin ou team contre ?",
+   "next": [
+    "Philippe",
+    "Attal",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Villepin ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

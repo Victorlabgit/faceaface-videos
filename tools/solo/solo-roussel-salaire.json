@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-roussel-salaire",
+  "file": "Si Roussel gagne en 2027 - Ton salaire",
+  "C": {
+   "name": "Fabien Roussel",
+   "short": "ROUSSEL",
+   "ini": "FR",
+   "party": "Parti communiste"
+  },
+  "source": "Sources : BFMTV (7/11/2026), France Transactions (17/11/2026), franceinfo (3/12/2026), AFP (11/9/2026), site de campagne",
+  "hook": [
+   "Si Fabien Roussel gagne en 2027, voilà ce qui change pour ton salaire.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SMIC",
+    "icon": "euro",
+    "num": 2200,
+    "suf": " €",
+    "sub": "brut par mois, soit environ 1 740 € net",
+    "s": [
+     "Ton SMIC.",
+     "Deux-mille-deux-cents euros brut par mois,",
+     "soit environ mille-sept-cent-quarante euros net."
+    ]
+   },
+   {
+    "title": "TA FICHE DE PAIE",
+    "icon": "chart",
+    "txt": "INDEXÉE",
+    "sub": "même au-dessus du SMIC, ton salaire suit l'inflation, comme en Belgique",
+    "s": [
+     "Ta fiche de paie.",
+     "Même au-dessus du SMIC, ton salaire suivrait les prix, comme en Belgique.",
+     "Les détails seraient négociés avec les syndicats."
+    ]
+   },
+   {
+    "title": "TON PLEIN",
+    "icon": "pump",
+    "num": 30,
+    "suf": " cts",
+    "sub": "de moins par litre, selon lui, avec une TVA à 5,5 % au lieu de 20 %",
+    "s": [
+     "Ton plein.",
+     "La TVA sur le carburant passe de vingt à cinq virgule cinq pour cent.",
+     "Selon lui, trente centimes de moins par litre."
+    ]
+   },
+   {
+    "title": "TA PENSION",
+    "icon": "hourglass",
+    "txt": "ZÉRO GEL",
+    "sub": "ta pension de retraite augmente au même rythme que les prix",
+    "s": [
+     "Ta pension.",
+     "Plus de gel : ta retraite augmenterait au même rythme que les prix."
+    ]
+   },
+   {
+    "title": "SI TU ES UNE FEMME",
+    "icon": "scale",
+    "num": 22.2,
+    "dec": 1,
+    "suf": " %",
+    "sub": "d'écart de salaire femmes-hommes : les entreprises auraient 1 an pour le combler",
+    "s": [
+     "Et la dernière : si tu es une femme.",
+     "Les entreprises auraient un an pour te payer autant qu'un homme.",
+     "Aujourd'hui, l'écart est de vingt-deux pour cent dans le privé."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Le coût de la hausse du SMIC n'est pas publié. Indice et rythme de l'indexation : à négocier.",
+   "s": [
+    "Le coût de la hausse du SMIC n'est pas encore chiffré.",
+    "Et pour l'indexation, l'indice et le rythme restent à négocier."
+   ]
+  },
+  "outro": {
+   "team": "Team Roussel ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Glucksmann",
+    "Arthaud"
+   ],
+   "s": [
+    "Team Roussel ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

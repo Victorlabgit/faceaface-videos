@@ -1,0 +1,99 @@
+[
+ {
+  "id": "solo-melenchon-logement",
+  "file": "Si Melenchon gagne en 2027 - Ton logement",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Sources : FranceTransactions (17/11/2026), Investissement-Locatif.com (21/09/2026)",
+  "hook": [
+   "Si Jean-Luc Mélenchon gagne en 2027, voilà ce qui change pour ton logement.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "LES HLM",
+    "icon": "house",
+    "num": 200000,
+    "suf": " /an",
+    "sub": "logements publics par an pendant 5 ans, sur 400 000 logements abordables",
+    "s": [
+     "Les HLM.",
+     "Deux-cent-mille logements publics construits chaque année, pendant cinq ans.",
+     "Dont cent-quarante-mille pour les ménages les plus modestes."
+    ]
+   },
+   {
+    "title": "TA COMMUNE",
+    "icon": "scale",
+    "num": 30,
+    "suf": " %",
+    "sub": "de logements sociaux exigés, contre 20 à 25 % aujourd'hui, avec sanctions renforcées",
+    "s": [
+     "Ta commune.",
+     "Trente pour cent de logements sociaux obligatoires, contre vingt à vingt-cinq aujourd'hui.",
+     "Et des sanctions plus fortes pour les communes en retard."
+    ]
+   },
+   {
+    "title": "LES AIRBNB",
+    "icon": "globe",
+    "num": 60,
+    "suf": " jours",
+    "sub": "maximum de location touristique par an, et fin de leur niche fiscale",
+    "s": [
+     "Les Airbnb.",
+     "Location touristique limitée à soixante jours par an.",
+     "Et fin de la niche fiscale qui avantage ces locations."
+    ]
+   },
+   {
+    "title": "LOGEMENTS VIDES",
+    "icon": "bank",
+    "txt": "RÉQUISITION",
+    "sub": "élargie pour les logements vacants, avec une taxation progressive",
+    "s": [
+     "Les logements vides.",
+     "Les logements vacants pourront être réquisitionnés plus largement,",
+     "et taxés de façon progressive."
+    ]
+   },
+   {
+    "title": "TON PROPRIO",
+    "icon": "shield",
+    "txt": "PERMIS PARTOUT",
+    "sub": "permis de louer obligatoire dans toute la France, contre ~400 communes aujourd'hui",
+    "s": [
+     "Et la dernière : ton propriétaire.",
+     "Il lui faudrait un permis de louer, partout en France, contre environ quatre-cents communes aujourd'hui.",
+     "Et les passoires thermiques devraient être rénovées avant toute location."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "num": 12,
+   "suf": " Md€",
+   "sub": "d'investissement public en plus chaque année. Le financement n'est pas encore détaillé.",
+   "s": [
+    "Pour payer, LFI prévoit douze milliards d'euros d'investissement public en plus, chaque année.",
+    "Mais le financement de cet effort n'est pas encore détaillé."
+   ]
+  },
+  "outro": {
+   "team": "Team LFI ou team contre ?",
+   "next": [
+    "Attal",
+    "Le Pen",
+    "Philippe"
+   ],
+   "s": [
+    "Team LFI ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

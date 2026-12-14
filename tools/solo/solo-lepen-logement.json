@@ -1,0 +1,96 @@
+[
+ {
+  "id": "solo-lepen-logement",
+  "file": "Si Le Pen gagne en 2027 - Ton logement",
+  "C": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "source": "Sources : LCP, Public Sénat, Batiweb, Connexion (14/9/2026), AFP via La Gazette France (5/9/2026)",
+  "hook": [
+   "Si Marine Le Pen gagne en 2027, voilà ce qui change pour ton logement.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON HLM",
+    "icon": "house",
+    "txt": "PRIORITÉ",
+    "sub": "d'accès aux Français. 2,9 millions de ménages attendent un HLM aujourd'hui",
+    "s": [
+     "Ton HLM.",
+     "Les Français passeraient en priorité pour obtenir un logement social.",
+     "Aujourd'hui, près de trois millions de ménages sont en attente."
+    ]
+   },
+   {
+    "title": "TES APL",
+    "icon": "euro",
+    "txt": "RÉSERVÉES",
+    "sub": "les aides personnalisées au logement réservées aux Français",
+    "s": [
+     "Tes APL.",
+     "Les aides personnalisées au logement seraient réservées aux Français."
+    ]
+   },
+   {
+    "title": "TA VILLE",
+    "icon": "scale",
+    "num": 25,
+    "suf": " %",
+    "sub": "de logements sociaux imposés aux villes par la loi SRU : loi abrogée",
+    "s": [
+     "Ta ville.",
+     "La loi SRU serait abrogée.",
+     "Fini l'obligation pour les villes d'avoir jusqu'à vingt-cinq pour cent de logements sociaux."
+    ]
+   },
+   {
+    "title": "TON DPE",
+    "icon": "leaf",
+    "txt": "STOP",
+    "sub": "fin des contraintes liées au diagnostic de performance énergétique",
+    "s": [
+     "Ton DPE.",
+     "Elle veut cesser la politique des diagnostics de performance énergétique,",
+     "et supprimer les contraintes qui vont avec."
+    ]
+   },
+   {
+    "title": "TES TRAVAUX",
+    "icon": "bank",
+    "num": 0,
+    "suf": " %",
+    "sub": "prêt « 100 % Rénov » à taux zéro à la place de MaPrimeRénov', à rembourser",
+    "s": [
+     "Et la dernière : tes travaux.",
+     "MaPrimeRénov' serait remplacée par un prêt à taux zéro qui couvre tout le chantier.",
+     "Ce prêt serait à rembourser à l'État."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût du plan logement non publié. Priorité nationale : référendum constitutionnel annoncé",
+   "s": [
+    "Le coût de ce plan logement n'est pas encore chiffré.",
+    "Et pour la priorité nationale dans les aides sociales, le RN annonce un référendum pour réviser la Constitution."
+   ]
+  },
+  "outro": {
+   "team": "Team RN ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Retailleau",
+    "Philippe"
+   ],
+   "s": [
+    "Team RN ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

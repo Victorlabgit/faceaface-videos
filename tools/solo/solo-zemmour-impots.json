@@ -1,0 +1,99 @@
+[
+ {
+  "id": "solo-zemmour-impots",
+  "file": "Si Zemmour gagne en 2027 - Impôts",
+  "C": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "source": "Sources : Europe 1 (26/11/2026), Le JDD (27/11/2026)",
+  "hook": [
+   "Si Éric Zemmour gagne en 2027, voilà ce qui change pour tes impôts.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON PLEIN",
+    "icon": "pump",
+    "num": -40,
+    "suf": " cts",
+    "sub": "par litre annoncés : un tiers des taxes sur l'essence supprimé",
+    "s": [
+     "Ton plein.",
+     "Un tiers des taxes sur l'essence supprimé :",
+     "quarante centimes de moins par litre, pour un coût annoncé de douze milliards."
+    ]
+   },
+   {
+    "title": "TON HÉRITAGE",
+    "icon": "family",
+    "num": 0,
+    "suf": " €",
+    "sub": "de droits de succession entre parents et enfants",
+    "s": [
+     "Ton héritage.",
+     "Plus aucun impôt sur les héritages entre parents et enfants.",
+     "Coût annoncé : huit milliards."
+    ]
+   },
+   {
+    "title": "TON PATRIMOINE",
+    "icon": "house",
+    "txt": "FIN DE L'IFI",
+    "sub": "l'impôt sur la fortune immobilière supprimé",
+    "s": [
+     "Ton patrimoine.",
+     "L'impôt sur la fortune immobilière serait supprimé."
+    ]
+   },
+   {
+    "title": "TON EMPLOYEUR",
+    "icon": "bank",
+    "num": 16,
+    "suf": " Md€",
+    "sub": "d'impôts de production supprimés pour les entreprises",
+    "s": [
+     "Ton employeur.",
+     "Les impôts de production des entreprises supprimés,",
+     "pour seize milliards d'euros."
+    ]
+   },
+   {
+    "title": "TON SALAIRE",
+    "icon": "euro",
+    "num": 10,
+    "suf": " %",
+    "sub": "de revenu en plus annoncé : fin de la CSG sur les salaires, pas sur les pensions",
+    "s": [
+     "Et la dernière : ton salaire.",
+     "Plus de CSG sur les revenus du travail.",
+     "Selon lui, le SMIC passerait de mille-cinq-cents à mille-sept-cents euros nets."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "num": 280,
+   "suf": " Md€",
+   "sub": "d'économies visées en 2032. La CSG d'activité rapporte 107 Md€ en 2026.",
+   "s": [
+    "Pour payer, il vise deux-cent-quatre-vingts milliards d'économies, dont trente sur l'assurance chômage.",
+    "Mais il chiffre la fin de la CSG à quatre-vingt-dix milliards, quand elle rapporte plus de cent milliards par an."
+   ]
+  },
+  "outro": {
+   "team": "Team Zemmour ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Lisnard",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Zemmour ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

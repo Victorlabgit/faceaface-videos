@@ -1,0 +1,96 @@
+[
+ {
+  "id": "solo-retailleau-securite",
+  "file": "Si Retailleau gagne en 2027 - Sécurité",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Sources : AFP (23/4/2026), Public Sénat (3/9/2026), Europe 1 (8/9/2026)",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change pour ta sécurité.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON QUARTIER",
+    "icon": "shield",
+    "txt": "50 À 60",
+    "sub": "quartiers de trafic bouclés 24 h/24, entrées et sorties contrôlées",
+    "s": [
+     "Ton quartier.",
+     "Cinquante à soixante quartiers touchés par le trafic de drogue bouclés vingt-quatre heures sur vingt-quatre,",
+     "avec les entrées et les sorties contrôlées."
+    ]
+   },
+   {
+    "title": "LES MINEURS",
+    "icon": "scale",
+    "num": 15,
+    "suf": " ans",
+    "sub": "la nouvelle majorité pénale, au lieu de 18 ans",
+    "s": [
+     "Les mineurs.",
+     "La majorité pénale abaissée à quinze ans."
+    ]
+   },
+   {
+    "title": "PREMIER DÉLIT",
+    "icon": "hourglass",
+    "num": 15,
+    "suf": " jours",
+    "sub": "de prison pour un mineur dès un premier délit grave, dans des lieux séparés",
+    "s": [
+     "Premier délit.",
+     "Un mineur qui commet un premier délit grave ferait de la prison, par exemple quinze jours,",
+     "dans des établissements à part."
+    ]
+   },
+   {
+    "title": "LES PEINES",
+    "icon": "scale",
+    "txt": "MINIMALES",
+    "sub": "obligatoires pour les violences contre policiers, gendarmes et pompiers",
+    "s": [
+     "Les peines.",
+     "Des peines minimales obligatoires pour ceux qui frappent un policier, un gendarme ou un pompier.",
+     "Le juge n'aurait pas le choix."
+    ]
+   },
+   {
+    "title": "TON VOTE",
+    "icon": "globe",
+    "txt": "RÉFÉRENDUM",
+    "sub": "ouvert à la justice et à la sécurité, réforme soumise dès la rentrée 2027",
+    "s": [
+     "Et la dernière : ton vote.",
+     "Le référendum serait ouvert à toutes les lois, y compris la justice et la sécurité.",
+     "Sa réforme de la Constitution te serait soumise dès la rentrée deux-mille-vingt-sept."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "CONSTITUTION",
+   "sub": "à réviser d'abord pour les peines minimales et le bouclage des quartiers",
+   "s": [
+    "Les peines minimales et le bouclage des quartiers demandent d'abord de réviser la Constitution.",
+    "Et le coût total de ce volet sécurité n'est pas encore détaillé."
+   ]
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Lisnard",
+    "Zemmour"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

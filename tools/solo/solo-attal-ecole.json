@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-attal-ecole",
+  "file": "Si Attal gagne en 2027 - Ton école",
+  "C": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "source": "Sources : LCP (25/08/2026), Public Sénat (25/08, 31/08 et 2/12/2026)",
+  "hook": [
+   "Si Gabriel Attal gagne en 2027, voilà ce qui change pour l'école de tes enfants.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "SES PROFS",
+    "icon": "euro",
+    "txt": "+200 À 500 €",
+    "sub": "nets par mois pour les enseignants, jusqu'à 500 € en milieu de carrière",
+    "s": [
+     "Ses profs.",
+     "Deux-cents euros nets en plus par mois,",
+     "et jusqu'à cinq-cents euros en milieu de carrière."
+    ]
+   },
+   {
+    "title": "SA CLASSE",
+    "icon": "school",
+    "txt": "MOINS DE 20",
+    "sub": "élèves par classe en primaire, grâce à la baisse démographique",
+    "s": [
+     "Sa classe.",
+     "En primaire, moins de vingt élèves par classe,",
+     "grâce à la baisse du nombre d'élèves."
+    ]
+   },
+   {
+    "title": "SON COLLÈGE",
+    "icon": "house",
+    "num": 100,
+    "suf": "",
+    "sub": "collèges « ghettos scolaires » fermés, élèves répartis ailleurs",
+    "s": [
+     "Son collège.",
+     "Les cent collèges les plus touchés par les ghettos scolaires seraient fermés,",
+     "et leurs élèves répartis dans d'autres établissements."
+    ]
+   },
+   {
+    "title": "SON BREVET",
+    "icon": "scale",
+    "txt": "OBLIGATOIRE",
+    "sub": "pour passer en seconde ; groupes de niveau généralisés en français et maths",
+    "s": [
+     "Son brevet.",
+     "Il deviendrait obligatoire pour passer en seconde.",
+     "Et les groupes de niveau seraient généralisés en français et en maths."
+    ]
+   },
+   {
+    "title": "SON ENTRÉE EN 6E",
+    "icon": "family",
+    "txt": "CERTIFICAT",
+    "sub": "d'études rétabli à l'entrée en 6e, année passerelle si le niveau manque",
+    "s": [
+     "Et la dernière : son entrée en sixième.",
+     "Retour du certificat d'études, pour vérifier les fondamentaux.",
+     "Pas le niveau ? Une année passerelle avant le collège."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "num": 2.5,
+   "suf": " Md€",
+   "dec": 1,
+   "sub": "pour les salaires des profs, via des économies sociales. Hausse du budget non chiffrée.",
+   "s": [
+    "La hausse des salaires coûterait deux milliards et demi, financés par des économies sur les dépenses sociales.",
+    "Mais la hausse globale du budget de l'école n'est pas encore chiffrée."
+   ]
+  },
+  "outro": {
+   "team": "Team Attal ou team contre ?",
+   "next": [
+    "Philippe",
+    "Glucksmann",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Attal ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

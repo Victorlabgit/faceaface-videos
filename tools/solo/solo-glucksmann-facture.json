@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-glucksmann-facture",
+  "file": "Si Glucksmann gagne en 2027 - Ta facture",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "source": "Sources : Public Sénat (9/11/2026), Selectra (18/11/2026), Euronews (6/12/2026)",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, voilà ce qui change pour ta facture.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON CHAUFFAGE",
+    "icon": "house",
+    "num": 1,
+    "suf": " €/jour",
+    "sub": "pour une pompe à chaleur à tarif social : 1 million vendues",
+    "s": [
+     "Ton chauffage.",
+     "Une pompe à chaleur à tarif social, pour un euro par jour.",
+     "Un million d'appareils visés."
+    ]
+   },
+   {
+    "title": "TON ÉLECTRICITÉ",
+    "icon": "chart",
+    "txt": "TAXES GELÉES",
+    "sub": "moratoire sur les hausses de taxes sur l'électricité",
+    "s": [
+     "Ton électricité.",
+     "Un moratoire sur les hausses de taxes sur l'électricité."
+    ]
+   },
+   {
+    "title": "TON CHÈQUE ÉNERGIE",
+    "icon": "euro",
+    "num": 200,
+    "suf": " €",
+    "sub": "pour 10 millions de familles de classes moyennes, en plus des 500 € aux plus modestes",
+    "s": [
+     "Ton chèque énergie.",
+     "Deux-cents euros pour dix millions de familles des classes moyennes,",
+     "en plus des cinq-cents euros pour six millions de familles modestes."
+    ]
+   },
+   {
+    "title": "TON BILLET D'AVION",
+    "icon": "globe",
+    "txt": "KÉROSÈNE TAXÉ",
+    "sub": "fin de l'exonération sur les vols intérieurs, surcoût non chiffré",
+    "s": [
+     "Ton billet d'avion.",
+     "Fin de l'exonération de taxe sur le kérosène pour les vols intérieurs.",
+     "L'effet sur le prix du billet n'est pas chiffré."
+    ]
+   },
+   {
+    "title": "TES TRAJETS",
+    "icon": "car",
+    "num": 1,
+    "suf": " €/jour",
+    "sub": "le Pass Mobilité Durable si tu as moins de 25 ans",
+    "s": [
+     "Et la dernière : tes trajets.",
+     "Si tu as moins de vingt-cinq ans,",
+     "un Pass Mobilité Durable à un euro par jour."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "num": 50,
+   "suf": " Md€",
+   "sub": "via 5 % une seule fois sur les patrimoines de plus de 100 M€. Le coût de chaque mesure n'est pas détaillé.",
+   "s": [
+    "Pour payer, il prévoit cinquante milliards, avec cinq pour cent prélevés une seule fois sur les patrimoines de plus de cent millions.",
+    "Le coût de chaque mesure n'est pas encore détaillé : programme complet attendu en janvier."
+   ]
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Roussel",
+    "Attal"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

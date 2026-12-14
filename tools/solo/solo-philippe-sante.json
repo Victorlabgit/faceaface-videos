@@ -1,0 +1,97 @@
+[
+ {
+  "id": "solo-philippe-sante",
+  "file": "Si Philippe gagne en 2027 - Ta santé",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "source": "Sources : AFP via La Gazette France (26/11/2026), Caducee.net (7/12/2026)",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour ta santé.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES MÉDECINS",
+    "icon": "health",
+    "num": 14000,
+    "suf": "",
+    "sub": "médecins formés chaque année du quinquennat (11 133 admis en 2025)",
+    "s": [
+     "Tes médecins.",
+     "Quatorze-mille médecins formés chaque année pendant cinq ans,",
+     "dont davantage de généralistes."
+    ]
+   },
+   {
+    "title": "TON CABINET",
+    "icon": "house",
+    "num": 20000,
+    "suf": "",
+    "sub": "assistants médicaux, et 10 000 infirmiers en pratique avancée",
+    "s": [
+     "Ton cabinet médical.",
+     "Vingt-mille assistants médicaux,",
+     "et dix-mille infirmiers en pratique avancée."
+    ]
+   },
+   {
+    "title": "TON DÉSERT MÉDICAL",
+    "icon": "car",
+    "txt": "1 SEMAINE/AN",
+    "sub": "minimum pour chaque médecin dans les zones les plus désertées",
+    "s": [
+     "Ton désert médical.",
+     "Chaque médecin devrait exercer au moins une semaine par an dans les zones les plus désertées.",
+     "Et l'installation en zone bien dotée pourrait être conditionnée à un départ."
+    ]
+   },
+   {
+    "title": "TES VACCINS",
+    "icon": "shield",
+    "txt": "HPV, GRIPPE",
+    "sub": "obligatoires : papillomavirus, grippe pour soignants et résidents d'Ehpad",
+    "s": [
+     "Tes vaccins.",
+     "Vaccin obligatoire contre les papillomavirus,",
+     "et contre la grippe pour les soignants et les résidents d'Ehpad."
+    ]
+   },
+   {
+    "title": "TON ASSISTANT IA",
+    "icon": "health",
+    "txt": "GRATUIT",
+    "sub": "assistant médical personnel à base d'IA, universel et hébergé en France",
+    "s": [
+     "Et la dernière : ton assistant santé.",
+     "Un assistant médical personnel avec intelligence artificielle,",
+     "gratuit, universel et hébergé en France."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "PAS CHIFFRÉ",
+   "sub": "Coût total non annoncé. Sanctions et rémunération de la semaine obligatoire à préciser.",
+   "s": [
+    "Il dit vouloir investir dans la santé, mais sans coût total annoncé à ce stade.",
+    "Et les sanctions liées à la semaine obligatoire ne sont pas encore détaillées."
+   ]
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Attal",
+    "Retailleau",
+    "Mélenchon"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

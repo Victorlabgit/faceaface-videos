@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-attal-salaire",
+  "file": "Si Attal gagne en 2027 - Ton salaire",
+  "C": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "source": "Sources : attalpresident.fr (11 et 12/12/2026), Économie Matin (17/11/2026), L'Essentiel de l'Éco (16/11/2026), FranceTransactions (17/11/2026), Toutsurmesfinances (17/11/2026)",
+  "hook": [
+   "Si Gabriel Attal gagne en 2027, voilà ce qui change pour ton salaire.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES HEURES SUP",
+    "icon": "hourglass",
+    "txt": "SANS PLAFOND",
+    "sub": "fin du plafond légal d'heures supplémentaires dans le Code du travail",
+    "s": [
+     "Tes heures sup.",
+     "Il veut supprimer le plafond légal d'heures supplémentaires.",
+     "Aucun chiffre ni date pour l'instant."
+    ]
+   },
+   {
+    "title": "TA PRIME",
+    "icon": "chart",
+    "txt": "INTÉRESSEMENT",
+    "sub": "ouvert aux salariés des petites entreprises, montant non précisé",
+    "s": [
+     "Ta prime.",
+     "L'intéressement, ouvert aux salariés des petites entreprises.",
+     "Le montant n'est pas précisé."
+    ]
+   },
+   {
+    "title": "TON ÉPARGNE",
+    "icon": "bank",
+    "num": 50,
+    "suf": " %",
+    "sub": "de ton intéressement et de ta participation placés en épargne retraite",
+    "s": [
+     "Ton épargne.",
+     "La moitié de ton intéressement et de ta participation irait sur un plan d'épargne retraite.",
+     "L'autre moitié resterait disponible tout de suite."
+    ]
+   },
+   {
+    "title": "TON PATRON",
+    "icon": "scale",
+    "num": 0,
+    "suf": " €",
+    "sub": "de plus à payer pour l'employeur, selon le candidat",
+    "s": [
+     "Ton patron.",
+     "Selon Gabriel Attal, la hausse de ton net ne coûterait pas un euro de plus à ton employeur."
+    ]
+   },
+   {
+    "title": "TA FICHE DE PAIE",
+    "icon": "euro",
+    "num": 270,
+    "suf": " €",
+    "sub": "net en plus par mois au maximum : fin de la CSG sur les 3 000 premiers euros bruts",
+    "s": [
+     "Et la dernière : ta fiche de paie.",
+     "Plus de CSG sur les trois-mille premiers euros bruts de ton salaire.",
+     "Jusqu'à deux-cent-soixante-dix euros net de plus par mois, dès l'été deux-mille-vingt-sept."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "num": 50,
+   "suf": " Md€",
+   "sub": "coût estimé de la fin de la CSG sur les salaires. Le détail des économies n'est pas publié.",
+   "s": [
+    "Coût estimé de la fin de la CSG sur les salaires : environ cinquante milliards d'euros.",
+    "Il promet des économies, dont cinq milliards sur l'assurance chômage, mais le détail n'est pas encore publié."
+   ]
+  },
+  "outro": {
+   "team": "Team Attal ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Le Pen",
+    "Philippe"
+   ],
+   "s": [
+    "Team Attal ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]
