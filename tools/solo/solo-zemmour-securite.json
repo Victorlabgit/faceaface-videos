@@ -1,0 +1,94 @@
+[
+ {
+  "id": "solo-zemmour-securite",
+  "file": "Si Zemmour gagne en 2027 - Ta securite",
+  "C": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "source": "Sources : ericzemmour.fr (consulté le 17/12/2026), Var-matin (21/11/2026), franceinfo via Quartz (12/11/2026), Public Sénat (18/09/2026), Europe 1 (19/05/2026)",
+  "hook": [
+   "Si Éric Zemmour gagne en 2027, voilà ce qui change pour ta sécurité.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "LES PRISONS",
+    "icon": "bank",
+    "num": 100000,
+    "suf": "",
+    "sub": "places de prison construites en deux ans",
+    "s": [
+     "Les prisons.",
+     "Cent-mille places de prison construites en deux ans."
+    ]
+   },
+   {
+    "title": "LES SURVEILLANTS",
+    "icon": "shield",
+    "num": 40000,
+    "suf": "",
+    "sub": "gardiens de prison recrutés",
+    "s": [
+     "Les surveillants.",
+     "Quarante-mille gardiens de prison recrutés."
+    ]
+   },
+   {
+    "title": "LES DÉTENUS",
+    "icon": "passport",
+    "num": 25,
+    "suf": " %",
+    "sub": "des détenus sont étrangers selon lui : ils seraient expulsés",
+    "s": [
+     "Les détenus étrangers.",
+     "Ils seraient expulsés. Ils représentent un quart des prisonniers, selon lui."
+    ]
+   },
+   {
+    "title": "LES TRAFIQUANTS",
+    "icon": "globe",
+    "txt": "DÉCHÉANCE",
+    "sub": "de nationalité pour les binationaux, puis expulsion",
+    "s": [
+     "Les trafiquants.",
+     "Ceux qui ont deux nationalités perdraient la nationalité française et seraient renvoyés."
+    ]
+   },
+   {
+    "title": "LES PEINES",
+    "icon": "scale",
+    "txt": "PLANCHERS",
+    "sub": "peines minimales et fin des aménagements de peine",
+    "s": [
+     "Et la dernière : les peines.",
+     "Retour des peines planchers,",
+     "et fin des aménagements de peine."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "le coût du plan sécurité. Son camp veut 800 000 postes publics en moins, police et justice épargnées",
+   "s": [
+    "Le coût de ce plan sécurité n'est pas chiffré.",
+    "Son camp veut supprimer huit-cent-mille postes publics, en épargnant policiers et magistrats."
+   ]
+  },
+  "outro": {
+   "team": "Team Zemmour ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Le Pen",
+    "Philippe"
+   ],
+   "s": [
+    "Team Zemmour ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

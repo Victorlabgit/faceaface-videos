@@ -1,0 +1,99 @@
+[
+ {
+  "id": "solo-philippe-impots",
+  "file": "Si Philippe gagne en 2027 - Tes impots",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "source": "Sources : programme edouardphilippe.fr (18 et 20/11/2026), Politique Matin (18/11/2026), Public Sénat (30/10/2026)",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour tes impôts.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES IMPÔTS",
+    "icon": "bank",
+    "num": 0,
+    "suf": " nouvel impôt",
+    "sub": "pendant tout le quinquennat, promet-il",
+    "s": [
+     "Tes impôts.",
+     "Aucun nouvel impôt pendant cinq ans, promet-il."
+    ]
+   },
+   {
+    "title": "TES HEURES SUP",
+    "icon": "hourglass",
+    "num": 1000,
+    "suf": " €",
+    "sub": "et plus par an au SMIC pour 2 h de plus par semaine, sans impôt ni cotisation salariale",
+    "s": [
+     "Tes heures sup.",
+     "Au-delà de trente-cinq heures, zéro impôt et zéro cotisation salariale.",
+     "Au SMIC, deux heures de plus par semaine, c'est plus de mille euros par an."
+    ]
+   },
+   {
+    "title": "TON BÉBÉ",
+    "icon": "family",
+    "num": 0,
+    "suf": " € d'impôt",
+    "sub": "sur le revenu pendant 3 ans après une naissance, pour les classes moyennes",
+    "s": [
+     "Ton bébé.",
+     "Si tu es de la classe moyenne, zéro impôt sur le revenu pendant les trois premières années de ton enfant."
+    ]
+   },
+   {
+    "title": "TON EMPLOYEUR",
+    "icon": "chart",
+    "num": -50,
+    "suf": " Md€",
+    "sub": "d'impôts de production par an, contre autant d'aides aux entreprises en moins",
+    "s": [
+     "Ton employeur.",
+     "Cinquante milliards d'impôts de production en moins chaque année,",
+     "compensés par autant d'aides aux entreprises supprimées."
+    ]
+   },
+   {
+    "title": "TON 1ER ACHAT",
+    "icon": "house",
+    "num": 7000,
+    "suf": " €",
+    "sub": "économisés sur 100 000 € : plus de frais de mutation avant 35 ans",
+    "s": [
+     "Et la dernière : ton premier achat.",
+     "Si tu as moins de trente-cinq ans, plus de droits de mutation sur ta résidence principale.",
+     "Sur cent-mille euros, sept-mille euros économisés."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "num": 150,
+   "suf": " Md€",
+   "sub": "d'économies promises, dont la moitié sur les dépenses sociales. Impôts de production visés : liste non publiée.",
+   "s": [
+    "Pour payer, environ cent-cinquante milliards d'économies, dont la moitié sur les dépenses sociales.",
+    "La liste des impôts de production supprimés n'est pas encore publiée."
+   ]
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Attal",
+    "Retailleau",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

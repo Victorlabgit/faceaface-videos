@@ -1,0 +1,98 @@
+[
+ {
+  "id": "solo-retailleau-travail-cta",
+  "file": "Si Retailleau gagne en 2027 - Ton travail",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Sources : Public Sénat (12 et 30/10/2026), Entrevue (6/11/2026), Économie Matin (21/11/2026)",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change pour ton travail.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES HEURES SUP",
+    "icon": "hourglass",
+    "num": 0,
+    "suf": " cotisation",
+    "sub": "ni impôt au-delà de 1 623 h par an (CSG et CRDS restent)",
+    "s": [
+     "Tes heures sup.",
+     "Au-delà de mille-six-cent-vingt-trois heures par an, zéro cotisation et zéro impôt.",
+     "Seules la CSG et la CRDS restent."
+    ]
+   },
+   {
+    "title": "TON NET",
+    "icon": "euro",
+    "num": 500,
+    "suf": " €",
+    "sub": "net de plus par an au salaire médian, avec 30 Md€ de cotisations en moins",
+    "s": [
+     "Ton salaire net.",
+     "Trente milliards de cotisations en moins :",
+     "environ cinq-cents euros net de plus par an au salaire médian."
+    ]
+   },
+   {
+    "title": "TES AIDES",
+    "icon": "bank",
+    "num": 70,
+    "suf": " %",
+    "sub": "du SMIC : plafond du total des aides sociales (hors handicap, chômage, retraite)",
+    "s": [
+     "Tes aides.",
+     "Le total de tes aides sociales plafonné à soixante-dix pour cent du SMIC.",
+     "Le handicap, le chômage et les retraites ne comptent pas."
+    ]
+   },
+   {
+    "title": "TON CHÔMAGE",
+    "icon": "passport",
+    "txt": "3 REFUS",
+    "sub": "d'offres d'emploi, et ton allocation s'arrête",
+    "s": [
+     "Ton chômage.",
+     "Au troisième refus d'une offre d'emploi, l'allocation s'arrête."
+    ]
+   },
+   {
+    "title": "TA SEMAINE",
+    "icon": "chart",
+    "txt": "37 H 30",
+    "sub": "au lieu de 35 h : une demi-heure de plus par jour",
+    "s": [
+     "Et la dernière : ta semaine.",
+     "Trente-sept heures trente au lieu de trente-cinq,",
+     "soit une demi-heure de plus par jour."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "num": 197,
+   "suf": " Md€",
+   "sub": "d'économies promises sur 5 ans, dont une trentaine sur le chômage et les aides",
+   "s": [
+    "Pour payer, il promet cent-quatre-vingt-dix-sept milliards d'économies sur cinq ans,",
+    "dont une trentaine sur le chômage et les aides sociales."
+   ]
+  },
+  "outro": {
+   "team": "Laquelle te concerne le plus ?",
+   "next": [
+    "Le Pen",
+    "Attal",
+    "Mélenchon"
+   ],
+   "s": [
+    "Laquelle te concerne le plus ? Dis le numéro en commentaire, de un à cinq.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

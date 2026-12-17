@@ -1,0 +1,101 @@
+[
+ {
+  "id": "solo-melenchon-salaire-chiffre",
+  "file": "Si Melenchon gagne en 2027 - Ton salaire",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Sources : L'Essentiel de l'Éco (28/11/2026), LCP (6/11/2026), Public Sénat (30/10/2026)",
+  "hookNum": {
+   "label": "TON SMIC",
+   "val": "1 700 € NET",
+   "chip": "ce qui change pour TOI 👇"
+  },
+  "hook": [
+   "Mille-sept-cents euros net : c'est ton SMIC si Jean-Luc Mélenchon gagne en 2027.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SMIC",
+    "icon": "euro",
+    "num": 1700,
+    "suf": " € net",
+    "sub": "par mois, tout de suite",
+    "s": [
+     "Ton SMIC.",
+     "Mille-sept-cents euros net par mois, tout de suite."
+    ]
+   },
+   {
+    "title": "TON PATRON",
+    "icon": "chart",
+    "txt": "1 À 20",
+    "sub": "écart maximum entre le plus petit et le plus gros salaire de ton entreprise",
+    "s": [
+     "Ton patron.",
+     "Dans ton entreprise, le plus gros salaire ne pourrait pas dépasser vingt fois le plus petit."
+    ]
+   },
+   {
+    "title": "TES HEURES SUP",
+    "icon": "hourglass",
+    "num": 25,
+    "suf": " %",
+    "sub": "de plus pour les 4 premières, puis +50 %. Retour strict aux 35 h",
+    "s": [
+     "Tes heures sup.",
+     "Retour strict aux trente-cinq heures.",
+     "Les quatre premières heures sup payées vingt-cinq pour cent de plus, puis cinquante pour cent."
+    ]
+   },
+   {
+    "title": "TON SALAIRE",
+    "icon": "bank",
+    "txt": "INDEXÉ",
+    "sub": "sur l'inflation, dans le privé comme dans le public",
+    "s": [
+     "Ton salaire.",
+     "Tous les salaires indexés sur l'inflation, dans le privé comme dans le public."
+    ]
+   },
+   {
+    "title": "TES CONGÉS",
+    "icon": "house",
+    "num": 6,
+    "suf": " semaines",
+    "sub": "de congés payés : une de plus qu'aujourd'hui",
+    "s": [
+     "Et la dernière : tes congés.",
+     "Une sixième semaine de congés payés,",
+     "pour tous les salariés."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "num": 106,
+   "suf": " Md€",
+   "sub": "de recettes nouvelles annoncées. La hausse du SMIC, elle, n'est pas chiffrée.",
+   "s": [
+    "Pour payer, LFI annonce cent-six milliards de recettes nouvelles : retour de l'ISF, quatorze tranches d'impôt, fin de la flat tax.",
+    "La hausse du SMIC, elle, n'est pas chiffrée."
+   ]
+  },
+  "outro": {
+   "team": "Team LFI ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Attal",
+    "Philippe"
+   ],
+   "s": [
+    "Team LFI ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

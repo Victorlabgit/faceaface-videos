@@ -1,0 +1,819 @@
+[
+ {
+  "id": "26-philippe-zemmour",
+  "file": "26 Securite - Philippe vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Sécurité : Philippe ou Zemmour ?",
+  "profils": [
+   "Édouard Philippe, candidat d'Horizons.",
+   "Éric Zemmour, candidat de Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "Les prisons",
+    "chip": "Les prisons",
+    "icon": "bank",
+    "s": [
+     "Les prisons.",
+     "Philippe veut trente mille places de prison pour les peines courtes.",
+     "Zemmour veut cent mille places de prison en vingt-quatre mois."
+    ],
+    "L": {
+     "num": 30000,
+     "sub": "places pour<br>les peines courtes",
+     "suf": ""
+    },
+    "R": {
+     "num": 100000,
+     "sub": "places de prison<br>en 24 mois",
+     "suf": ""
+    }
+   },
+   {
+    "title": "Les peines",
+    "chip": "Les peines",
+    "icon": "shield",
+    "s": [
+     "Les peines : les deux veulent des peines planchers.",
+     "Philippe, pour les faits les plus graves, et il supprime le juge d'application des peines.",
+     "Zemmour réduit le rôle de ce juge et met fin aux aménagements de peine."
+    ],
+    "L": {
+     "txt": "Planchers",
+     "sub": "+ fin du juge<br>d'application des peines"
+    },
+    "R": {
+     "txt": "Planchers",
+     "sub": "+ fin des<br>aménagements de peine"
+    },
+    "banner": {
+     "txt": "Point commun : les peines planchers",
+     "si": 0,
+     "dt": 0.6
+    }
+   },
+   {
+    "title": "Les mineurs",
+    "chip": "Les mineurs",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : les mineurs.",
+     "Philippe lève l'excuse de minorité pour le trafic de drogue.",
+     "Zemmour veut supprimer l'excuse de minorité."
+    ],
+    "L": {
+     "txt": "Narcotrafic",
+     "sub": "excuse de minorité<br>levée"
+    },
+    "R": {
+     "txt": "Supprimée",
+     "sub": "l'excuse de minorité<br>dans tous les cas"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, trente mille places et des peines planchers pour les faits graves.",
+    "Zemmour, cent mille places et la fin de l'excuse de minorité."
+   ],
+   "L": {
+    "txt": "30 000 places",
+    "sub": "peines planchers"
+   },
+   "R": {
+    "txt": "100 000 places",
+    "sub": "fin de l'excuse<br>de minorité"
+   }
+  },
+  "hq": "TA SÉCURITÉ EN 2027 ?",
+  "hook2": [
+   "Ta sécurité en 2027 ? Ça dépend de qui gagne : Philippe ou Zemmour.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "47-melenchon-lisnard",
+  "file": "47 Energie - Melenchon vs Lisnard",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "hook": "Énergie : Mélenchon ou Lisnard ?",
+  "profils": [
+   "Jean-Luc Mélenchon, candidat de La France insoumise.",
+   "David Lisnard, candidat de Nouvelle Énergie."
+  ],
+  "themes": [
+   {
+    "title": "Le nucléaire",
+    "chip": "Le nucléaire",
+    "icon": "chart",
+    "s": [
+     "Le nucléaire.",
+     "Mélenchon ferme peu à peu les centrales, sans les prolonger au-delà de soixante ans, et arrête les EPR2.",
+     "Lisnard prolonge les réacteurs jusqu'à soixante ans et construit de nouveaux EPR."
+    ],
+    "L": {
+     "txt": "Sortie",
+     "sub": "pas au-delà de 60 ans,<br>fin des EPR2"
+    },
+    "R": {
+     "txt": "Nouveaux EPR",
+     "sub": "réacteurs prolongés<br>jusqu'à 60 ans"
+    }
+   },
+   {
+    "title": "Les renouvelables",
+    "chip": "Les renouvelables",
+    "icon": "check",
+    "s": [
+     "Les renouvelables.",
+     "Mélenchon vise cent pour cent d'énergies renouvelables en deux mille soixante au plus tard.",
+     "Lisnard ne financerait pas le dixième appel d'offres d'éolien en mer."
+    ],
+    "L": {
+     "num": 100,
+     "suf": " %",
+     "sub": "renouvelables<br>en 2060 au plus tard"
+    },
+    "R": {
+     "txt": "Éolien en mer",
+     "sub": "pas de 10e<br>appel d'offres"
+    }
+   },
+   {
+    "title": "Ta voiture",
+    "chip": "Ta voiture",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta voiture.",
+     "Mélenchon plafonne le litre de carburant à un euro soixante-dix.",
+     "Lisnard veut revenir sur l'interdiction de vendre des voitures thermiques neuves en deux mille trente-cinq."
+    ],
+    "L": {
+     "num": 1.7,
+     "dec": 2,
+     "suf": " €",
+     "sub": "maximum le litre<br>à la pompe"
+    },
+    "R": {
+     "txt": "Thermique",
+     "sub": "fin de l'interdiction<br>de 2035"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, sortie du nucléaire et cent pour cent de renouvelables.",
+    "Lisnard, de nouveaux réacteurs et le retour de la voiture thermique neuve après deux mille trente-cinq."
+   ],
+   "L": {
+    "txt": "100 % renouvelables",
+    "sub": "sortie du nucléaire"
+   },
+   "R": {
+    "txt": "Nucléaire",
+    "sub": "thermique<br>après 2035"
+   }
+  },
+  "hq": "TON ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ton plein et ton électricité en 2027 ? Ça dépend de qui gagne : Mélenchon ou Lisnard.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "20-lisnard-attal",
+  "file": "20 Immigration - Lisnard vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Immigration : Lisnard ou Attal ?",
+  "profils": [
+   "David Lisnard, candidat de Nouvelle Énergie.",
+   "Gabriel Attal, candidat de Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "Les entrées",
+    "chip": "Les entrées",
+    "icon": "passport",
+    "s": [
+     "Les entrées.",
+     "Lisnard veut moins de cent mille titres de séjour par an.",
+     "Attal veut des quotas d'immigration de travail votés par le Parlement, sans niveau publié."
+    ],
+    "L": {
+     "txt": "< 100 000",
+     "sub": "titres de séjour<br>par an"
+    },
+    "R": {
+     "txt": "Quotas",
+     "sub": "votés par le Parlement,<br>niveau non publié"
+    }
+   },
+   {
+    "title": "La rétention",
+    "chip": "La rétention",
+    "icon": "bank",
+    "s": [
+     "La rétention.",
+     "Lisnard propose des centres de rétention à l'étranger.",
+     "Attal veut trois mille places de rétention en plus d'ici deux mille trente."
+    ],
+    "L": {
+     "txt": "À l'étranger",
+     "sub": "centres de rétention<br>hors de France"
+    },
+    "R": {
+     "num": 3000,
+     "sub": "places en plus<br>d'ici 2030",
+     "suf": ""
+    }
+   },
+   {
+    "title": "Les renvois",
+    "chip": "Les renvois",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : les renvois.",
+     "Lisnard lie les visas et l'aide au développement à la reprise des délinquants expulsés.",
+     "Attal veut que l'Europe lie son aide au développement au retour des expulsés."
+    ],
+    "L": {
+     "txt": "Visas + aide",
+     "sub": "liés au retour<br>des expulsés"
+    },
+    "R": {
+     "txt": "Aide liée",
+     "sub": "au retour des<br>expulsés, via l'Europe"
+    },
+    "banner": {
+     "txt": "Point commun : l'aide liée aux retours",
+     "si": 2,
+     "dt": 1.2
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Lisnard, moins de cent mille titres par an et la rétention à l'étranger.",
+    "Attal, des quotas votés et trois mille places de rétention en plus."
+   ],
+   "L": {
+    "txt": "< 100 000 titres",
+    "sub": "rétention à l'étranger"
+   },
+   "R": {
+    "txt": "Quotas",
+    "sub": "+ 3 000 places<br>de rétention"
+   }
+  },
+  "hq": "L'IMMIGRATION EN 2027 ?",
+  "hook2": [
+   "L'immigration en 2027 ? Ça dépend de qui gagne : Lisnard ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "14-lepen-zemmour-vraifaux",
+  "file": "14 Pouvoir d'achat - Le Pen vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Pouvoir d'achat : Le Pen ou Zemmour ?",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Éric Zemmour, candidat de Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "Ton plein",
+    "chip": "Ton plein",
+    "icon": "euro",
+    "s": [
+     "Réponse : vrai. Les deux baissent les taxes sur le carburant, mais pas de la même façon.",
+     "Le Pen baisse la TVA sur les carburants de vingt à cinq virgule cinq pour cent.",
+     "Zemmour supprime un tiers des taxes sur l'essence : quarante centimes de moins par litre."
+    ],
+    "L": {
+     "txt": "TVA 5,5 %",
+     "sub": "sur les carburants,<br>au lieu de 20 %"
+    },
+    "R": {
+     "num": -40,
+     "suf": " cts",
+     "sub": "par litre :<br>un tiers des taxes"
+    },
+    "banner": {
+     "txt": "VRAI : les deux baissent les taxes",
+     "si": 0,
+     "dt": 0.4
+    }
+   },
+   {
+    "title": "Ton salaire",
+    "chip": "Ton salaire",
+    "icon": "chart",
+    "s": [
+     "Ton salaire.",
+     "Le Pen exonère de cotisations patronales, pendant cinq ans, une hausse de salaire de dix pour cent, jusqu'à trois SMIC.",
+     "Zemmour supprime la CSG sur les revenus du travail : dix pour cent de plus, selon lui."
+    ],
+    "L": {
+     "num": 10,
+     "suf": " %",
+     "sub": "de hausse sans<br>cotisations patronales"
+    },
+    "R": {
+     "txt": "Fin de la CSG",
+     "sub": "sur les salaires :<br>+10 % selon lui"
+    }
+   },
+   {
+    "title": "Comment payer",
+    "chip": "Comment payer",
+    "icon": "bank",
+    "s": [
+     "Et le dernier point : comment payer.",
+     "Le Pen vise cent quarante milliards d'euros d'économies d'ici deux mille trente-deux.",
+     "Zemmour vise deux cent quatre-vingts milliards de dépenses en moins par an d'ici deux mille trente-deux."
+    ],
+    "L": {
+     "txt": "140 Md€",
+     "sub": "d'économies<br>d'ici 2032"
+    },
+    "R": {
+     "txt": "280 Md€",
+     "sub": "de dépenses en moins<br>par an en 2032"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, la TVA à cinq virgule cinq et une hausse de salaire sans cotisations.",
+    "Zemmour, quarante centimes de taxes en moins et la fin de la CSG sur les salaires."
+   ],
+   "L": {
+    "txt": "TVA + salaire",
+    "sub": "carburant à 5,5 %"
+   },
+   "R": {
+    "txt": "Taxes + CSG",
+    "sub": "−40 cts le litre"
+   }
+  },
+  "hq": "VRAI OU FAUX : LES DEUX BAISSENT LES TAXES SUR TON PLEIN ?",
+  "hook2": [
+   "Vrai ou faux : Le Pen et Zemmour veulent tous les deux baisser les taxes sur ton plein ?",
+   "La réponse au premier point. Et attends le dernier, il te concerne directement."
+  ]
+ },
+ {
+  "id": "27-melenchon-attal",
+  "file": "27 Securite - Melenchon vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Sécurité : Mélenchon ou Attal ?",
+  "profils": [
+   "Jean-Luc Mélenchon, candidat de La France insoumise.",
+   "Gabriel Attal, candidat de Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "La police",
+    "chip": "La police",
+    "icon": "shield",
+    "s": [
+     "La police.",
+     "Mélenchon démantèle les BAC et porte à deux ans la formation des gardiens de la paix.",
+     "Attal veut une police municipale armée dans chaque ville de plus de dix mille habitants."
+    ],
+    "L": {
+     "txt": "BAC démantelées",
+     "sub": "formation des policiers<br>sur 2 ans"
+    },
+    "R": {
+     "txt": "Police armée",
+     "sub": "municipale, villes<br>de + de 10 000 hab."
+    }
+   },
+   {
+    "title": "Les prisons",
+    "chip": "Les prisons",
+    "icon": "bank",
+    "s": [
+     "Les prisons.",
+     "Mélenchon veut un mécanisme contraignant de régulation carcérale contre la surpopulation.",
+     "Attal veut une loi d'exception, sur le modèle de Notre-Dame, pour construire des places de prison."
+    ],
+    "L": {
+     "txt": "Régulation",
+     "sub": "contraignante contre<br>la surpopulation"
+    },
+    "R": {
+     "txt": "Loi d'exception",
+     "sub": "pour construire<br>des places"
+    }
+   },
+   {
+    "title": "Les juges",
+    "chip": "Les juges",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : les juges. Les deux veulent en recruter.",
+     "Mélenchon, davantage de magistrats et de greffiers, sans nombre publié.",
+     "Attal, trois mille magistrats et greffiers en plus, pour juger plus vite."
+    ],
+    "L": {
+     "txt": "Plus de juges",
+     "sub": "et de greffiers,<br>nombre non publié"
+    },
+    "R": {
+     "num": 3000,
+     "sub": "magistrats et<br>greffiers en plus",
+     "suf": ""
+    },
+    "banner": {
+     "txt": "Point commun : recruter des juges",
+     "si": 0,
+     "dt": 1.8
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, une police de proximité et la régulation des prisons.",
+    "Attal, une police municipale armée et trois mille juges et greffiers en plus."
+   ],
+   "L": {
+    "txt": "Proximité",
+    "sub": "régulation carcérale"
+   },
+   "R": {
+    "txt": "Police armée",
+    "sub": "+ 3 000 juges<br>et greffiers"
+   }
+  },
+  "hq": "TA SÉCURITÉ EN 2027 ?",
+  "hook2": [
+   "Ta sécurité en 2027 ? Ça dépend de qui gagne : Mélenchon ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "65-retailleau-riner",
+  "file": "65 Securite - Retailleau vs Riner",
+  "label": "POINT",
+  "L": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "R": {
+   "name": "Teddy Riner",
+   "short": "RINER",
+   "ini": "TR",
+   "party": "Sans étiquette"
+  },
+  "hook": "Sécurité : Retailleau ou Riner ?",
+  "profils": [
+   "Bruno Retailleau, candidat des Républicains.",
+   "Teddy Riner, candidat sans étiquette."
+  ],
+  "themes": [
+   {
+    "title": "La rue",
+    "chip": "La rue",
+    "icon": "shield",
+    "s": [
+     "La rue.",
+     "Retailleau veut boucler jour et nuit cinquante à soixante quartiers touchés par le trafic.",
+     "Riner veut rétablir l'autorité de l'État, sans mesure détaillée pour l'instant."
+    ],
+    "L": {
+     "txt": "50 à 60",
+     "sub": "quartiers de trafic<br>bouclés 24 h/24"
+    },
+    "R": {
+     "txt": "Autorité",
+     "sub": "de l'État, mesures<br>non détaillées"
+    }
+   },
+   {
+    "title": "Les mineurs",
+    "chip": "Les mineurs",
+    "icon": "hourglass",
+    "s": [
+     "Les mineurs.",
+     "Retailleau veut abaisser la majorité pénale à quinze ans.",
+     "Riner veut que les auteurs de violences au lycée soient identifiés et sanctionnés."
+    ],
+    "L": {
+     "num": 15,
+     "suf": " ans",
+     "sub": "majorité pénale,<br>au lieu de 18"
+    },
+    "R": {
+     "txt": "Sanctions",
+     "sub": "pour les violences<br>au lycée"
+    }
+   },
+   {
+    "title": "Les prisons",
+    "chip": "Les prisons",
+    "icon": "bank",
+    "s": [
+     "Et le dernier point : les prisons.",
+     "Retailleau veut inscrire dans la Constitution une sécurité renforcée en prison.",
+     "Riner s'est dit marqué par la surpopulation des prisons, sans annoncer de solution."
+    ],
+    "L": {
+     "txt": "Constitution",
+     "sub": "sécurité renforcée<br>en prison"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "solution<br>pas encore annoncée"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Retailleau, des quartiers bouclés et la majorité pénale à quinze ans.",
+    "Riner, l'autorité de l'État et des sanctions au lycée. Son programme complet n'est pas encore publié."
+   ],
+   "L": {
+    "txt": "Quartiers bouclés",
+    "sub": "majorité pénale à 15 ans"
+   },
+   "R": {
+    "txt": "Autorité",
+    "sub": "programme<br>à venir"
+   }
+  },
+  "hq": "TA SÉCURITÉ EN 2027 ?",
+  "hook2": [
+   "Ta sécurité en 2027 ? Ça dépend de qui gagne : Retailleau ou Riner.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "66-lepen-riner",
+  "file": "66 Travail - Le Pen vs Riner",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Teddy Riner",
+   "short": "RINER",
+   "ini": "TR",
+   "party": "Sans étiquette"
+  },
+  "hook": "Travail : Le Pen ou Riner ?",
+  "profils": [
+   "Marine Le Pen, candidate du Rassemblement national.",
+   "Teddy Riner, candidat sans étiquette."
+  ],
+  "themes": [
+   {
+    "title": "Ton salaire",
+    "chip": "Ton salaire",
+    "icon": "euro",
+    "s": [
+     "Ton salaire : les deux veulent moins de charges pour gagner plus.",
+     "Le Pen exonère de cotisations patronales, pendant cinq ans, une hausse de salaire de dix pour cent.",
+     "Riner veut réduire l'écart entre le brut et le net, en allégeant les charges. Ce n'est pas chiffré."
+    ],
+    "L": {
+     "num": 10,
+     "suf": " %",
+     "sub": "de hausse sans<br>cotisations, 5 ans"
+    },
+    "R": {
+     "txt": "Brut → net",
+     "sub": "écart réduit,<br>non chiffré"
+    },
+    "banner": {
+     "txt": "Point commun : moins de charges",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge de départ",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Le Pen veut un départ entre soixante et soixante-deux ans, selon l'âge où tu as commencé.",
+     "Riner juge une réforme nécessaire, sans donner d'âge."
+    ],
+    "L": {
+     "txt": "60 à 62 ans",
+     "sub": "selon ton début<br>de carrière"
+    },
+    "R": {
+     "txt": "Non chiffré",
+     "sub": "réforme jugée<br>nécessaire"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "La capitalisation",
+    "icon": "bank",
+    "s": [
+     "Et le dernier point : la capitalisation.",
+     "Le Pen ajoute une capitalisation obligatoire, d'abord pour les actifs de cinquante-deux ans ou moins.",
+     "Riner garde la répartition, sans exclure une part de capitalisation."
+    ],
+    "L": {
+     "txt": "Obligatoire",
+     "sub": "pour les actifs<br>de 52 ans ou moins"
+    },
+    "R": {
+     "txt": "Pas exclue",
+     "sub": "une part, à côté<br>de la répartition"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, un départ entre soixante et soixante-deux ans, et une part de capitalisation obligatoire.",
+    "Riner, moins de charges sur le salaire et une réforme dont l'âge n'est pas encore donné."
+   ],
+   "L": {
+    "txt": "60 à 62 ans",
+    "sub": "capitalisation obligatoire"
+   },
+   "R": {
+    "txt": "Moins de charges",
+    "sub": "âge<br>non donné"
+   }
+  },
+  "hq": "TON TRAVAIL EN 2027 ?",
+  "hook2": [
+   "Ton salaire et ta retraite en 2027 ? Ça dépend de qui gagne : Le Pen ou Riner.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ },
+ {
+  "id": "25-glucksmann-retailleau",
+  "file": "25 Securite - Glucksmann vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Sécurité : Glucksmann ou Retailleau ?",
+  "profils": [
+   "Raphaël Glucksmann, candidat de Place publique.",
+   "Bruno Retailleau, candidat des Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Le trafic de drogue",
+    "chip": "Le trafic",
+    "icon": "euro",
+    "s": [
+     "Le trafic de drogue : les deux veulent frapper les réseaux au portefeuille.",
+     "Glucksmann veut renforcer TRACFIN et créer un service national de renseignement criminel.",
+     "Retailleau veut boucler jour et nuit cinquante à soixante quartiers touchés par le trafic."
+    ],
+    "L": {
+     "txt": "TRACFIN",
+     "sub": "renforcé contre<br>l'argent des réseaux"
+    },
+    "R": {
+     "txt": "50 à 60",
+     "sub": "quartiers bouclés<br>24 h/24"
+    },
+    "banner": {
+     "txt": "Point commun : frapper au portefeuille",
+     "si": 0,
+     "dt": 1.0
+    }
+   },
+   {
+    "title": "Les peines",
+    "chip": "Les peines",
+    "icon": "shield",
+    "s": [
+     "Les peines.",
+     "Glucksmann veut adapter les peines au profil des détenus et développer les travaux d'intérêt général.",
+     "Retailleau veut des peines minimales pour qui frappe un policier, un gendarme ou un pompier."
+    ],
+    "L": {
+     "txt": "Peines adaptées",
+     "sub": "au profil, plus de<br>travaux d'intérêt général"
+    },
+    "R": {
+     "txt": "Minimales",
+     "sub": "si tu frappes un policier,<br>gendarme ou pompier"
+    }
+   },
+   {
+    "title": "Les prisons",
+    "chip": "Les prisons",
+    "icon": "bank",
+    "s": [
+     "Et le dernier point : les prisons.",
+     "Glucksmann veut des prisons rénovées et dignes contre la surpopulation, sans nombre de places.",
+     "Retailleau veut inscrire dans la Constitution une sécurité renforcée en prison."
+    ],
+    "L": {
+     "txt": "Rénovées",
+     "sub": "contre la surpopulation,<br>places non chiffrées"
+    },
+    "R": {
+     "txt": "Constitution",
+     "sub": "sécurité renforcée<br>en prison"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Glucksmann, TRACFIN renforcé et des peines adaptées.",
+    "Retailleau, des quartiers bouclés et des peines minimales."
+   ],
+   "L": {
+    "txt": "Renseignement",
+    "sub": "peines adaptées"
+   },
+   "R": {
+    "txt": "Quartiers bouclés",
+    "sub": "peines minimales"
+   }
+  },
+  "hq": "TA SÉCURITÉ EN 2027 ?",
+  "hook2": [
+   "Ta sécurité en 2027 ? Ça dépend de qui gagne : Glucksmann ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ]
+ }
+]

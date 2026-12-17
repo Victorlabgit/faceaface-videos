@@ -66,3 +66,11 @@ Toutes les vidéos durent **au moins 1 min 01** (61,6 s) et l'image 0 montre dé
 2. **Duel accéléré** : `tools/template_v2.html`, `tools/gen_v2.py`, `tools/render_v2.py`, configs dans `tools/v2.json` (champs `hq` = question affichée en haut, `hook2` = 2 phrases d'accroche centrées sur « toi », par exemple « Ta retraite, à quel âge ? Ça dépend de qui gagne : X ou Y. » + « Attends le dernier point, il te concerne directement. »). Pas d'écran « Qui sont-ils ? ». Voix +22 %.
 
 Les vidéos sont dans `videos/solo/` et `videos/v2/`.
+
+## Variantes de test (17/12/2026, règle 70/30 du carnet « ce qui marche »)
+
+Nouveaux fichiers, les outils ci-dessus restent inchangés :
+- `tools/solo_chiffre.html` + `tools/render_solo_tpl.py` : solo dont l'image 0 met un chiffre en avant (champ `hookNum` = {label, val, chip}). Lancer : `TEMPLATE=solo_chiffre.html DUELS=solo/x.json python3 render_solo_tpl.py <id>` (après `gen_solo.py`).
+- `tools/gen_v2_rythme.py` : comme `gen_v2.py` mais débit de voix fixe (`RATE`, défaut +10 %), pour tester un rythme plus posé.
+- Configs des duels du lot refait le 17/12 : `tools/v2_lot_2026-12-17b.json` (`DUELS=v2_lot_2026-12-17b.json`).
+- edge-tts coupe parfois la connexion (close code 1006) quand deux générations tournent en même temps : lancer les `gen_*.py` l'un après l'autre et réessayer en cas d'erreur.

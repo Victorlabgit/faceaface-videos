@@ -1,0 +1,95 @@
+[
+ {
+  "id": "solo-glucksmann-retraite",
+  "file": "Si Glucksmann gagne en 2027 - Ta retraite",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique"
+  },
+  "source": "Sources : LCP (5/10/2026), Cercle des épargnants (7/10/2026), Les News Eco (15/11/2026), JDD (22/11/2026)",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, voilà ce qui change pour ta retraite.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "MÉTIER PÉNIBLE",
+    "icon": "hourglass",
+    "txt": "PLUS TÔT",
+    "sub": "départ anticipé : ouvriers, agents d'entretien… critères pas encore publiés",
+    "s": [
+     "Si ton métier est pénible,",
+     "tu partirais plus tôt. Il cite les ouvriers et les agents d'entretien.",
+     "Les critères ne sont pas encore publiés."
+    ]
+   },
+   {
+    "title": "CADRE SUP",
+    "icon": "bank",
+    "txt": "PLUS TARD",
+    "sub": "départ plus tardif dans les grandes entreprises et administrations",
+    "s": [
+     "Si tu es cadre supérieur,",
+     "dans une grande entreprise ou une administration, tu partirais plus tard."
+    ]
+   },
+   {
+    "title": "CARRIÈRE HACHÉE",
+    "icon": "chart",
+    "txt": "MIEUX COMPTÉE",
+    "sub": "surtout pour les femmes. Le mécanisme n'est pas encore détaillé",
+    "s": [
+     "Si ta carrière est hachée,",
+     "elle serait mieux prise en compte, surtout pour les femmes.",
+     "Le mécanisme n'est pas encore détaillé."
+    ]
+   },
+   {
+    "title": "PETITE PENSION",
+    "icon": "euro",
+    "txt": "+100 € ET PLUS",
+    "sub": "pour une pension de 1 000 € selon lui. Par mois ou par an : non précisé",
+    "s": [
+     "Ta petite pension.",
+     "Pour une retraite de mille euros, la hausse serait au-dessus de cent euros, selon lui.",
+     "Par mois ou par an : pas encore précisé."
+    ]
+   },
+   {
+    "title": "TON ÂGE",
+    "icon": "hourglass",
+    "num": 62,
+    "suf": " ans",
+    "sub": "au lieu de 64 : réforme de 2023 abrogée, pas de retour à 60 ans",
+    "s": [
+     "Et la dernière : ton âge de départ.",
+     "La réforme de deux-mille-vingt-trois abrogée : retour à soixante-deux ans.",
+     "Pas à soixante."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "une contribution sur les pensions les plus élevées : seuil et montant non publiés",
+   "s": [
+    "Pour payer, une contribution sur les pensions les plus élevées.",
+    "Le seuil et le coût ne sont pas encore publiés."
+   ]
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Philippe",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]
