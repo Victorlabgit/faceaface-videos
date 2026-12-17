@@ -2745,13 +2745,13 @@
     "chip": "Les avoirs russes",
     "icon": "bank",
     "s": [
-     "Les avoirs russes gelés : les deux veulent les saisir.",
-     "Philippe y est favorable, comme à des troupes européennes après la paix.",
-     "Glucksmann veut saisir les deux cent dix milliards d'avoirs russes gelés."
+     "Les avoirs russes gelés.",
+     "Philippe est favorable à leur saisie.",
+     "Glucksmann veut saisir les deux cent dix milliards d'avoirs russes gelés en Europe."
     ],
     "L": {
      "txt": "Saisie",
-     "sub": "+ troupes européennes<br>après la paix"
+     "sub": "favorable à<br>la saisie"
     },
     "R": {
      "num": 210,
@@ -2770,12 +2770,12 @@
     "icon": "shield",
     "s": [
      "L'avenir de l'Ukraine.",
-     "Philippe veut que l'Ukraine puisse entrer dans l'OTAN.",
+     "Philippe promet de s'engager pour son entrée dans l'OTAN, et dit que Kiev a vocation à s'arrimer à l'Europe.",
      "Glucksmann est favorable à son entrée dans l'Union européenne."
     ],
     "L": {
      "txt": "Dans l'OTAN",
-     "sub": "« sa meilleure<br>garantie de sécurité »"
+     "sub": "engagement pour<br>son entrée"
     },
     "R": {
      "txt": "Dans l'UE",
@@ -2789,11 +2789,29 @@
     "s": [
      "L'aide.",
      "Philippe promet un soutien plein à l'Ukraine.",
-     "Glucksmann veut l'augmenter, et un prêt européen commun de cinq cents milliards pour la défense."
+     "Glucksmann veut augmenter nettement l'aide militaire et financière, sans peser sur le contribuable, dit-il."
     ],
     "L": {
      "txt": "Soutien plein",
      "sub": "inscrit dans<br>son programme"
+    },
+    "R": {
+     "txt": "Aide en hausse",
+     "sub": "militaire<br>et financière"
+    }
+   },
+   {
+    "title": "La défense européenne",
+    "chip": "La défense européenne",
+    "icon": "shield",
+    "s": [
+     "La défense européenne.",
+     "Philippe est favorable à des troupes européennes en Ukraine, après la paix.",
+     "Glucksmann propose un prêt européen commun de cinq cents milliards pour l'industrie de défense."
+    ],
+    "L": {
+     "txt": "Troupes européennes",
+     "sub": "déployées<br>après la paix"
     },
     "R": {
      "num": 500,
@@ -2804,8 +2822,8 @@
   ],
   "recap": {
    "s": [
-    "En résumé : Philippe, l'Ukraine dans l'OTAN.",
-    "Glucksmann, l'Ukraine dans l'Union européenne et plus d'aide."
+    "En résumé : Philippe, soutien plein et l'Ukraine dans l'OTAN.",
+    "Glucksmann, plus d'aide, l'Ukraine dans l'Union européenne et un grand prêt pour la défense."
    ],
    "L": {
     "txt": "Ukraine dans l'OTAN",
@@ -2816,10 +2834,10 @@
     "sub": "+ prêt européen de 500 Md€"
    }
   },
-  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hq": "GUERRE EN UKRAINE : LA FRANCE FERAIT QUOI ?",
   "hook2": [
-   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Philippe ou Glucksmann.",
-   "Attends le dernier point, il te concerne directement."
+   "Guerre en Ukraine : la France ferait quoi ? Avoirs russes, OTAN, aide : ça dépend de qui gagne, Philippe ou Glucksmann.",
+   "Quatre points, une minute. Reste jusqu'au récap."
   ]
  },
  {
@@ -2850,8 +2868,8 @@
     "icon": "euro",
     "s": [
      "L'aide à l'Ukraine.",
-     "Philippe promet un soutien plein à l'Ukraine.",
-     "Zemmour veut couper toute forme de soutien, et privilégier la diplomatie."
+     "Philippe promet un soutien plein à l'Ukraine, inscrit dans son programme.",
+     "Zemmour veut couper toute forme de soutien à l'Ukraine, et donner la priorité à la diplomatie."
     ],
     "L": {
      "txt": "Soutien plein",
@@ -2868,8 +2886,8 @@
     "icon": "shield",
     "s": [
      "La Russie.",
-     "Philippe veut saisir les avoirs russes gelés.",
-     "Zemmour plaide pour une levée des sanctions contre la Russie."
+     "Philippe veut saisir les avoirs russes gelés en Europe.",
+     "Zemmour plaide pour une levée des sanctions contre la Russie, et qualifie Zelensky d'obstacle à la paix."
     ],
     "L": {
      "txt": "Avoirs saisis",
@@ -2886,23 +2904,41 @@
     "icon": "bank",
     "s": [
      "L'OTAN.",
-     "Philippe veut que l'Ukraine puisse y entrer.",
+     "Philippe promet de s'engager pour l'entrée de l'Ukraine dans l'OTAN, et dit que Kiev a vocation à s'arrimer à l'Europe.",
      "Zemmour n'a pas détaillé sa position sur ce point."
     ],
     "L": {
      "txt": "Ukraine dans l'OTAN",
-     "sub": "« sa meilleure<br>garantie de sécurité »"
+     "sub": "engagement pour<br>son entrée"
     },
     "R": {
      "txt": "Non détaillé",
      "sub": "sur ce point<br>à ce jour"
     }
+   },
+   {
+    "title": "Après la paix",
+    "chip": "Après la paix",
+    "icon": "shield",
+    "s": [
+     "Après la paix.",
+     "Philippe est favorable à des troupes européennes en Ukraine.",
+     "Zemmour n'a pas détaillé sa position, et donne la priorité à la diplomatie."
+    ],
+    "L": {
+     "txt": "Troupes européennes",
+     "sub": "déployées<br>après la paix"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "priorité à<br>la diplomatie"
+    }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Philippe, soutien plein et fermeté face à la Russie.",
-    "Zemmour, fin du soutien et levée des sanctions."
+    "En résumé : Philippe, soutien plein, avoirs russes saisis et l'Ukraine dans l'OTAN.",
+    "Zemmour, fin du soutien, levée des sanctions et priorité à la diplomatie."
    ],
    "L": {
     "txt": "Soutien plein",
@@ -2913,10 +2949,10 @@
     "sub": "+ levée des sanctions"
    }
   },
-  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hq": "GUERRE EN UKRAINE : LA FRANCE FERAIT QUOI ?",
   "hook2": [
-   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Philippe ou Zemmour.",
-   "Attends le dernier point, il te concerne directement."
+   "Guerre en Ukraine : la France ferait quoi ? Aide, Russie, OTAN : ça dépend de qui gagne, Philippe ou Zemmour.",
+   "Quatre points, une minute. Reste jusqu'au récap."
   ]
  },
  {
@@ -2970,7 +3006,7 @@
     ],
     "L": {
      "txt": "Rapport de force",
-     "sub": "« Poutine ne doit pas<br>pouvoir gagner »"
+     "sub": "Poutine doit être convaincu<br>qu'il ne peut pas gagner"
     },
     "R": {
      "txt": "Sanctions levées",
@@ -3044,13 +3080,13 @@
     "icon": "euro",
     "s": [
      "L'aide à l'Ukraine.",
-     "Le Pen veut arrêter l'aide financière dans les six mois, en gardant un soutien matériel.",
+     "Le Pen garde l'aide financière six mois, puis l'arrête, en gardant le matériel et la formation des soldats.",
      "Attal reste sur une ligne de soutien, proche de celle d'Édouard Philippe."
     ],
     "L": {
      "num": 6,
      "suf": " mois",
-     "sub": "pour arrêter l'aide financière,<br>soutien matériel gardé"
+     "sub": "puis fin de l'aide financière,<br>matériel gardé"
     },
     "R": {
      "txt": "Soutien",
@@ -3063,12 +3099,12 @@
     "icon": "shield",
     "s": [
      "La Russie.",
-     "Le Pen n'a pas détaillé sa position sur les avoirs russes gelés.",
-     "Attal est favorable à leur saisie."
+     "Le Pen demande la fin des sanctions européennes contre la Russie.",
+     "Attal est favorable à la saisie des avoirs russes gelés."
     ],
     "L": {
-     "txt": "Non détaillé",
-     "sub": "sur les avoirs<br>russes gelés"
+     "txt": "Sanctions levées",
+     "sub": "fin des sanctions<br>de l'UE demandée"
     },
     "R": {
      "txt": "Avoirs saisis",
@@ -3076,45 +3112,61 @@
     }
    },
    {
-    "title": "L'Union européenne",
-    "chip": "L'Union européenne",
-    "icon": "bank",
+    "title": "Rencontrer Zelensky",
+    "chip": "Rencontrer Zelensky",
+    "icon": "check",
     "s": [
-     "L'Union européenne.",
-     "Le Pen veut réduire de près de neuf milliards la contribution française.",
-     "Attal défend une volonté de puissance européenne."
+     "Rencontrer Zelensky.",
+     "Le Pen n'a pas donné suite à son invitation en Ukraine ; elle se dit prête à le voir à Paris ou à Bruxelles.",
+     "Attal s'est rendu en Ukraine."
     ],
     "L": {
-     "pre": "−",
-     "num": 8.9,
-     "dec": 1,
-     "suf": " Md€",
-     "sub": "de contribution<br>au budget de l'UE"
+     "txt": "Paris ou Bruxelles",
+     "sub": "pas de déplacement<br>en Ukraine prévu"
     },
     "R": {
-     "txt": "Puissance européenne",
-     "sub": "au cœur de<br>son projet"
+     "txt": "Allé en Ukraine",
+     "sub": "déplacement<br>déjà effectué"
+    }
+   },
+   {
+    "title": "Ton argent pour l'Europe",
+    "chip": "Ton argent pour l'Europe",
+    "icon": "euro",
+    "L": {
+     "num": 5,
+     "suf": " Md€",
+     "sub": "par an au plus de contribution<br>nette à l'UE (8 aujourd'hui)"
+    },
+    "s": [
+     "L'argent que la France verse à l'Europe.",
+     "Le Pen plafonne la contribution nette de la France à cinq milliards par an, contre huit aujourd'hui.",
+     "Attal n'a pas détaillé sa position sur ce point."
+    ],
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "pas de chiffre<br>à ce jour"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Le Pen, fin de l'aide financière et moins de contribution à l'UE.",
-    "Attal, soutien à l'Ukraine et Europe puissance."
+    "En résumé : Le Pen, fin de l'aide financière et des sanctions.",
+    "Attal, soutien à l'Ukraine et saisie des avoirs russes."
    ],
    "L": {
-    "txt": "Fin de l'aide financière",
-    "sub": "+ contribution UE réduite"
+    "txt": "Aide financière stoppée",
+    "sub": "+ sanctions levées"
    },
    "R": {
-    "txt": "Soutien à l'Ukraine",
-    "sub": "+ Europe puissance"
+    "txt": "Soutien",
+    "sub": "+ avoirs russes saisis"
    }
   },
-  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hq": "GUERRE EN UKRAINE : LA FRANCE FERAIT QUOI ?",
   "hook2": [
-   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Le Pen ou Attal.",
-   "Attends le dernier point, il te concerne directement."
+   "Guerre en Ukraine : la France ferait quoi ? Aide, Russie, Europe : ça dépend de qui gagne, Le Pen ou Attal.",
+   "Quatre points, une minute. Reste jusqu'au récap."
   ]
  },
  {
@@ -3145,17 +3197,35 @@
     "icon": "euro",
     "s": [
      "L'aide à l'Ukraine.",
-     "Le Pen veut arrêter l'aide financière dans les six mois, en gardant un soutien matériel.",
+     "Le Pen garde l'aide financière six mois, puis l'arrête, en gardant le matériel et la formation des soldats.",
      "Mélenchon soutient l'Ukraine tant que dure l'agression russe, avec trois lignes rouges."
     ],
     "L": {
      "num": 6,
      "suf": " mois",
-     "sub": "pour arrêter l'aide financière,<br>soutien matériel gardé"
+     "sub": "puis fin de l'aide financière,<br>matériel gardé"
     },
     "R": {
      "txt": "3 lignes rouges",
      "sub": "missiles longue portée, troupes<br>au sol, adhésion à l'UE"
+    }
+   },
+   {
+    "title": "La Russie",
+    "chip": "La Russie",
+    "icon": "shield",
+    "s": [
+     "La Russie.",
+     "Le Pen demande la fin des sanctions européennes contre la Russie.",
+     "Mélenchon demande un cessez-le-feu, le retrait des troupes russes et des négociations."
+    ],
+    "L": {
+     "txt": "Sanctions levées",
+     "sub": "fin des sanctions<br>de l'UE demandée"
+    },
+    "R": {
+     "txt": "Retrait russe",
+     "sub": "cessez-le-feu<br>puis négociations"
     }
    },
    {
@@ -3165,7 +3235,7 @@
     "s": [
      "L'OTAN.",
      "Le Pen n'a pas détaillé sa position dans ses dernières annonces.",
-     "Mélenchon quitte le commandement intégré, puis l'OTAN par étapes."
+     "Mélenchon quitte tout de suite le commandement intégré, puis l'OTAN par étapes."
     ],
     "L": {
      "txt": "Non détaillé",
@@ -3177,45 +3247,43 @@
     }
    },
    {
-    "title": "L'Union européenne",
-    "chip": "L'Union européenne",
-    "icon": "bank",
-    "s": [
-     "L'Union européenne.",
-     "Le Pen veut réduire de près de neuf milliards la contribution française.",
-     "Mélenchon veut suspendre quatre règles européennes, dont le libre-échange."
-    ],
+    "title": "Ton argent pour l'Europe",
+    "chip": "Ton argent pour l'Europe",
+    "icon": "euro",
     "L": {
-     "pre": "−",
-     "num": 8.9,
-     "dec": 1,
+     "num": 5,
      "suf": " Md€",
-     "sub": "de contribution<br>au budget de l'UE"
+     "sub": "par an au plus de contribution<br>nette à l'UE (8 aujourd'hui)"
     },
+    "s": [
+     "L'argent que la France verse à l'Europe.",
+     "Le Pen plafonne la contribution nette de la France à cinq milliards par an, contre huit aujourd'hui.",
+     "Mélenchon veut un moratoire sur quatre règles européennes, dont les accords de libre-échange."
+    ],
     "R": {
-     "txt": "4 règles suspendues",
-     "sub": "dont le<br>libre-échange"
+     "txt": "4 règles en pause",
+     "sub": "dont les accords<br>de libre-échange"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Le Pen, fin de l'aide financière et moins de contribution à l'UE.",
-    "Mélenchon, sortie de l'OTAN et règles européennes suspendues."
+    "En résumé : Le Pen, fin de l'aide financière et moins d'argent pour l'Europe.",
+    "Mélenchon, soutien avec lignes rouges et sortie de l'OTAN."
    ],
    "L": {
-    "txt": "Fin de l'aide financière",
-    "sub": "+ contribution UE réduite"
+    "txt": "Aide financière stoppée",
+    "sub": "+ contribution UE plafonnée"
    },
    "R": {
     "txt": "Sortie de l'OTAN",
-    "sub": "+ règles européennes suspendues"
+    "sub": "+ 4 règles UE en pause"
    }
   },
-  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hq": "GUERRE EN UKRAINE : LA FRANCE FERAIT QUOI ?",
   "hook2": [
-   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Le Pen ou Mélenchon.",
-   "Attends le dernier point, il te concerne directement."
+   "Guerre en Ukraine : la France ferait quoi ? Ça dépend de qui gagne : Le Pen ou Mélenchon.",
+   "Quatre points, une minute. Reste jusqu'au récap."
   ]
  },
  {
@@ -3245,9 +3313,9 @@
     "chip": "L'aide à l'Ukraine",
     "icon": "euro",
     "s": [
-     "L'aide à l'Ukraine : les deux la maintiennent.",
-     "Retailleau veut la garder au même niveau.",
-     "Attal reste sur une ligne de soutien, proche de celle d'Édouard Philippe."
+     "L'aide à l'Ukraine.",
+     "Retailleau veut la garder au même niveau qu'aujourd'hui.",
+     "Attal reste sur une ligne de soutien, proche de celle d'Édouard Philippe, et s'est rendu en Ukraine."
     ],
     "L": {
      "txt": "Aide maintenue",
@@ -3274,7 +3342,7 @@
     ],
     "L": {
      "txt": "Rapport de force",
-     "sub": "« Poutine ne doit pas<br>pouvoir gagner »"
+     "sub": "Poutine doit être convaincu<br>qu'il ne peut pas gagner"
     },
     "R": {
      "txt": "Avoirs saisis",
@@ -3298,12 +3366,30 @@
      "txt": "Non détaillé",
      "sub": "sur ce point<br>à ce jour"
     }
+   },
+   {
+    "title": "La défense européenne",
+    "chip": "La défense européenne",
+    "icon": "shield",
+    "s": [
+     "La défense européenne.",
+     "Retailleau critique une défense commune : il préfère les armées nationales et les accords entre pays.",
+     "Attal n'a pas détaillé sa position sur ce point."
+    ],
+    "L": {
+     "txt": "Priorité nationale",
+     "sub": "+ accords<br>bilatéraux"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "sur ce point<br>à ce jour"
+    }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Retailleau, aide maintenue mais pas dans la PAC.",
-    "Attal, soutien et saisie des avoirs russes."
+    "En résumé : Retailleau, aide maintenue, rapport de force face à Poutine, mais pas d'Ukraine dans la PAC.",
+    "Attal, soutien à l'Ukraine et saisie des avoirs russes."
    ],
    "L": {
     "txt": "Aide maintenue",
@@ -3314,10 +3400,10 @@
     "sub": "+ saisie des avoirs russes"
    }
   },
-  "hq": "UKRAINE : LA FRANCE FERAIT QUOI ?",
+  "hq": "GUERRE EN UKRAINE : LA FRANCE FERAIT QUOI ?",
   "hook2": [
-   "Ukraine, Russie, Europe : la France ne ferait pas pareil selon qui gagne, Retailleau ou Attal.",
-   "Attends le dernier point, il te concerne directement."
+   "Guerre en Ukraine : la France ferait quoi ? Aide, Russie, agriculture : ça dépend de qui gagne, Retailleau ou Attal.",
+   "Quatre points, une minute. Reste jusqu'au récap."
   ]
  },
  {
@@ -3343,31 +3429,68 @@
   ],
   "themes": [
    {
-    "title": "Éolien et solaire",
-    "chip": "Éolien et solaire",
+    "title": "Le nucléaire",
+    "chip": "Le nucléaire",
     "icon": "chart",
     "s": [
-     "L'éolien et le solaire.",
-     "Glucksmann défend leur développement.",
-     "Retailleau supprime leurs subventions : le nucléaire passe en priorité."
+     "Le nucléaire.",
+     "Glucksmann prolonge les réacteurs actuels ; les nouveaux, après une expertise de la Cour des comptes.",
+     "Retailleau veut rebâtir un parc nucléaire."
     ],
     "L": {
-     "txt": "Développement",
-     "sub": "des énergies<br>renouvelables"
+     "txt": "Réacteurs prolongés",
+     "sub": "nouveaux après expertise<br>de la Cour des comptes"
     },
     "R": {
-     "txt": "Subventions supprimées",
-     "sub": "le nucléaire<br>en priorité"
+     "txt": "Parc à rebâtir",
+     "sub": "« rebâtir un<br>parc nucléaire »"
     }
    },
    {
-    "title": "La facture",
-    "chip": "La facture",
+    "title": "Éolien, solaire, fossiles",
+    "chip": "Éolien, solaire, fossiles",
+    "icon": "clock",
+    "s": [
+     "L'éolien, le solaire et les énergies fossiles.",
+     "Glucksmann veut sortir des énergies fossiles, avec deux cents milliards d'investissements publics.",
+     "Retailleau veut arrêter de subventionner l'éolien et le solaire."
+    ],
+    "L": {
+     "num": 200,
+     "suf": " Md€",
+     "sub": "d'investissements pour<br>sortir des fossiles"
+    },
+    "R": {
+     "txt": "Subventions arrêtées",
+     "sub": "pour l'éolien<br>et le solaire"
+    }
+   },
+   {
+    "title": "Le prix du courant",
+    "chip": "Le prix du courant",
+    "icon": "bank",
+    "s": [
+     "Le prix de ton électricité.",
+     "Glucksmann gèle les hausses de taxes sur l'électricité.",
+     "Retailleau supprime le plan énergie du gouvernement, qui ferait selon lui grimper le prix de dix à quinze pour cent."
+    ],
+    "L": {
+     "txt": "Taxes gelées",
+     "sub": "moratoire sur les<br>hausses de taxes"
+    },
+    "R": {
+     "txt": "Plan énergie supprimé",
+     "sub": "« +10 à 15 % »<br>selon lui"
+    }
+   },
+   {
+    "title": "Ta facture",
+    "chip": "Ta facture",
     "icon": "euro",
     "s": [
-     "La facture.",
+     "Et le dernier : ta facture.",
      "Glucksmann crée un chèque énergie de cinq cents euros pour six millions de familles.",
-     "Retailleau abroge le plan énergie du gouvernement, et promet dix pour cent de baisse du prix de l'électricité."
+     "Retailleau promet une baisse de dix pour cent du coût de l'électricité."
     ],
     "L": {
      "num": 500,
@@ -3378,41 +3501,22 @@
      "pre": "−",
      "num": 10,
      "suf": " %",
-     "sub": "sur le prix de<br>l'électricité promis"
-    }
-   },
-   {
-    "title": "Les transports",
-    "chip": "Les transports",
-    "icon": "clock",
-    "s": [
-     "Les transports.",
-     "Glucksmann propose une voiture électrique en location sociale à cent euros par mois.",
-     "Retailleau n'a pas détaillé ce point."
-    ],
-    "L": {
-     "num": 100,
-     "suf": " €",
-     "sub": "par mois : voiture électrique<br>en location sociale"
-    },
-    "R": {
-     "txt": "Non détaillé",
-     "sub": "sur ce point<br>à ce jour"
+     "sub": "sur le coût de<br>l'électricité, promis"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Glucksmann mise sur les renouvelables et les aides.",
-    "Retailleau, sur le nucléaire et une électricité moins chère."
+    "En résumé : Glucksmann, sortie des fossiles et chèque énergie.",
+    "Retailleau, le nucléaire et une électricité moins chère promise."
    ],
    "L": {
-    "txt": "Renouvelables",
-    "sub": "+ chèque énergie"
+    "txt": "Chèque énergie",
+    "sub": "+ sortie des fossiles"
    },
    "R": {
-    "txt": "Nucléaire d'abord",
-    "sub": "+ 10 % de baisse promise"
+    "txt": "−10 % promis",
+    "sub": "+ nucléaire"
    }
   },
   "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
@@ -3444,81 +3548,95 @@
   ],
   "themes": [
    {
-    "title": "Éolien et solaire",
-    "chip": "Éolien et solaire",
+    "title": "Le nucléaire",
+    "chip": "Le nucléaire",
     "icon": "chart",
     "s": [
-     "L'éolien et le solaire : les deux coupent les subventions.",
-     "Le Pen veut arrêter de les subventionner à perte.",
-     "Retailleau supprime leurs subventions, et met le nucléaire en priorité."
+     "Le nucléaire.",
+     "Le Pen vise soixante pour cent de nucléaire en 2050.",
+     "Retailleau veut rebâtir un parc nucléaire."
     ],
     "L": {
-     "txt": "Fin des subventions",
-     "sub": "« à perte » pour l'éolien<br>et le solaire"
+     "num": 60,
+     "suf": " %",
+     "sub": "de nucléaire visés<br>en 2050"
     },
     "R": {
-     "txt": "Subventions supprimées",
-     "sub": "le nucléaire<br>en priorité"
-    },
-    "banner": {
-     "txt": "Point commun : fin des subventions",
-     "si": 0,
-     "dt": 1.0
+     "txt": "Parc à rebâtir",
+     "sub": "« rebâtir un<br>parc nucléaire »"
     }
    },
    {
-    "title": "La facture",
-    "chip": "La facture",
+    "title": "Éolien et solaire",
+    "chip": "Éolien et solaire",
+    "icon": "clock",
+    "s": [
+     "L'éolien et le solaire.",
+     "Le Pen veut arrêter leur développement en France.",
+     "Retailleau veut arrêter de les subventionner."
+    ],
+    "L": {
+     "txt": "Développement arrêté",
+     "sub": "pour l'éolien<br>et le solaire"
+    },
+    "R": {
+     "txt": "Subventions arrêtées",
+     "sub": "pour l'éolien<br>et le solaire"
+    }
+   },
+   {
+    "title": "Le prix du courant",
+    "chip": "Le prix du courant",
+    "icon": "bank",
+    "s": [
+     "Le prix de ton électricité.",
+     "Le Pen veut un prix national régulé, calculé sur les coûts de production français.",
+     "Retailleau supprime le plan énergie du gouvernement, qui ferait selon lui grimper le prix de dix à quinze pour cent."
+    ],
+    "L": {
+     "txt": "Prix régulé",
+     "sub": "sur les coûts de<br>production français"
+    },
+    "R": {
+     "txt": "Plan énergie supprimé",
+     "sub": "« +10 à 15 % »<br>selon lui"
+    }
+   },
+   {
+    "title": "Ta facture",
+    "chip": "Ta facture",
     "icon": "euro",
     "s": [
-     "La facture.",
-     "Le Pen baisse la TVA à cinq virgule cinq pour cent sur l'électricité, le gaz et le fioul.",
-     "Retailleau promet dix pour cent de baisse du prix de l'électricité."
+     "Et le dernier : ta facture.",
+     "Le Pen baisse la TVA de vingt à cinq virgule cinq pour cent sur l'électricité et le gaz.",
+     "Retailleau promet une baisse de dix pour cent du coût de l'électricité."
     ],
     "L": {
      "num": 5.5,
      "dec": 1,
      "suf": " %",
-     "sub": "de TVA sur électricité,<br>gaz, fioul"
+     "sub": "de TVA sur<br>l'électricité et le gaz"
     },
     "R": {
      "pre": "−",
      "num": 10,
      "suf": " %",
-     "sub": "sur le prix de<br>l'électricité promis"
-    }
-   },
-   {
-    "title": "Le climat",
-    "chip": "Le climat",
-    "icon": "clock",
-    "s": [
-     "Le climat.",
-     "Le Pen vise la neutralité carbone avant 2050, avec un prêt à taux zéro pour les voitures propres.",
-     "Retailleau abroge le plan énergie du gouvernement, qui ferait selon lui monter les prix."
-    ],
-    "L": {
-     "txt": "Neutralité 2050",
-     "sub": "+ prêt à taux zéro<br>voitures propres"
-    },
-    "R": {
-     "txt": "Plan énergie abrogé",
-     "sub": "la programmation<br>du gouvernement"
+     "sub": "sur le coût de<br>l'électricité, promis"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Le Pen, moins de TVA sur l'énergie.",
-    "Retailleau, le nucléaire d'abord et une électricité moins chère."
+    "En résumé : Le Pen, moins de TVA, un prix régulé et la fin de l'éolien et du solaire.",
+    "Retailleau, le nucléaire, moins de subventions et une électricité moins chère promise."
    ],
    "L": {
     "txt": "TVA à 5,5 %",
-    "sub": "sur l'énergie"
+    "sub": "+ prix régulé"
    },
    "R": {
-    "txt": "Nucléaire d'abord",
-    "sub": "+ 10 % de baisse promise"
+    "txt": "−10 % promis",
+    "sub": "+ nucléaire"
    }
   },
   "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
@@ -3550,76 +3668,95 @@
   ],
   "themes": [
    {
-    "title": "Éolien et solaire",
-    "chip": "Éolien et solaire",
+    "title": "Le nucléaire",
+    "chip": "Le nucléaire",
     "icon": "chart",
     "s": [
-     "L'éolien et le solaire.",
-     "Le Pen veut arrêter de les subventionner à perte.",
-     "Glucksmann défend leur développement."
+     "Le nucléaire.",
+     "Le Pen vise soixante pour cent de nucléaire en 2050, et veut arrêter le développement de l'éolien et du solaire.",
+     "Glucksmann prolonge les réacteurs actuels ; les nouveaux, après une expertise de la Cour des comptes."
     ],
     "L": {
-     "txt": "Fin des subventions",
-     "sub": "« à perte » pour l'éolien<br>et le solaire"
+     "num": 60,
+     "suf": " %",
+     "sub": "de nucléaire en 2050,<br>stop éolien et solaire"
     },
     "R": {
-     "txt": "Développement",
-     "sub": "des énergies<br>renouvelables"
+     "txt": "Réacteurs prolongés",
+     "sub": "nouveaux après expertise<br>de la Cour des comptes"
     }
    },
    {
-    "title": "La facture",
-    "chip": "La facture",
+    "title": "Les énergies fossiles",
+    "chip": "Les énergies fossiles",
+    "icon": "clock",
+    "s": [
+     "Les énergies fossiles.",
+     "Le Pen veut faire quitter le fioul, le gaz et l'essence grâce à une électricité moins chère.",
+     "Glucksmann veut en sortir, avec deux cents milliards d'investissements publics."
+    ],
+    "L": {
+     "txt": "Courant moins cher",
+     "sub": "pour quitter fioul,<br>gaz et essence"
+    },
+    "R": {
+     "num": 200,
+     "suf": " Md€",
+     "sub": "d'investissements pour<br>sortir des fossiles"
+    }
+   },
+   {
+    "title": "Le prix du courant",
+    "chip": "Le prix du courant",
+    "icon": "bank",
+    "s": [
+     "Le prix de ton électricité.",
+     "Le Pen veut un prix national régulé, calculé sur les coûts de production français.",
+     "Glucksmann gèle les hausses de taxes sur l'électricité."
+    ],
+    "L": {
+     "txt": "Prix régulé",
+     "sub": "sur les coûts de<br>production français"
+    },
+    "R": {
+     "txt": "Taxes gelées",
+     "sub": "moratoire sur les<br>hausses de taxes"
+    }
+   },
+   {
+    "title": "Ta facture",
+    "chip": "Ta facture",
     "icon": "euro",
     "s": [
-     "La facture.",
-     "Le Pen baisse la TVA à cinq virgule cinq pour cent sur l'électricité, le gaz et le fioul.",
+     "Et le dernier : ta facture.",
+     "Le Pen baisse la TVA de vingt à cinq virgule cinq pour cent sur l'électricité et le gaz.",
      "Glucksmann crée un chèque énergie de cinq cents euros pour six millions de familles."
     ],
     "L": {
      "num": 5.5,
      "dec": 1,
      "suf": " %",
-     "sub": "de TVA sur électricité,<br>gaz, fioul"
+     "sub": "de TVA sur<br>l'électricité et le gaz"
     },
     "R": {
      "num": 500,
      "suf": " €",
      "sub": "de chèque énergie pour<br>6 millions de familles"
     }
-   },
-   {
-    "title": "La voiture",
-    "chip": "La voiture",
-    "icon": "clock",
-    "s": [
-     "La voiture.",
-     "Le Pen ouvre le prêt à taux zéro aux voitures propres.",
-     "Glucksmann propose une voiture électrique en location sociale à cent euros par mois."
-    ],
-    "L": {
-     "txt": "Prêt à taux zéro",
-     "sub": "pour les<br>voitures propres"
-    },
-    "R": {
-     "num": 100,
-     "suf": " €",
-     "sub": "par mois : voiture électrique<br>en location sociale"
-    }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Le Pen, moins de TVA sur l'énergie.",
-    "Glucksmann, des renouvelables et un chèque énergie."
+    "En résumé : Le Pen, moins de TVA et le nucléaire d'abord.",
+    "Glucksmann, un chèque énergie et la sortie des énergies fossiles."
    ],
    "L": {
     "txt": "TVA à 5,5 %",
-    "sub": "sur l'énergie"
+    "sub": "+ nucléaire d'abord"
    },
    "R": {
     "txt": "Chèque énergie",
-    "sub": "+ renouvelables"
+    "sub": "+ sortie des fossiles"
    }
   },
   "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",

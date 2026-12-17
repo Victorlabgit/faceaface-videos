@@ -1,0 +1,94 @@
+[
+ {
+  "id": "solo-lisnard-travail",
+  "file": "Si Lisnard gagne en 2027 - Ton travail",
+  "C": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "source": "Source : LCP (14/12/2026), après son meeting de Lyon du 13/12",
+  "hook": [
+   "Si David Lisnard gagne en 2027, voilà ce qui change pour ton travail.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES HEURES",
+    "icon": "clock",
+    "txt": "FIN DES 35 H",
+    "sub": "sortie des 35 heures ; âge de départ choisi selon tes cotisations",
+    "s": [
+     "Tes heures.",
+     "Sortie des trente-cinq heures.",
+     "Et en fin de carrière, tu choisirais ton âge de départ selon tes cotisations."
+    ]
+   },
+   {
+    "title": "TON CONTRAT",
+    "icon": "passport",
+    "txt": "CONTRAT UNIQUE",
+    "sub": "un seul type de contrat de travail",
+    "s": [
+     "Ton contrat.",
+     "Un contrat de travail unique, annoncé à son meeting de Lyon."
+    ]
+   },
+   {
+    "title": "SI TU CRÉES TA BOÎTE",
+    "icon": "chart",
+    "num": 12,
+    "suf": " mois",
+    "sub": "sans cotisations sociales pour les jeunes entrepreneurs",
+    "s": [
+     "Si tu es jeune et que tu crées ta boîte,",
+     "douze mois sans payer de cotisations sociales."
+    ]
+   },
+   {
+    "title": "TES AIDES",
+    "icon": "family",
+    "txt": "ALLOCATION UNIQUE",
+    "sub": "plafonnée : fin du cumul des minima sociaux, le travail doit rapporter plus",
+    "s": [
+     "Tes aides.",
+     "Fin du cumul des minima sociaux,",
+     "remplacés par une allocation unique plafonnée, pour que le travail rapporte plus."
+    ]
+   },
+   {
+    "title": "TA FICHE DE PAIE",
+    "icon": "euro",
+    "txt": "− 3 POINTS",
+    "sub": "de CSG sur ton salaire pour augmenter ton net",
+    "s": [
+     "Et la dernière : ta fiche de paie.",
+     "Trois points de CSG en moins sur ton salaire, pour augmenter ton net à la fin du mois."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "txt": "− 450 000",
+   "sub": "postes publics d'ici la fin du mandat. Coût de chaque mesure pas encore détaillé.",
+   "s": [
+    "Pour financer, il prévoit quatre-cent-cinquante-mille postes publics en moins d'ici la fin du mandat.",
+    "Il supprime aussi deux impôts sur les entreprises, la C3S et la CVAE, et la part de l'État dans la taxe sur l'électricité.",
+    "Le coût de chaque mesure n'est pas encore détaillé."
+   ]
+  },
+  "outro": {
+   "team": "Team Lisnard ou team contre ?",
+   "next": [
+    "Philippe",
+    "Retailleau",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Lisnard ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

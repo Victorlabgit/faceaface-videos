@@ -1,0 +1,101 @@
+[
+ {
+  "id": "solo-glucksmann-salaire",
+  "file": "Si Glucksmann gagne en 2027 - Ton argent",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "source": "Sources : Public Sénat (24/8 et 9/11/2026), La Gazette France (2/10/2026)",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, voilà ce qui change pour ton argent.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON ÉPARGNE",
+    "icon": "bank",
+    "num": 2.5,
+    "dec": 1,
+    "suf": " %",
+    "sub": "sur un livret qui fusionne Livret A et LDDS, plafond doublé",
+    "s": [
+     "Ton épargne.",
+     "Le Livret A et le LDDS fusionnés,",
+     "avec un plafond doublé et un taux de deux virgule cinq pour cent."
+    ]
+   },
+   {
+    "title": "TA VOITURE",
+    "icon": "car",
+    "num": 100,
+    "suf": " €/mois",
+    "sub": "en location sociale électrique, sans apport, si tu gagnes moins de 2 000 € net",
+    "s": [
+     "Ta voiture.",
+     "Une électrique en location sociale à cent euros par mois, sans apport,",
+     "si tu gagnes moins de deux-mille euros net et roules plus de trente kilomètres par jour."
+    ]
+   },
+   {
+    "title": "TA CSG",
+    "icon": "chart",
+    "txt": "− CSG",
+    "sub": "sur les bas salaires : montant non détaillé dans ses annonces du 9/11",
+    "s": [
+     "Ta CSG.",
+     "Moins de CSG sur les bas salaires.",
+     "Le montant n'est pas détaillé dans ses annonces de novembre."
+    ]
+   },
+   {
+    "title": "SI TU ES AIDE À DOMICILE",
+    "icon": "family",
+    "num": 250,
+    "suf": " €/mois",
+    "sub": "de plus selon son équipe (baisse de CSG + location de voiture)",
+    "s": [
+     "Si tu es aide à domicile.",
+     "Deux-cent-cinquante euros de plus par mois, selon son équipe,",
+     "avec la baisse de CSG et la location de voiture."
+    ]
+   },
+   {
+    "title": "TA FICHE DE PAIE",
+    "icon": "euro",
+    "num": 15,
+    "suf": " Md€",
+    "sub": "pris sur le 1 % des plus gros héritages, reversés sur la fiche de paie des travailleurs",
+    "s": [
+     "Et la dernière : ta fiche de paie.",
+     "Quinze milliards pris sur le un pour cent des plus gros héritages,",
+     "reversés sur la fiche de paie des travailleurs."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "num": 50,
+   "suf": " Md€",
+   "sub": "via 5 % une seule fois sur les patrimoines de plus de 100 M€, en plus des 15 Md€ sur les héritages.",
+   "s": [
+    "En plus des héritages, il prévoit cinquante milliards avec cinq pour cent prélevés une seule fois sur les patrimoines de plus de cent millions.",
+    "Le coût de chaque mesure n'est pas encore détaillé."
+   ]
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Attal",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

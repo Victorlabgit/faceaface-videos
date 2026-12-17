@@ -1,0 +1,97 @@
+[
+ {
+  "id": "solo-philippe-retraite",
+  "file": "Si Philippe gagne en 2027 - Ta retraite",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "source": "Sources : Public Sénat (30/9/2026), France Transactions (17/11/2026)",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour ta retraite.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON ÂGE DE DÉPART",
+    "icon": "hourglass",
+    "num": 65,
+    "suf": " ans",
+    "sub": "d'âge légal, visé en moins de dix ans",
+    "s": [
+     "Ton âge de départ.",
+     "Soixante-cinq ans, atteint en moins de dix ans."
+    ]
+   },
+   {
+    "title": "TES ANNUITÉS",
+    "icon": "chart",
+    "num": 45,
+    "suf": " ans",
+    "sub": "de cotisation pour le taux plein, deux de plus qu'aujourd'hui",
+    "s": [
+     "Tes années de cotisation.",
+     "Quarante-cinq ans pour une retraite à taux plein,",
+     "deux de plus que le cadre actuel."
+    ]
+   },
+   {
+    "title": "SI TU AS COMMENCÉ TÔT",
+    "icon": "clock",
+    "txt": "1 SUR 3",
+    "sub": "pourrait partir entre 60 et 64 ans, selon lui (carrières longues, métiers pénibles)",
+    "s": [
+     "Si tu as commencé tôt, ou si ton métier est pénible.",
+     "Selon lui, un Français sur trois pourra encore partir entre soixante et soixante-quatre ans."
+    ]
+   },
+   {
+    "title": "SI TA SANTÉ LÂCHE",
+    "icon": "health",
+    "txt": "55 · 60 · 62",
+    "sub": "ans : handicap, incapacité permanente, invalidité. Ces âges restent",
+    "s": [
+     "Si ta santé lâche.",
+     "Les départs à cinquante-cinq ans pour handicap,",
+     "soixante pour incapacité, et soixante-deux pour invalidité, sont gardés."
+    ]
+   },
+   {
+    "title": "TON PREMIER CONTRAT",
+    "icon": "euro",
+    "num": 500,
+    "suf": " €",
+    "sub": "versés par l'État sur ton plan d'épargne retraite à ton premier contrat",
+    "s": [
+     "Et la dernière : ton premier contrat de travail.",
+     "L'État te verse cinq-cents euros sur un plan d'épargne retraite,",
+     "plus un fonds collectif de capitalisation obligatoire."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUE ÇA RAPPORTE",
+   "num": 30,
+   "suf": " Md€",
+   "sub": "par an en année pleine, selon lui. Fonds de capitalisation « neutre sur le coût du travail ».",
+   "s": [
+    "Selon lui, la réforme rapporterait trente milliards d'euros par an en année pleine.",
+    "Le fonds de capitalisation serait neutre sur le coût du travail, dit-il, sans détail du mécanisme à ce jour."
+   ]
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Mélenchon",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

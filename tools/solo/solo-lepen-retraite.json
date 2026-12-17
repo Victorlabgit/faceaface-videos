@@ -1,0 +1,96 @@
+[
+ {
+  "id": "solo-lepen-retraite",
+  "file": "Si Le Pen gagne en 2027 - Ta retraite",
+  "C": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "source": "Sources : Public Sénat (17/11/2026), LCP (17/11/2026)",
+  "hook": [
+   "Si Marine Le Pen gagne en 2027, voilà ce qui change pour ta retraite.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON ÂGE DE DÉPART",
+    "icon": "hourglass",
+    "txt": "60 À 62 ANS",
+    "sub": "selon l'âge où tu as commencé à travailler. Réforme Borne abrogée au 1er janvier 2028",
+    "s": [
+     "Ton âge de départ.",
+     "Entre soixante et soixante-deux ans, selon l'âge où tu as commencé à travailler."
+    ]
+   },
+   {
+    "title": "TES ANNUITÉS",
+    "icon": "chart",
+    "txt": "40 À 42 ANS",
+    "sub": "40 ans si tu as commencé avant 20 ans, 42 après 23 ans",
+    "s": [
+     "Tes années de cotisation.",
+     "Quarante ans si tu as commencé avant vingt ans,",
+     "quarante-deux si tu as commencé après vingt-trois ans."
+    ]
+   },
+   {
+    "title": "TA DÉCOTE",
+    "icon": "scale",
+    "num": 5,
+    "suf": " %",
+    "sub": "de moins par trimestre manquant, plafonné à 50 %",
+    "s": [
+     "Ta décote.",
+     "Cinq pour cent de moins par trimestre manquant, avec un plafond à cinquante pour cent."
+    ]
+   },
+   {
+    "title": "SI TU AS 3 ENFANTS",
+    "icon": "family",
+    "num": 12,
+    "suf": " %",
+    "sub": "de majoration pour les mères, au lieu de 10 %. Celle des pères supprimée peu à peu",
+    "s": [
+     "Si tu as trois enfants ou plus.",
+     "Pour les mères, une majoration de douze pour cent au lieu de dix.",
+     "Celle des pères serait supprimée progressivement."
+    ]
+   },
+   {
+    "title": "SI TU AS MOINS DE 52 ANS",
+    "icon": "euro",
+    "num": 340,
+    "suf": " €/mois",
+    "sub": "de complément visé après une carrière complète, via ≈ 500 € par an placés pour toi",
+    "s": [
+     "Et la dernière : si tu as moins de cinquante-deux ans.",
+     "Environ cinq-cents euros par an placés pour toi, sans prélèvement en plus, dit le RN,",
+     "soit environ trois-cent-quarante euros par mois de complément à la retraite."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMBIEN ÇA COÛTE",
+   "txt": "18,6 MD€",
+   "sub": "bruts en 2032. Le RN annonce un solde de +4,7 Md€ grâce à ses économies : chiffres du parti, non vérifiés.",
+   "s": [
+    "Le coût brut serait de dix-huit virgule six milliards d'euros en 2032.",
+    "Le RN annonce un solde positif grâce à ses économies, mais ce sont ses propres chiffres."
+   ]
+  },
+  "outro": {
+   "team": "Team RN ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Philippe",
+    "Retailleau"
+   ],
+   "s": [
+    "Team RN ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

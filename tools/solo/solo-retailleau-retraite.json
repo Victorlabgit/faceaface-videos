@@ -1,0 +1,99 @@
+[
+ {
+  "id": "solo-retailleau-retraite",
+  "file": "Si Retailleau gagne en 2027 - Ta retraite",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Sources : LCP (23/9/2026), Public Sénat (30/9/2026), France Transactions (17/11/2026)",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change pour ta retraite.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON ÂGE DE DÉPART",
+    "icon": "hourglass",
+    "num": 63,
+    "suf": " ans",
+    "sub": "âge minimal de départ, non indexé sur l'espérance de vie",
+    "s": [
+     "Ton âge de départ.",
+     "Soixante-trois ans minimum, et cet âge ne bougerait pas avec l'espérance de vie."
+    ]
+   },
+   {
+    "title": "TA DÉCOTE",
+    "icon": "chart",
+    "num": 7,
+    "suf": " %",
+    "sub": "de moins par année manquante si tu pars avant le taux plein",
+    "s": [
+     "Ta décote.",
+     "Si tu pars à soixante-trois ans, tu perds sept pour cent par année manquante."
+    ]
+   },
+   {
+    "title": "TON TAUX PLEIN",
+    "icon": "shield",
+    "num": 65,
+    "suf": " ans",
+    "sub": "au lieu de 67, même sans toutes tes annuités",
+    "s": [
+     "Ton taux plein.",
+     "Soixante-cinq ans au lieu de soixante-sept,",
+     "même si tu n'as pas toutes tes annuités."
+    ]
+   },
+   {
+    "title": "SI TU AS COMMENCÉ JEUNE",
+    "icon": "clock",
+    "num": 63,
+    "suf": " ans",
+    "sub": "à taux plein avec une carrière complète",
+    "s": [
+     "Si tu as commencé jeune avec une carrière complète,",
+     "taux plein dès soixante-trois ans,",
+     "et des cotisations allégées si tu restes jusqu'à soixante-cinq."
+    ]
+   },
+   {
+    "title": "SI TU DÉBUTES",
+    "icon": "euro",
+    "txt": "25 À 30 %",
+    "sub": "de ta future retraite par capitalisation, rendement visé d'au moins 4 %",
+    "s": [
+     "Et la dernière : si tu débutes dans le travail.",
+     "Un quart environ de ta retraite viendrait de la capitalisation,",
+     "avec un rendement visé d'au moins quatre pour cent."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "num": 1,
+   "suf": " %",
+   "sub": "du salaire brut, partagé salarié / employeur, pour la capitalisation. 40 Md€ d'économies sur 5 ans selon lui.",
+   "s": [
+    "La capitalisation serait financée par un pour cent du salaire brut, partagé entre salarié et employeur.",
+    "Et il revendique quarante milliards d'euros d'économies cumulées sur cinq ans.",
+    "Ce pilier ne concernerait pas les retraités actuels."
+   ]
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Philippe",
+    "Zemmour"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]
