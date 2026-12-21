@@ -74,3 +74,7 @@ Nouveaux fichiers, les outils ci-dessus restent inchangés :
 - `tools/gen_v2_rythme.py` : comme `gen_v2.py` mais débit de voix fixe (`RATE`, défaut +10 %), pour tester un rythme plus posé.
 - Configs des duels du lot refait le 17/12 : `tools/v2_lot_2026-12-17b.json` (`DUELS=v2_lot_2026-12-17b.json`).
 - edge-tts coupe parfois la connexion (close code 1006) quand deux générations tournent en même temps : lancer les `gen_*.py` l'un après l'autre et réessayer en cas d'erreur.
+
+## Journal des séances
+
+- 21/12/2026 : début de la séance de production du lundi (créneaux à partir du samedi 26/12). Détail des tests et des résultats : carnet `ops/carnets/face-a-face.md` du dépôt mon-qg.
