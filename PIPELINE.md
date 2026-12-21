@@ -75,6 +75,15 @@ Nouveaux fichiers, les outils ci-dessus restent inchangés :
 - Configs des duels du lot refait le 17/12 : `tools/v2_lot_2026-12-17b.json` (`DUELS=v2_lot_2026-12-17b.json`).
 - edge-tts coupe parfois la connexion (close code 1006) quand deux générations tournent en même temps : lancer les `gen_*.py` l'un après l'autre et réessayer en cas d'erreur.
 
+## Variantes du 21/12/2026 (nouveaux fichiers, les outils existants restent inchangés)
+
+- `tools/render_solo_fit.py` : comme `render_solo_tpl.py`, mais réduit la police d'une valeur qui déborde de sa carte (mots en capitales larges : AMENDE, EXAMEN, NOTATION…). À utiliser pour les solos : `[TEMPLATE=solo_chiffre.html] DUELS=solo/x.json python3 render_solo_fit.py <id>`.
+- `tools/template_v2_date.html` + `tools/render_v2_tpl.py` : duel dont l'écran final lit la date (`asof`) et la ligne de sources (`srcline`) dans la config, au lieu de « Programmes au 6 décembre 2026 » figé. Lancer : `TEMPLATE=template_v2_date.html DUELS=x.json python3 render_v2_tpl.py <id>`.
+- Duel à 4 points au même débit : `RATE=22 python3 gen_v2_rythme.py <id>` (gen_v2.py accélère la voix au-delà de 68 s).
+- Configs du lot du 21/12 (thème école) : `tools/solo/lot-2026-12-21.json`, `tools/v2_lot_2026-12-21.json`.
+- Constat : après la fin de la voix, l'écran reste vide jusqu'à la fin de la vidéo (1,2 s au minimum). Écrire des scripts dont la voix finit après 60,4 s pour éviter une fin vide plus longue.
+
 ## Journal des séances
 
 - 21/12/2026 : début de la séance de production du lundi (créneaux à partir du samedi 26/12). Détail des tests et des résultats : carnet `ops/carnets/face-a-face.md` du dépôt mon-qg.
+- 21/12/2026 : lot de 8 vidéos sur l'école pour les 26 et 27/12 (4 solos, 4 duels, dont 2 tests : accroche chiffrée, duel à 4 points).

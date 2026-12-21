@@ -1,0 +1,426 @@
+[
+ {
+  "id": "67-philippe-attal-ecole",
+  "file": "67 Ecole - Philippe vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "École : Philippe ou Attal ?",
+  "profils": [
+   "Édouard Philippe, Horizons.",
+   "Gabriel Attal, Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "Le salaire des profs",
+    "chip": "Les profs",
+    "icon": "euro",
+    "s": [
+     "Le salaire des profs.",
+     "Philippe promet vingt pour cent de hausse en moyenne sur le quinquennat, pour rejoindre la moyenne européenne.",
+     "Attal promet deux-cents euros nets de plus par mois, et jusqu'à cinq-cents en milieu de carrière, pour un coût estimé à deux milliards et demi."
+    ],
+    "L": {
+     "txt": "+20 %",
+     "sub": "en moyenne<br>sur le quinquennat"
+    },
+    "R": {
+     "txt": "+200 à 500 €",
+     "sub": "nets par mois<br>selon la carrière"
+    }
+   },
+   {
+    "title": "Les établissements",
+    "chip": "Les établissements",
+    "icon": "bank",
+    "s": [
+     "Les établissements.",
+     "Philippe leur donne plus d'autonomie : rythmes, heures de cours, et uniforme s'ils le choisissent.",
+     "Attal veut fermer une centaine de collèges, qu'il appelle des ghettos scolaires."
+    ],
+    "L": {
+     "txt": "Autonomie",
+     "sub": "rythmes, heures,<br>uniforme possible"
+    },
+    "R": {
+     "txt": "Une centaine",
+     "sub": "de collèges fermés<br>« ghettos scolaires »"
+    }
+   },
+   {
+    "title": "Élèves et parents",
+    "chip": "Élèves et parents",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : les élèves et leurs parents.",
+     "Philippe crée une amende pour les parents d'élèves harceleurs, perturbateurs ou absentéistes. Son montant n'est pas précisé.",
+     "Attal rétablit un certificat d'études à l'entrée en sixième, avec une année passerelle si le niveau manque."
+    ],
+    "L": {
+     "txt": "Amende",
+     "sub": "pour certains parents<br>montant non précisé"
+    },
+    "R": {
+     "txt": "Certificat",
+     "sub": "d'études à l'entrée<br>en sixième"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, vingt pour cent pour les profs, des établissements autonomes et une amende pour certains parents.",
+    "Attal, deux-cents à cinq-cents euros pour les profs, une centaine de collèges fermés et un certificat d'études."
+   ],
+   "L": {
+    "txt": "+20 %",
+    "sub": "autonomie<br>amende parents"
+   },
+   "R": {
+    "txt": "+200 à 500 €",
+    "sub": "collèges fermés<br>certificat d'études"
+   }
+  },
+  "hq": "L'ÉCOLE DE TES ENFANTS ?",
+  "hook2": [
+   "L'école de tes enfants en 2027 ? Ça dépend de qui gagne : Philippe ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "21 décembre 2026",
+  "srcline": "Sources : LCP (24/08/2026), Public Sénat (25/08 et 31/08/2026)."
+ },
+ {
+  "id": "59-melenchon-retailleau-ecole",
+  "file": "59 Ecole - Melenchon vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "École : Mélenchon ou Retailleau ?",
+  "profils": [
+   "Jean-Luc Mélenchon, La France insoumise.",
+   "Bruno Retailleau, Les Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Les profs",
+    "chip": "Les profs",
+    "icon": "euro",
+    "s": [
+     "Les profs.",
+     "Mélenchon veut recruter cent-soixante-mille enseignants, pour faire baisser le nombre d'élèves par classe.",
+     "Retailleau veut revaloriser leurs salaires, pour les rapprocher de la moyenne européenne. Le montant n'est pas encore chiffré."
+    ],
+    "L": {
+     "num": 160000,
+     "suf": "",
+     "sub": "enseignants<br>recrutés"
+    },
+    "R": {
+     "txt": "Pas encore chiffré",
+     "sub": "salaires vers la<br>moyenne européenne"
+    }
+   },
+   {
+    "title": "La classe",
+    "chip": "La classe",
+    "icon": "chart",
+    "s": [
+     "La classe.",
+     "Mélenchon vise dix-neuf élèves par classe en moyenne, d'ici la fin du quinquennat.",
+     "Retailleau développe les groupes de niveau, revus régulièrement de la sixième à la troisième."
+    ],
+    "L": {
+     "num": 19,
+     "suf": " élèves",
+     "sub": "par classe<br>en moyenne"
+    },
+    "R": {
+     "txt": "Groupes de niveau",
+     "sub": "revus régulièrement<br>de la 6e à la 3e"
+    }
+   },
+   {
+    "title": "Pour ta famille",
+    "chip": "Ta famille",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : ce qui change pour ta famille.",
+     "Avec Mélenchon, la cantine devient gratuite, avec cent pour cent de produits bio ou paysans.",
+     "Avec Retailleau, un examen est rétabli pour entrer en sixième, et il oriente vers les groupes de niveau."
+    ],
+    "L": {
+     "txt": "Cantine gratuite",
+     "sub": "produits bio<br>ou paysans"
+    },
+    "R": {
+     "txt": "Examen",
+     "sub": "d'entrée en sixième<br>rétabli"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, cent-soixante-mille profs recrutés, dix-neuf élèves par classe et la cantine gratuite.",
+    "Retailleau, des salaires vers la moyenne européenne, des groupes de niveau et un examen d'entrée en sixième."
+   ],
+   "L": {
+    "txt": "160 000 profs",
+    "sub": "19 élèves par classe<br>cantine gratuite"
+   },
+   "R": {
+    "txt": "Examen en 6e",
+    "sub": "groupes de niveau<br>salaires non chiffrés"
+   }
+  },
+  "hq": "L'ÉCOLE DE TES ENFANTS ?",
+  "hook2": [
+   "L'école de tes enfants en 2027 ? Ça dépend de qui gagne : Mélenchon ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "21 décembre 2026",
+  "srcline": "Sources : Public Sénat (31/08/2026), LCP (4/11/2026)."
+ },
+ {
+  "id": "64-lisnard-retailleau-ecole",
+  "file": "64 Ecole - Lisnard vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "École : Lisnard ou Retailleau ?",
+  "profils": [
+   "David Lisnard, Nouvelle Énergie.",
+   "Bruno Retailleau, Les Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Le salaire des profs",
+    "chip": "Les profs",
+    "icon": "euro",
+    "s": [
+     "Le salaire des profs.",
+     "Lisnard promet vingt pour cent de hausse sur cinq ans, contre plus de présence, de formation et d'évaluation.",
+     "Retailleau veut rapprocher les salaires de la moyenne européenne. Ce n'est pas encore chiffré."
+    ],
+    "L": {
+     "txt": "+20 %",
+     "sub": "sur 5 ans<br>sous conditions"
+    },
+    "R": {
+     "txt": "Pas encore chiffré",
+     "sub": "salaires vers la<br>moyenne européenne"
+    }
+   },
+   {
+    "title": "Le choix de l'école",
+    "chip": "Le choix de l'école",
+    "icon": "bank",
+    "s": [
+     "Le choix de l'école.",
+     "Lisnard supprime la carte scolaire en trois ans : les familles choisissent l'établissement.",
+     "Retailleau crée mille établissements publics dits libres, sur la base du volontariat."
+    ],
+    "L": {
+     "txt": "Carte scolaire",
+     "sub": "supprimée<br>en 3 ans"
+    },
+    "R": {
+     "num": 1000,
+     "suf": "",
+     "sub": "établissements publics<br>« libres »"
+    }
+   },
+   {
+    "title": "L'entrée en sixième",
+    "chip": "L'entrée en 6e",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : l'entrée en sixième. Les deux veulent un contrôle avant le collège.",
+     "Lisnard, avec un certificat de fin de primaire obligatoire, et une remise à niveau si besoin.",
+     "Retailleau, avec un examen d'entrée en sixième."
+    ],
+    "L": {
+     "txt": "Certificat",
+     "sub": "de fin de primaire<br>obligatoire"
+    },
+    "R": {
+     "txt": "Examen",
+     "sub": "d'entrée<br>en sixième"
+    },
+    "banner": {
+     "txt": "Point commun : un contrôle avant la 6e",
+     "si": 0,
+     "dt": 1.6
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Lisnard, vingt pour cent pour les profs sous conditions, la fin de la carte scolaire et un certificat de fin de primaire.",
+    "Retailleau, des salaires vers la moyenne européenne, mille établissements libres et un examen d'entrée en sixième."
+   ],
+   "L": {
+    "txt": "+20 %",
+    "sub": "fin de la carte scolaire<br>certificat en CM2"
+   },
+   "R": {
+    "txt": "1 000 écoles libres",
+    "sub": "examen en 6e<br>salaires non chiffrés"
+   }
+  },
+  "hq": "L'ÉCOLE DE TES ENFANTS ?",
+  "hook2": [
+   "L'école de tes enfants en 2027 ? Ça dépend de qui gagne : Lisnard ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "21 décembre 2026",
+  "srcline": "Sources : 75 Secondes (7/12/2026), Public Sénat (31/08/2026), LCP (4/11/2026)."
+ },
+ {
+  "id": "68-melenchon-attal-ecole-4pts",
+  "file": "68 Ecole - Melenchon vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "École : Mélenchon ou Attal ?",
+  "profils": [
+   "Jean-Luc Mélenchon, La France insoumise.",
+   "Gabriel Attal, Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "Les profs",
+    "chip": "Les profs",
+    "icon": "euro",
+    "s": [
+     "Les profs.",
+     "Mélenchon veut recruter cent-soixante-mille enseignants.",
+     "Attal promet deux-cents à cinq-cents euros nets de plus par mois, selon la carrière."
+    ],
+    "L": {
+     "num": 160000,
+     "suf": "",
+     "sub": "enseignants<br>recrutés"
+    },
+    "R": {
+     "txt": "+200 à 500 €",
+     "sub": "nets par mois<br>selon la carrière"
+    }
+   },
+   {
+    "title": "La taille des classes",
+    "chip": "Les classes",
+    "icon": "chart",
+    "s": [
+     "La taille des classes.",
+     "Mélenchon vise dix-neuf élèves par classe en moyenne, d'ici la fin du quinquennat.",
+     "Attal vise moins de vingt élèves par classe en primaire."
+    ],
+    "L": {
+     "num": 19,
+     "suf": " élèves",
+     "sub": "par classe<br>en moyenne"
+    },
+    "R": {
+     "txt": "Moins de 20",
+     "sub": "élèves par classe<br>en primaire"
+    }
+   },
+   {
+    "title": "Examens et orientation",
+    "chip": "Les examens",
+    "icon": "hourglass",
+    "s": [
+     "Examens et orientation.",
+     "Mélenchon supprime Parcoursup.",
+     "Attal rend le brevet obligatoire pour entrer en seconde."
+    ],
+    "L": {
+     "txt": "Parcoursup",
+     "sub": "supprimé"
+    },
+    "R": {
+     "txt": "Brevet",
+     "sub": "obligatoire pour<br>la seconde"
+    }
+   },
+   {
+    "title": "Au quotidien",
+    "chip": "Au quotidien",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : le quotidien de tes enfants.",
+     "Avec Mélenchon, la cantine devient gratuite, avec des produits bio ou paysans.",
+     "Avec Attal, une centaine de collèges, qu'il appelle des ghettos scolaires, sont fermés."
+    ],
+    "L": {
+     "txt": "Cantine gratuite",
+     "sub": "produits bio<br>ou paysans"
+    },
+    "R": {
+     "txt": "Une centaine",
+     "sub": "de collèges fermés<br>« ghettos scolaires »"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, cent-soixante-mille profs, dix-neuf élèves par classe, la fin de Parcoursup et la cantine gratuite.",
+    "Attal, deux-cents à cinq-cents euros pour les profs, moins de vingt élèves en primaire, le brevet obligatoire et des collèges fermés."
+   ],
+   "L": {
+    "txt": "160 000 profs",
+    "sub": "19 élèves par classe<br>cantine gratuite"
+   },
+   "R": {
+    "txt": "+200 à 500 €",
+    "sub": "moins de 20 en primaire<br>brevet obligatoire"
+   }
+  },
+  "hq": "L'ÉCOLE DE TES ENFANTS ?",
+  "hook2": [
+   "L'école de tes enfants en 2027 ? Ça dépend de qui gagne : Mélenchon ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "21 décembre 2026",
+  "srcline": "Sources : Public Sénat (25/08 et 31/08/2026), 75 Secondes (28/08/2026)."
+ }
+]

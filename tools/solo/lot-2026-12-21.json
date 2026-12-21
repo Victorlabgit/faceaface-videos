@@ -1,0 +1,381 @@
+[
+ {
+  "id": "solo-lisnard-ecole",
+  "file": "Si Lisnard gagne en 2027 - Ton ecole",
+  "C": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "source": "Sources : 75 Secondes (7/12/2026, textes de Nouvelle Énergie), votons-2027.fr (12/12/2026)",
+  "hook": [
+   "Si David Lisnard gagne en 2027, voilà ce qui change pour l'école de tes enfants.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "SES PROFS",
+    "icon": "euro",
+    "txt": "+20 %",
+    "sub": "de salaire sur 5 ans, contre plus de présence, de formation et d'évaluation",
+    "s": [
+     "Ses profs.",
+     "Vingt pour cent de salaire en plus sur cinq ans,",
+     "en échange de plus de présence dans l'établissement, de formation et d'évaluation."
+    ]
+   },
+   {
+    "title": "SON ÉCOLE",
+    "icon": "school",
+    "num": 3,
+    "suf": " ans",
+    "sub": "pour supprimer la carte scolaire : tu choisis l'établissement, public ou privé sous contrat",
+    "s": [
+     "Son école.",
+     "La carte scolaire est supprimée en trois ans.",
+     "Tu choisis son établissement, public ou privé sous contrat."
+    ]
+   },
+   {
+    "title": "TON CHÈQUE",
+    "icon": "bank",
+    "txt": "CHÈQUE-ÉDUCATION",
+    "sub": "universel, égal au coût réel d'un élève : il suit ton enfant dans l'école choisie",
+    "s": [
+     "Ton chèque.",
+     "Un chèque-éducation universel, égal au coût réel d'un élève.",
+     "Il suit ton enfant dans l'école que tu choisis."
+    ]
+   },
+   {
+    "title": "SON ENTRÉE EN 6E",
+    "icon": "scale",
+    "txt": "CERTIFICAT",
+    "sub": "de fin de primaire obligatoire, avec remise à niveau si les bases manquent",
+    "s": [
+     "Son entrée en sixième.",
+     "Un certificat de fin de primaire devient obligatoire.",
+     "Pas les bases ? Une remise à niveau avant le collège."
+    ]
+   },
+   {
+    "title": "SON BAC",
+    "icon": "chart",
+    "txt": "FIN DE PARCOURSUP",
+    "sub": "remplacé par une affectation fondée sur les résultats scolaires",
+    "s": [
+     "Et la dernière : après son bac.",
+     "Parcoursup est supprimé,",
+     "et remplacé par une affectation fondée sur les résultats scolaires."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "PAS ENCORE CHIFFRÉ",
+   "sub": "Coût de la hausse de 20 % non détaillé. Chèque-éducation présenté comme neutre pour les finances publiques, sans chiffrage.",
+   "s": [
+    "Le coût de la hausse de vingt pour cent n'est pas détaillé.",
+    "Et le chèque-éducation est présenté comme neutre pour les finances publiques, sans chiffrage."
+   ]
+  },
+  "outro": {
+   "team": "Team Lisnard ou team contre ?",
+   "next": [
+    "Philippe",
+    "Mélenchon",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Lisnard ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-philippe-ecole",
+  "file": "Si Philippe gagne en 2027 - Ton ecole",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "source": "Sources : LCP (24/08/2026), Public Sénat (25/08 et 31/08/2026)",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour l'école de tes enfants.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "SES PROFS",
+    "icon": "euro",
+    "txt": "+20 %",
+    "sub": "de rémunération moyenne sur le quinquennat, pour rejoindre la moyenne européenne",
+    "s": [
+     "Ses profs.",
+     "Vingt pour cent de rémunération en plus, en moyenne, sur le quinquennat,",
+     "pour rejoindre la moyenne européenne."
+    ]
+   },
+   {
+    "title": "SON ÉCOLE",
+    "icon": "school",
+    "txt": "PLUS AUTONOME",
+    "sub": "rythmes, heures de cours, uniforme possible ; résultats de l'établissement rendus publics",
+    "s": [
+     "Son école.",
+     "Elle devient plus autonome : rythmes, heures de cours, uniforme si elle le choisit.",
+     "Et ses résultats sont rendus publics."
+    ]
+   },
+   {
+    "title": "SA RENTRÉE",
+    "icon": "hourglass",
+    "txt": "1 À 2 SEMAINES",
+    "sub": "plus tôt : certains établissements pourraient avancer la rentrée",
+    "s": [
+     "Sa rentrée.",
+     "Certains établissements pourraient l'avancer d'une à deux semaines."
+    ]
+   },
+   {
+    "title": "L'IA EN CLASSE",
+    "icon": "chart",
+    "txt": "ZÉRO IA",
+    "sub": "avant le collège, puis une formation ; soutien scolaire universel, avec un agent IA possible au lycée",
+    "s": [
+     "L'intelligence artificielle.",
+     "Zéro intelligence artificielle avant le collège, puis une formation à son usage.",
+     "Et un soutien scolaire universel, qui pourrait s'appuyer sur un agent d'intelligence artificielle au lycée."
+    ]
+   },
+   {
+    "title": "TOI, PARENT",
+    "icon": "family",
+    "txt": "AMENDE",
+    "sub": "de responsabilisation scolaire pour les parents d'élèves harceleurs, perturbateurs ou absentéistes ; montant non précisé",
+    "s": [
+     "Et la dernière : toi, parent.",
+     "Une amende de responsabilisation scolaire, si ton enfant harcèle, perturbe la classe ou multiplie les absences.",
+     "Son montant n'est pas précisé."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "PAS ENCORE CHIFFRÉ",
+   "sub": "Coût de ces mesures non chiffré. Il compte sur près d'un million d'élèves en moins pour dégager des moyens.",
+   "s": [
+    "Le coût de ces mesures n'est pas chiffré.",
+    "Il compte sur la baisse démographique : près d'un million d'élèves en moins."
+   ]
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Attal",
+    "Retailleau",
+    "Mélenchon"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-retailleau-ecole",
+  "file": "Si Retailleau gagne en 2027 - Ton ecole",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Sources : Public Sénat (31/08/2026), LCP (4/11/2026)",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change pour l'école de tes enfants.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "SON ENTRÉE EN 6E",
+    "icon": "scale",
+    "txt": "EXAMEN",
+    "sub": "d'entrée en sixième rétabli, pour orienter vers des groupes de niveau",
+    "s": [
+     "Son entrée en sixième.",
+     "Un examen d'entrée est rétabli,",
+     "pour orienter les élèves vers des groupes de niveau."
+    ]
+   },
+   {
+    "title": "SA CLASSE",
+    "icon": "chart",
+    "txt": "GROUPES DE NIVEAU",
+    "sub": "revus régulièrement, avec des passerelles de la 6e à la 3e ; fin du passage automatique",
+    "s": [
+     "Sa classe.",
+     "Des groupes de niveau, revus régulièrement, de la sixième à la troisième.",
+     "Et le passage dans la classe supérieure n'est plus automatique."
+    ]
+   },
+   {
+    "title": "SES NOTES",
+    "icon": "hourglass",
+    "txt": "NOTATION",
+    "sub": "rétablie à l'école primaire, priorité au français et aux mathématiques",
+    "s": [
+     "Ses notes.",
+     "La notation est rétablie à l'école primaire,",
+     "avec la priorité au français et aux mathématiques."
+    ]
+   },
+   {
+    "title": "SON ÉCOLE",
+    "icon": "school",
+    "num": 1000,
+    "suf": "",
+    "sub": "établissements publics « libres », sur la base du volontariat",
+    "s": [
+     "Son école.",
+     "Mille établissements publics deviennent libres, sur la base du volontariat."
+    ]
+   },
+   {
+    "title": "TOI, PARENT",
+    "icon": "family",
+    "txt": "CONTRAT",
+    "sub": "d'engagement des parents ; établissements de réinsertion pour les moins de 16 ans exclus à répétition",
+    "s": [
+     "Et la dernière : toi, parent.",
+     "Tu signes un contrat d'engagement des parents.",
+     "Et les élèves de moins de seize ans exclus à répétition iraient dans des établissements de réinsertion scolaire."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "NON DÉTAILLÉ",
+   "sub": "Ni coût ni financement dans la présentation du 31/08/2026. Hausse des salaires des profs annoncée sans montant.",
+   "s": [
+    "Le coût de ces mesures et leur financement ne sont pas détaillés.",
+    "La hausse des salaires des profs est annoncée, mais sans montant."
+   ]
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Lisnard",
+    "Attal",
+    "Mélenchon"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-melenchon-ecole-chiffre",
+  "file": "Si Melenchon gagne en 2027 - Ton ecole",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Sources : Public Sénat (31/08/2026), votons-2027.fr (12/12/2026, L'Avenir en commun, nov. 2026)",
+  "hookNum": {
+   "label": "SA CLASSE, EN MOYENNE",
+   "val": "19 ÉLÈVES",
+   "chip": "ce qui change pour TOI 👇"
+  },
+  "hook": [
+   "Dix-neuf élèves par classe en moyenne : c'est l'objectif pour l'école de tes enfants si Jean-Luc Mélenchon gagne en 2027.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "SA CLASSE",
+    "icon": "school",
+    "num": 19,
+    "suf": " élèves",
+    "sub": "par classe en moyenne, d'ici la fin du quinquennat (référence : la moyenne européenne)",
+    "s": [
+     "Sa classe.",
+     "Dix-neuf élèves en moyenne, d'ici la fin du quinquennat.",
+     "C'est la moyenne européenne, prise comme référence."
+    ]
+   },
+   {
+    "title": "SES PROFS",
+    "icon": "chart",
+    "num": 160000,
+    "suf": "",
+    "sub": "enseignants recrutés, pour faire baisser le nombre d'élèves par classe",
+    "s": [
+     "Ses profs.",
+     "Cent-soixante-mille enseignants sont recrutés,",
+     "pour faire baisser le nombre d'élèves par classe."
+    ]
+   },
+   {
+    "title": "SES FOURNITURES",
+    "icon": "euro",
+    "txt": "GRATUITES",
+    "sub": "manuels, fournitures, transport et activités : la « gratuité réelle » de l'école publique",
+    "s": [
+     "Ses fournitures.",
+     "Manuels, fournitures, transport, activités :",
+     "le programme promet la gratuité réelle de l'école publique."
+    ]
+   },
+   {
+    "title": "LE HARCÈLEMENT",
+    "icon": "shield",
+    "txt": "PERSONNELS FORMÉS",
+    "sub": "à la lutte contre le harcèlement scolaire",
+    "s": [
+     "Le harcèlement.",
+     "Les personnels de l'école sont formés,",
+     "pour lutter contre le harcèlement scolaire."
+    ]
+   },
+   {
+    "title": "SA CANTINE",
+    "icon": "family",
+    "txt": "GRATUITE",
+    "sub": "avec 100 % de produits bio ou paysans",
+    "s": [
+     "Et la dernière : sa cantine.",
+     "Elle devient gratuite pour ton enfant,",
+     "avec cent pour cent de produits bio ou paysans dans l'assiette."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "PAS ENCORE CHIFFRÉ",
+   "sub": "Le coût de ces mesures pour l'école n'est pas détaillé dans les sources consultées.",
+   "s": [
+    "Le coût de ces mesures pour l'école n'est pas détaillé dans les sources consultées.",
+    "Leur financement n'y est pas détaillé non plus."
+   ]
+  },
+  "outro": {
+   "team": "Team LFI ou team contre ?",
+   "next": [
+    "Attal",
+    "Philippe",
+    "Retailleau"
+   ],
+   "s": [
+    "Team LFI ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]
