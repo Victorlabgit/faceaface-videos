@@ -87,3 +87,4 @@ Nouveaux fichiers, les outils ci-dessus restent inchangés :
 
 - 21/12/2026 : début de la séance de production du lundi (créneaux à partir du samedi 26/12). Détail des tests et des résultats : carnet `ops/carnets/face-a-face.md` du dépôt mon-qg.
 - 21/12/2026 : lot de 8 vidéos sur l'école pour les 26 et 27/12 (4 solos, 4 duels, dont 2 tests : accroche chiffrée, duel à 4 points).
+- 24/12/2026 : début de la séance de production du jeudi (créneaux du lundi 28/12 au vendredi 01/01). Détail des tests et des résultats : carnet `ops/carnets/face-a-face.md` du dépôt mon-qg.
