@@ -1,0 +1,937 @@
+[
+ {
+  "id": "solo-attal-logement",
+  "file": "Si Attal gagne en 2027 - Ton logement",
+  "C": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "source": "Sources : programme de Gabriel Attal (consulté le 24/12/2026), CNews (13/12/2026)",
+  "hook": [
+   "Si Gabriel Attal gagne en 2027, voilà ce qui change pour ton logement.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON GARANT",
+    "icon": "bank",
+    "txt": "L'ÉTAT",
+    "sub": "se porte caution pour tous les locataires et récupère lui-même les impayés",
+    "s": [
+     "Ton garant.",
+     "L'État se porte caution pour tous les locataires, avec la garantie Visale étendue à tous.",
+     "En cas d'impayé, il paie le propriétaire, puis récupère la dette."
+    ]
+   },
+   {
+    "title": "TON PREMIER ACHAT",
+    "icon": "house",
+    "txt": "PTZ OU GARANTIE",
+    "sub": "publique si ta banque te refuse le crédit alors que tu es solvable",
+    "s": [
+     "Ton premier achat.",
+     "Solvable mais refusé par ta banque ?",
+     "Un prêt à taux zéro ou une garantie publique prend le relais."
+    ]
+   },
+   {
+    "title": "TON HLM",
+    "icon": "family",
+    "txt": "TU PEUX L'ACHETER",
+    "sub": "plus facilement ; priorité d'attribution aux métiers en tension",
+    "s": [
+     "Ton HLM.",
+     "Tu pourras plus facilement acheter le logement social que tu loues.",
+     "Et les métiers en tension passent en priorité."
+    ]
+   },
+   {
+    "title": "TA VENTE",
+    "icon": "euro",
+    "num": 2,
+    "suf": " ans",
+    "sub": "sans impôt sur la plus-value quand tu vends un logement",
+    "s": [
+     "Ta vente.",
+     "Pendant deux ans, plus d'impôt sur la plus-value quand tu vends un logement.",
+     "Le but : remettre vite des biens sur le marché."
+    ]
+   },
+   {
+    "title": "TON IMMEUBLE",
+    "icon": "shield",
+    "txt": "EXPULSION RAPIDE",
+    "sub": "des trafiquants de drogue qui occupent un logement social",
+    "s": [
+     "Et la dernière : ton immeuble.",
+     "Une procédure accélérée pour expulser les trafiquants des logements sociaux.",
+     "Aujourd'hui, ça prend souvent des années, selon son programme."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "PAS ENCORE CHIFFRÉ",
+   "sub": "Coût de la garantie universelle des loyers et des deux ans sans impôt sur la plus-value non chiffré dans son programme en ligne.",
+   "s": [
+    "Le coût de la garantie universelle des loyers n'est pas chiffré dans son programme.",
+    "Ni celui des deux ans sans impôt sur la plus-value."
+   ]
+  },
+  "outro": {
+   "team": "Laquelle te concerne le plus ?",
+   "next": [
+    "Le Pen",
+    "Glucksmann",
+    "Retailleau"
+   ],
+   "s": [
+    "Laquelle te concerne le plus ? Dis le numéro en commentaire, de un à cinq.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-zemmour-immigration",
+  "file": "Si Zemmour gagne en 2027 - L'immigration",
+  "C": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "source": "Sources : Le Courrier des Stratèges (12/11/2026, d'après TF1 le 10/11/2026), L'Hémicycle (23/12/2026)",
+  "hook": [
+   "Si Éric Zemmour gagne en 2027, voilà ce qui change pour l'immigration.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "L'OBJECTIF",
+    "icon": "chart",
+    "txt": "−2 MILLIONS",
+    "sub": "d'immigrés en cinq ans, soit 400 000 en moyenne par an",
+    "s": [
+     "L'objectif.",
+     "Deux millions d'immigrés en moins en cinq ans,",
+     "soit en moyenne quatre-cent-mille personnes de moins chaque année."
+    ]
+   },
+   {
+    "title": "SI TU ES AU CHÔMAGE",
+    "icon": "passport",
+    "num": 6,
+    "suf": " mois",
+    "sub": "de chômage : un étranger, même en règle, devrait quitter la France",
+    "s": [
+     "Si tu es étranger et au chômage.",
+     "Après six mois sans emploi, même en situation régulière,",
+     "tu devrais quitter la France."
+    ]
+   },
+   {
+    "title": "TON TITRE DE SÉJOUR",
+    "icon": "passport",
+    "txt": "RÉVOCABLE",
+    "sub": "visés en priorité : étrangers condamnés, sans-papiers, déboutés de l'asile",
+    "s": [
+     "Ton titre de séjour.",
+     "Il deviendrait révocable.",
+     "Seraient visés en priorité les étrangers condamnés, les sans-papiers et les déboutés du droit d'asile."
+    ]
+   },
+   {
+    "title": "UN MINISTÈRE",
+    "icon": "bank",
+    "txt": "REMIGRATION",
+    "sub": "un ministère chargé d'organiser les départs",
+    "s": [
+     "Un ministère.",
+     "Il crée un ministère de la Remigration,",
+     "chargé d'organiser ces départs."
+    ]
+   },
+   {
+    "title": "TON VOTE",
+    "icon": "scale",
+    "txt": "RÉFÉRENDUM",
+    "sub": "sur la politique migratoire dans son ensemble",
+    "s": [
+     "Et la dernière : ton vote.",
+     "Un référendum sur la politique migratoire dans son ensemble,",
+     "pour ne pas laisser, dit-il, un juge décider à la place du peuple."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "NON DÉTAILLÉ",
+   "sub": "Le mode de calcul des deux millions n'est pas précisé : départs, expulsions ou titres non renouvelés.",
+   "s": [
+    "Le mode de calcul des deux millions n'est pas précisé.",
+    "Départs, expulsions ou titres non renouvelés : le détail reste à présenter."
+   ]
+  },
+  "outro": {
+   "team": "Team Zemmour ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Retailleau",
+    "Lisnard"
+   ],
+   "s": [
+    "Team Zemmour ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-glucksmann-logement",
+  "file": "Si Glucksmann gagne en 2027 - Ton logement",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "source": "Sources : CNews (13/12/2026), L'Hémicycle (23/12/2026, d'après Poligraph)",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, voilà ce qui change pour ton logement.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "CONSTRUIRE",
+    "icon": "house",
+    "txt": "420 000",
+    "sub": "logements par an, avec une loi de programmation sur cinq ans",
+    "s": [
+     "Construire.",
+     "Son objectif : quatre-cent-vingt-mille logements par an,",
+     "avec une loi de programmation sur cinq ans pour ne plus changer les règles en cours de route."
+    ]
+   },
+   {
+    "title": "TON LOYER",
+    "icon": "euro",
+    "txt": "ENCADRÉ",
+    "sub": "encadrement des loyers étendu dans les zones tendues",
+    "s": [
+     "Ton loyer.",
+     "L'encadrement des loyers est étendu",
+     "dans les zones tendues, là où les prix flambent."
+    ]
+   },
+   {
+    "title": "LES LOGEMENTS VIDES",
+    "icon": "chart",
+    "txt": "TAXÉS PLUS",
+    "sub": "fiscalité renforcée sur la vacance longue, avec un barème progressif",
+    "s": [
+     "Les logements vides.",
+     "Les logements vides depuis longtemps sont taxés plus fort,",
+     "avec un barème progressif contre ce qu'il appelle la rétention spéculative."
+    ]
+   },
+   {
+    "title": "TA COMMUNE",
+    "icon": "bank",
+    "txt": "PRÉEMPTION",
+    "sub": "élargie sur les immeubles vides ou dégradés",
+    "s": [
+     "Ta commune.",
+     "Elle pourra plus facilement racheter en priorité",
+     "les immeubles vides ou dégradés, grâce à un droit de préemption élargi."
+    ]
+   },
+   {
+    "title": "LES SQUATS",
+    "icon": "scale",
+    "txt": "LOI KASBARIAN",
+    "sub": "abrogée : c'est la loi anti-squat votée en 2023",
+    "s": [
+     "Et la dernière : les squats.",
+     "Il veut abroger la loi Kasbarian contre le squat,",
+     "votée en deux-mille-vingt-trois."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "PAS ENCORE DÉTAILLÉ",
+   "sub": "Programme logement pas encore complet (CNews, 13/12/2026) ; financement de ces mesures non précisé.",
+   "s": [
+    "Son programme logement n'est pas encore complet.",
+    "Et le financement de ces mesures n'est pas précisé."
+   ]
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Attal",
+    "Philippe",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-philippe-logement",
+  "file": "Si Philippe gagne en 2027 - Ton logement",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "source": "Source : programme d'Édouard Philippe, page Logement (mise à jour le 20/11/2026)",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour ton logement.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "CONSTRUIRE",
+    "icon": "house",
+    "txt": "4 MILLIONS",
+    "sub": "de logements en dix ans, soit 400 000 par an",
+    "s": [
+     "Construire.",
+     "Quatre millions de logements en dix ans,",
+     "soit quatre-cent-mille par an, contre deux-cent-soixante-quatorze-mille mises en chantier en deux-mille-vingt-cinq."
+    ]
+   },
+   {
+    "title": "TON PREMIER ACHAT",
+    "icon": "euro",
+    "txt": "0 FRAIS DE NOTAIRE",
+    "sub": "pour le 1er achat des moins de 35 ans : 7 000 € de gain pour 100 000 €",
+    "s": [
+     "Ton premier achat.",
+     "Si tu as moins de trente-cinq ans, plus de frais de notaire sur ta première résidence principale.",
+     "Pour un appartement de cent-mille euros, ça fait sept-mille euros de gain."
+    ]
+   },
+   {
+    "title": "TON BÉBÉ",
+    "icon": "family",
+    "txt": "PTZ FAMILLE",
+    "sub": "un nouveau prêt à taux zéro à chaque naissance",
+    "s": [
+     "Ton bébé.",
+     "Un nouveau prêt à taux zéro à la naissance de chaque enfant,",
+     "pour aider les familles à devenir propriétaires."
+    ]
+   },
+   {
+    "title": "LES NORMES",
+    "icon": "hourglass",
+    "num": 5,
+    "suf": " ans",
+    "sub": "de pause sur les normes de construction et d'habitation",
+    "s": [
+     "Les normes.",
+     "Cinq ans de pause sur les normes de construction et d'habitation.",
+     "Et pendant le quinquennat, plus de nouvelle interdiction de louer les passoires thermiques."
+    ]
+   },
+   {
+    "title": "TON HLM",
+    "icon": "scale",
+    "txt": "SURLOYER",
+    "sub": "si tes revenus dépassent les plafonds, après un réexamen chaque année",
+    "s": [
+     "Et la dernière : ton HLM.",
+     "Ta situation est réexaminée chaque année.",
+     "Si tes revenus dépassent les plafonds, tu paies un surloyer."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "PAS ENCORE CHIFFRÉ",
+   "sub": "Le coût de la suppression des frais de notaire et du PTZ famille n'est pas chiffré sur sa page logement.",
+   "s": [
+    "Le coût de la suppression des frais de notaire n'est pas chiffré sur sa page logement.",
+    "Pas plus que celui du prêt à taux zéro famille."
+   ]
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Attal",
+    "Glucksmann",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-lepen-budget",
+  "file": "Si Le Pen gagne en 2027 - Le budget",
+  "C": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "source": "Sources : plan de redressement budgétaire de Marine Le Pen (6/10/2026), Moneyvox (6/10/2026)",
+  "hook": [
+   "Si Marine Le Pen gagne en 2027, voilà ce qui change pour tes impôts et pour la dette.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES IMPÔTS",
+    "icon": "euro",
+    "txt": "−30 MD€",
+    "sub": "au moins 30 milliards d'euros de baisses d'impôts nettes",
+    "s": [
+     "Tes impôts.",
+     "Au moins trente milliards d'euros de baisses d'impôts nettes,",
+     "annoncées dans son plan de redressement des comptes."
+    ]
+   },
+   {
+    "title": "LES ÉCONOMIES",
+    "icon": "chart",
+    "txt": "140 MD€",
+    "sub": "d'économies nettes en 2032 par rapport à 2026",
+    "s": [
+     "Les économies.",
+     "Cent-quarante milliards d'euros d'économies nettes en deux-mille-trente-deux,",
+     "par rapport à deux-mille-vingt-six."
+    ]
+   },
+   {
+    "title": "L'EUROPE",
+    "icon": "globe",
+    "txt": "−8,9 MD€",
+    "sub": "nets : la contribution de la France à l'Union européenne baisse",
+    "s": [
+     "L'Europe.",
+     "La contribution de la France à l'Union européenne baisse",
+     "de huit virgule neuf milliards d'euros nets."
+    ]
+   },
+   {
+    "title": "LA DETTE",
+    "icon": "bank",
+    "txt": "112 %",
+    "sub": "du PIB visés en 2032, avec l'équilibre primaire en 18 mois",
+    "s": [
+     "La dette.",
+     "Elle vise cent-douze pour cent du PIB en deux-mille-trente-deux,",
+     "avec un équilibre primaire des comptes en dix-huit mois."
+    ]
+   },
+   {
+    "title": "TON VOTE",
+    "icon": "scale",
+    "txt": "RÉFÉRENDUM",
+    "sub": "pour inscrire une règle d'or budgétaire dans la Constitution",
+    "s": [
+     "Et la dernière : ton vote.",
+     "Un référendum pour inscrire une règle d'or budgétaire dans la Constitution.",
+     "Un déficit qui ferait monter la dette ne pourrait plus être voté."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT ELLE PAIE",
+   "txt": "ÉCONOMIES",
+   "sub": "Sur l'immigration, la contribution à l'UE, les agences de l'État et les dépenses des collectivités (Moneyvox, 6/10/2026).",
+   "s": [
+    "Elle compte surtout sur des économies : immigration, contribution à l'Union européenne,",
+    "agences de l'État et dépenses des collectivités."
+   ]
+  },
+  "outro": {
+   "team": "Team Le Pen ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Attal",
+    "Mélenchon"
+   ],
+   "s": [
+    "Team Le Pen ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-roussel-energie",
+  "file": "Si Roussel gagne en 2027 - Ton energie",
+  "C": {
+   "name": "Fabien Roussel",
+   "short": "ROUSSEL",
+   "ini": "FR",
+   "party": "Parti communiste"
+  },
+  "source": "Source : site de campagne de Fabien Roussel, « Nos propositions » (consulté le 24/12/2026)",
+  "hook": [
+   "Si Fabien Roussel gagne en 2027, voilà ce qui change pour ta facture d'énergie.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA FACTURE",
+    "icon": "euro",
+    "txt": "−30 %",
+    "sub": "sur les prix du gaz et de l'électricité, avec une TVA plus basse",
+    "s": [
+     "Ta facture.",
+     "Moins trente pour cent sur les prix du gaz et de l'électricité,",
+     "avec une baisse de la TVA sur l'énergie."
+    ]
+   },
+   {
+    "title": "LE MARCHÉ EUROPÉEN",
+    "icon": "globe",
+    "txt": "SORTIE",
+    "sub": "la France fixe ses prix selon ses propres coûts de production",
+    "s": [
+     "Le marché européen.",
+     "La France sort du marché européen de l'électricité,",
+     "pour fixer ses prix selon ses propres coûts de production."
+    ]
+   },
+   {
+    "title": "TON PLEIN",
+    "icon": "pump",
+    "txt": "1,60 €",
+    "sub": "le litre au maximum, pour le gazole et le sans-plomb",
+    "s": [
+     "Ton plein.",
+     "Le gazole et le sans-plomb plafonnés à un euro soixante le litre,",
+     "en bloquant les prix et en limitant les marges des raffineurs."
+    ]
+   },
+   {
+    "title": "LE NUCLÉAIRE",
+    "icon": "chart",
+    "txt": "20 EPR2",
+    "sub": "et 12 petits réacteurs d'ici 2050, avec autant de renouvelables",
+    "s": [
+     "Le nucléaire.",
+     "Vingt EPR2 et douze petits réacteurs d'ici deux-mille-cinquante,",
+     "pour doubler l'électricité décarbonée, en s'appuyant autant sur les renouvelables."
+    ]
+   },
+   {
+    "title": "TOTALENERGIES",
+    "icon": "bank",
+    "txt": "NATIONALISÉ",
+    "sub": "dans un pôle public de l'énergie, avec EDF et Engie",
+    "s": [
+     "Et la dernière : TotalEnergies.",
+     "Le groupe est nationalisé,",
+     "et rejoint EDF et Engie dans un grand pôle public de l'énergie."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "txt": "PÔLE PUBLIC",
+   "sub": "Transition « organisée et financée par l'État » dans un pôle public de l'énergie ; coût non chiffré sur son site.",
+   "s": [
+    "Il prévoit une transition organisée et financée par l'État, dans un pôle public de l'énergie.",
+    "Le coût n'est pas chiffré sur son site."
+   ]
+  },
+  "outro": {
+   "team": "Team Roussel ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Le Pen",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Roussel ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-retailleau-electricite",
+  "file": "Si Retailleau gagne en 2027 - Ton electricite",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Sources : site de campagne de Bruno Retailleau, thème Électricité (consulté le 24/12/2026), L'Hémicycle (23/12/2026)",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change pour ta facture d'électricité.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA FACTURE",
+    "icon": "euro",
+    "txt": "−2 MOIS",
+    "sub": "de facture d'électricité en moins, promet-il",
+    "s": [
+     "Ta facture.",
+     "Il promet deux mois de facture d'électricité en moins,",
+     "au lieu de trois mois en plus, selon son site."
+    ]
+   },
+   {
+    "title": "LES TAXES CACHÉES",
+    "icon": "chart",
+    "txt": "−5 %",
+    "sub": "sur ta facture en sortant l'électricité des certificats d'économies d'énergie",
+    "s": [
+     "Les taxes cachées.",
+     "L'électricité sort des certificats d'économies d'énergie,",
+     "pour une baisse directe de cinq pour cent des factures, selon lui."
+    ]
+   },
+   {
+    "title": "LES CENTRALES",
+    "icon": "hourglass",
+    "num": 80,
+    "suf": " ans",
+    "sub": "d'horizon pour les centrales nucléaires, au lieu d'autorisations tous les 10 ans",
+    "s": [
+     "Les centrales.",
+     "Les centrales nucléaires prolongées jusqu'à quatre-vingts ans,",
+     "au lieu de renouveler leur autorisation tous les dix ans."
+    ]
+   },
+   {
+    "title": "LES ÉOLIENNES",
+    "icon": "leaf",
+    "txt": "STOP AUX AIDES",
+    "sub": "plus de subventions, et plus de nouveaux appels d'offres éolien et solaire",
+    "s": [
+     "Les éoliennes.",
+     "Il veut cesser de les subventionner,",
+     "et stopper les nouveaux appels d'offres éolien et solaire."
+    ]
+   },
+   {
+    "title": "LE NUCLÉAIRE",
+    "icon": "shield",
+    "txt": "8 EPR2",
+    "sub": "supplémentaires après les 6 premiers, et la 4e génération",
+    "s": [
+     "Et la dernière : le nucléaire.",
+     "Huit EPR2 supplémentaires confirmés après les six premiers,",
+     "et la préparation des réacteurs de quatrième génération."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "NON DÉTAILLÉ",
+   "sub": "Un contrat pour différence doit protéger des hausses ; le calcul des « deux mois en moins » n'est pas détaillé sur sa page.",
+   "s": [
+    "Un contrat pour différence doit protéger les consommateurs contre les hausses.",
+    "Mais le calcul des deux mois de facture en moins n'est pas détaillé sur sa page."
+   ]
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Philippe",
+    "Lisnard"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-philippe-immigration",
+  "file": "Si Philippe gagne en 2027 - L'immigration",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "source": "Source : programme d'Édouard Philippe, page Immigration (mise à jour le 18/11/2026)",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour l'immigration.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "LE NOMBRE",
+    "icon": "chart",
+    "txt": "÷ 2",
+    "sub": "l'immigration légale divisée par deux, au niveau d'il y a 15 ans",
+    "s": [
+     "Le nombre.",
+     "L'immigration légale divisée par deux,",
+     "pour revenir au niveau d'il y a quinze ans, avec des quotas pour l'immigration de travail."
+    ]
+   },
+   {
+    "title": "LES FAMILLES",
+    "icon": "family",
+    "num": 5,
+    "suf": " ans",
+    "sub": "de pause du regroupement familial : tout le quinquennat",
+    "s": [
+     "Les familles.",
+     "Le regroupement familial est suspendu",
+     "pendant tout le quinquennat, soit cinq ans."
+    ]
+   },
+   {
+    "title": "L'ALGÉRIE",
+    "icon": "passport",
+    "txt": "1968",
+    "sub": "l'accord franco-algérien est dénoncé",
+    "s": [
+     "L'Algérie.",
+     "L'accord franco-algérien de mille-neuf-cent-soixante-huit est dénoncé,",
+     "pour appliquer à tous les mêmes règles."
+    ]
+   },
+   {
+    "title": "LES DÉLINQUANTS",
+    "icon": "shield",
+    "txt": "DOUBLE PEINE",
+    "sub": "un étranger qui commet un délit est expulsé et perd ses aides",
+    "s": [
+     "Les délinquants.",
+     "Un étranger qui commet un délit est expulsé,",
+     "et perd ses aides sociales, avec le retour de la double peine."
+    ]
+   },
+   {
+    "title": "LA NATIONALITÉ",
+    "icon": "scale",
+    "txt": "PLUS AUTOMATIQUE",
+    "sub": "elle ne s'acquiert plus jamais automatiquement",
+    "s": [
+     "Et la dernière : la nationalité.",
+     "Elle ne serait plus jamais acquise automatiquement.",
+     "Il faudra parler français, travailler et respecter les valeurs de la République."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL FAIT",
+   "txt": "CENTRES DE RETOUR",
+   "sub": "Éloignements via des « centres de retour » à l'étranger, prévus par le nouveau règlement européen.",
+   "s": [
+    "Pour faire partir ceux qui n'ont pas le droit de rester, il compte sur des centres de retour à l'étranger,",
+    "prévus par le nouveau règlement européen."
+   ]
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Attal",
+    "Lisnard"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-lisnard-logement",
+  "file": "Si Lisnard gagne en 2027 - Ton logement",
+  "C": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "source": "Sources : CNews (13/12/2026), LCP (14/12/2026)",
+  "hook": [
+   "Si David Lisnard gagne en 2027, voilà ce qui change pour ton logement.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON LOYER",
+    "icon": "euro",
+    "txt": "PAS D'ENCADREMENT",
+    "sub": "il refuse l'encadrement des loyers",
+    "s": [
+     "Ton loyer.",
+     "Il refuse l'encadrement des loyers,",
+     "et mise plutôt sur plus d'investissement locatif pour augmenter l'offre."
+    ]
+   },
+   {
+    "title": "LES PROPRIÉTAIRES",
+    "icon": "bank",
+    "txt": "IFI SUPPRIMÉ",
+    "sub": "et une flat tax de 25 % sur les revenus du capital",
+    "s": [
+     "Les propriétaires.",
+     "L'impôt sur la fortune immobilière est supprimé,",
+     "et les revenus du capital taxés à vingt-cinq pour cent."
+    ]
+   },
+   {
+    "title": "TON PREMIER ACHAT",
+    "icon": "house",
+    "txt": "CRÉDIT FACILITÉ",
+    "sub": "pour les jeunes actifs qui ont peu d'apport",
+    "s": [
+     "Ton premier achat.",
+     "Si tu es jeune actif avec peu d'apport,",
+     "l'accès au crédit immobilier serait assoupli."
+    ]
+   },
+   {
+    "title": "LES PASSOIRES",
+    "icon": "leaf",
+    "txt": "DPE",
+    "sub": "fin des interdictions de louer liées au diagnostic énergétique, et fin du ZAN",
+    "s": [
+     "Les passoires thermiques.",
+     "Il veut lever les interdictions de louer liées au diagnostic de performance énergétique,",
+     "et mettre fin à l'objectif zéro artificialisation nette."
+    ]
+   },
+   {
+    "title": "TON LOGEMENT SQUATTÉ",
+    "icon": "shield",
+    "txt": "EXPULSION IMMÉDIATE",
+    "sub": "des squatteurs : à eux de prouver leur droit d'être là",
+    "s": [
+     "Et la dernière : si ton logement est squatté.",
+     "Les squatteurs seraient expulsés immédiatement, sans délai.",
+     "Et ce serait à eux de prouver leur droit d'être là, plus au propriétaire."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "PAS ENCORE CHIFFRÉ",
+   "sub": "Le coût de la suppression de l'IFI et de la flat tax à 25 % n'est pas chiffré dans ces sources.",
+   "s": [
+    "Le coût de la suppression de l'IFI n'est pas chiffré dans ces sources.",
+    "Pas plus que celui de la flat tax à vingt-cinq pour cent."
+   ]
+  },
+  "outro": {
+   "team": "Team Lisnard ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Philippe",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Lisnard ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-lepen-electricite",
+  "file": "Si Le Pen gagne en 2027 - Ton electricite",
+  "C": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "source": "Sources : Les Énergies Renouvelables (19/10/2026), L'Hémicycle (23/12/2026)",
+  "hook": [
+   "Si Marine Le Pen gagne en 2027, voilà ce qui change pour ta facture d'électricité.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA FACTURE",
+    "icon": "euro",
+    "txt": "TVA 5,5 %",
+    "sub": "sur l'électricité et le gaz, au lieu de 20 %",
+    "s": [
+     "Ta facture.",
+     "La TVA sur l'électricité et le gaz passe de vingt à cinq virgule cinq pour cent.",
+     "Pour un foyer moyen, environ cent-trente euros de moins par an, selon le calcul du média Les Énergies Renouvelables."
+    ]
+   },
+   {
+    "title": "LE PRIX DU COURANT",
+    "icon": "chart",
+    "txt": "COÛTS FRANÇAIS",
+    "sub": "un prix de l'électricité calculé sur les coûts de production en France",
+    "s": [
+     "Le prix du courant.",
+     "Le prix de l'électricité serait calculé",
+     "sur les coûts de production français."
+    ]
+   },
+   {
+    "title": "L'ÉOLIEN ET LE SOLAIRE",
+    "icon": "leaf",
+    "txt": "STOP",
+    "sub": "au développement de l'éolien et du photovoltaïque",
+    "s": [
+     "L'éolien et le solaire.",
+     "Leur développement est arrêté en France,",
+     "et les tarifs de rachat de ces énergies intermittentes supprimés."
+    ]
+   },
+   {
+    "title": "LE NUCLÉAIRE",
+    "icon": "shield",
+    "txt": "GRAND PARC",
+    "sub": "de réacteurs, avec un passage rapide à la 4e génération",
+    "s": [
+     "Le nucléaire.",
+     "Un grand parc de nouveaux réacteurs,",
+     "avec un passage rapide aux réacteurs de quatrième génération."
+    ]
+   },
+   {
+    "title": "EDF",
+    "icon": "bank",
+    "txt": "RTE + ENEDIS",
+    "sub": "EDF reprend le contrôle des réseaux, comme avant la libéralisation",
+    "s": [
+     "Et la dernière : EDF.",
+     "EDF reprend le contrôle de RTE et d'Enedis,",
+     "pour revenir au modèle d'avant l'ouverture à la concurrence."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PROUVER",
+   "txt": "NON TRANCHÉ",
+   "sub": "Le sort des contrats éoliens et solaires déjà signés n'a pas été tranché publiquement (Les Énergies Renouvelables, 19/10/2026).",
+   "s": [
+    "Le sort des contrats éoliens et solaires déjà signés n'a pas été tranché publiquement.",
+    "Le RN vise quand même la neutralité carbone en deux-mille-cinquante, avec le nucléaire et les énergies pilotables."
+   ]
+  },
+  "outro": {
+   "team": "Team Le Pen ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Roussel",
+    "Philippe"
+   ],
+   "s": [
+    "Team Le Pen ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

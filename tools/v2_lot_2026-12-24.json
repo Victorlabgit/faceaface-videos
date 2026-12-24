@@ -1,0 +1,1014 @@
+[
+ {
+  "id": "69-lepen-melenchon-logement",
+  "file": "69 Logement - Le Pen vs Melenchon",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "hook": "Logement : Le Pen ou Mélenchon ?",
+  "profils": [
+   "Marine Le Pen, Rassemblement national.",
+   "Jean-Luc Mélenchon, La France insoumise."
+  ],
+  "themes": [
+   {
+    "title": "Construire",
+    "chip": "Construire",
+    "icon": "chart",
+    "s": [
+     "Construire.",
+     "Le Pen vise quatre-cent-mille à cinq-cent-mille logements par an, en allégeant les normes et en supprimant l'objectif zéro artificialisation nette.",
+     "Mélenchon vise quatre-cent-mille logements abordables par an, dont deux-cent-mille logements publics."
+    ],
+    "L": {
+     "txt": "400 à 500 000",
+     "sub": "logements par an<br>ZAN supprimé"
+    },
+    "R": {
+     "txt": "400 000",
+     "sub": "abordables par an<br>dont 200 000 publics"
+    }
+   },
+   {
+    "title": "Le logement social",
+    "chip": "Les HLM",
+    "icon": "bank",
+    "s": [
+     "Le logement social.",
+     "Le Pen abroge la loi SRU et ses quotas, et réserve les HLM et les APL aux Français, au nom de la priorité nationale.",
+     "Mélenchon relève l'obligation de la loi SRU à trente pour cent de logements sociaux par commune."
+    ],
+    "L": {
+     "txt": "Priorité nationale",
+     "sub": "HLM et APL<br>loi SRU abrogée"
+    },
+    "R": {
+     "txt": "30 %",
+     "sub": "de logements sociaux<br>par commune"
+    }
+   },
+   {
+    "title": "La location",
+    "chip": "La location",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : la location.",
+     "Le Pen met fin à l'interdiction de louer les passoires thermiques, et veut lutter contre les abus des locations de type Airbnb.",
+     "Mélenchon encadre les loyers sur tout le territoire, et limite les meublés de tourisme à soixante jours par an."
+    ],
+    "L": {
+     "txt": "Passoires louables",
+     "sub": "fin de l'interdiction<br>abus Airbnb visés"
+    },
+    "R": {
+     "txt": "Loyers encadrés",
+     "sub": "partout<br>Airbnb : 60 jours par an"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, quatre à cinq-cent-mille logements par an, la priorité nationale pour les HLM et la fin de l'interdiction de louer les passoires.",
+    "Mélenchon, quatre-cent-mille logements abordables, trente pour cent de logements sociaux et les loyers encadrés partout."
+   ],
+   "L": {
+    "txt": "Priorité nationale",
+    "sub": "400 à 500 000 par an<br>passoires louables"
+   },
+   "R": {
+    "txt": "Loyers encadrés",
+    "sub": "400 000 abordables<br>30 % de HLM"
+   }
+  },
+  "hq": "TON LOGEMENT EN 2027 ?",
+  "hook2": [
+   "Ton logement en 2027 ? Ça dépend de qui gagne : Le Pen ou Mélenchon.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : CNews (13/12/2026), L'Hémicycle (23/12/2026)."
+ },
+ {
+  "id": "41-philippe-lisnard-energie",
+  "file": "41 Energie - Philippe vs Lisnard",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "hook": "Énergie : Philippe ou Lisnard ?",
+  "profils": [
+   "Édouard Philippe, Horizons.",
+   "David Lisnard, Nouvelle Énergie."
+  ],
+  "themes": [
+   {
+    "title": "Le nucléaire",
+    "chip": "Nucléaire",
+    "icon": "chart",
+    "s": [
+     "Le nucléaire.",
+     "Philippe lance huit EPR en plus des six prévus : quatorze nouveaux réacteurs.",
+     "Lisnard prolonge les réacteurs jusqu'à soixante ans, et veut de nouveaux EPR sans en donner le nombre."
+    ],
+    "L": {
+     "num": 14,
+     "suf": " EPR",
+     "sub": "dont 8 en plus<br>des 6 prévus"
+    },
+    "R": {
+     "num": 60,
+     "suf": " ans",
+     "sub": "pour les réacteurs<br>nombre d'EPR non précisé"
+    }
+   },
+   {
+    "title": "L'éolien en mer",
+    "chip": "Éolien",
+    "icon": "check",
+    "s": [
+     "L'éolien en mer.",
+     "Philippe garde les renouvelables à côté du nucléaire, là où elles sont efficaces.",
+     "Lisnard ne financerait pas les onze nouveaux parcs en mer, qui peuvent coûter selon lui quatre-vingt-deux milliards."
+    ],
+    "L": {
+     "txt": "Avec le nucléaire",
+     "sub": "renouvelables<br>là où efficaces"
+    },
+    "R": {
+     "txt": "11 parcs",
+     "sub": "en mer non financés<br>82 Md€ selon lui"
+    }
+   },
+   {
+    "title": "Le pétrole et le gaz",
+    "chip": "Pétrole et gaz",
+    "icon": "bank",
+    "s": [
+     "Le pétrole et le gaz.",
+     "Philippe électrifie nos usages pour en sortir.",
+     "Lisnard veut revenir sur l'interdiction d'exploiter des hydrocarbures en France."
+    ],
+    "L": {
+     "txt": "Électrifier",
+     "sub": "pour sortir<br>du pétrole et du gaz"
+    },
+    "R": {
+     "txt": "Hydrocarbures",
+     "sub": "exploitation<br>de nouveau permise"
+    }
+   },
+   {
+    "title": "Ta voiture",
+    "chip": "Ta voiture",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta voiture.",
+     "Philippe donne la même aide pour une électrique d'occasion que pour une neuve.",
+     "Lisnard veut revenir sur la fin des voitures thermiques neuves en deux-mille-trente-cinq."
+    ],
+    "L": {
+     "txt": "Même aide",
+     "sub": "électrique d'occasion<br>ou neuve"
+    },
+    "R": {
+     "txt": "2035",
+     "sub": "fin de l'interdiction<br>des thermiques neuves"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, quatorze EPR, l'électrification et une aide pour l'électrique d'occasion.",
+    "Lisnard, des réacteurs à soixante ans, pas de nouveaux parcs en mer, les hydrocarbures et les thermiques après deux-mille-trente-cinq."
+   ],
+   "L": {
+    "num": 14,
+    "suf": " EPR",
+    "sub": "électrifier<br>aide à l'occasion"
+   },
+   "R": {
+    "txt": "Stop 11 parcs",
+    "sub": "réacteurs à 60 ans<br>thermiques après 2035"
+   }
+  },
+  "hq": "TON ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ton énergie en 2027 ? Ça dépend de qui gagne : Philippe ou Lisnard.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : programme d'Édouard Philippe (18/11/2026), Les Énergies Renouvelables (2/11/2026), L'Hémicycle (23/12/2026)."
+ },
+ {
+  "id": "70-lepen-retailleau-pouvoir-achat",
+  "file": "70 Pouvoir d'achat - Le Pen vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Pouvoir d'achat : Le Pen ou Retailleau ?",
+  "profils": [
+   "Marine Le Pen, Rassemblement national.",
+   "Bruno Retailleau, Les Républicains."
+  ],
+  "themes": [
+   {
+    "title": "Ton salaire",
+    "chip": "Ton salaire",
+    "icon": "euro",
+    "s": [
+     "Ton salaire.",
+     "Le Pen permet aux patrons d'augmenter les salaires de dix pour cent jusqu'à trois SMIC, avec les cotisations gelées pendant cinq ans.",
+     "Retailleau rend cinq-cents euros par an à chaque salarié, et exonère totalement les heures sup de cotisations."
+    ],
+    "L": {
+     "txt": "+10 %",
+     "sub": "jusqu'à 3 SMIC<br>cotisations gelées 5 ans"
+    },
+    "R": {
+     "txt": "+500 €",
+     "sub": "par an<br>heures sup exonérées"
+    }
+   },
+   {
+    "title": "Tes dépenses",
+    "chip": "Tes dépenses",
+    "icon": "chart",
+    "s": [
+     "Tes dépenses.",
+     "Le Pen supprime la TVA sur cent produits de première nécessité.",
+     "Retailleau baisse le carburant de quinze à dix-sept centimes par litre, en supprimant les certificats d'économies d'énergie."
+    ],
+    "L": {
+     "txt": "0 % de TVA",
+     "sub": "sur 100 produits<br>de première nécessité"
+    },
+    "R": {
+     "txt": "−15 à 17 cts",
+     "sub": "par litre<br>de carburant"
+    }
+   },
+   {
+    "title": "Ta retraite",
+    "chip": "Ta retraite",
+    "icon": "hourglass",
+    "s": [
+     "Et le dernier point : ta retraite.",
+     "Le Pen indexe les retraites sur l'inflation, comme l'impôt sur le revenu et la CSG.",
+     "Retailleau ne pénalise plus les retraités qui continuent à travailler."
+    ],
+    "L": {
+     "txt": "Indexées",
+     "sub": "sur l'inflation<br>impôt et CSG aussi"
+    },
+    "R": {
+     "txt": "Cumul facilité",
+     "sub": "pour les retraités<br>qui travaillent"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, dix pour cent de hausse possible, zéro TVA sur cent produits et des retraites indexées.",
+    "Retailleau, cinq-cents euros par an, les heures sup exonérées, le carburant moins cher et le cumul emploi-retraite facilité."
+   ],
+   "L": {
+    "txt": "+10 %",
+    "sub": "0 % TVA sur 100 produits<br>retraites indexées"
+   },
+   "R": {
+    "txt": "+500 € par an",
+    "sub": "carburant moins cher<br>cumul facilité"
+   }
+  },
+  "hq": "TON POUVOIR D'ACHAT ?",
+  "hook2": [
+   "Ton pouvoir d'achat en 2027 ? Ça dépend de qui gagne : Le Pen ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : Économie Matin (25/11/2026), L'Hémicycle (23/12/2026), site de Bruno Retailleau (24/12/2026)."
+ },
+ {
+  "id": "71-attal-villepin-budget",
+  "file": "71 Budget - Attal vs Villepin",
+  "label": "POINT",
+  "L": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "R": {
+   "name": "Dominique de Villepin",
+   "short": "VILLEPIN",
+   "ini": "DV",
+   "party": "La France humaniste"
+  },
+  "hook": "Budget : Attal ou Villepin ?",
+  "profils": [
+   "Gabriel Attal, Renaissance.",
+   "Dominique de Villepin, La France humaniste."
+  ],
+  "themes": [
+   {
+    "title": "Le déficit",
+    "chip": "Le déficit",
+    "icon": "chart",
+    "s": [
+     "Le déficit.",
+     "Attal le ramène sous trois pour cent avant deux-mille-trente-deux, puis vise l'équilibre des comptes en deux-mille-trente-sept.",
+     "Villepin le ramène sous trois pour cent en deux-mille-trente-et-un, avec une loi organique qui fixe la trajectoire sur cinq ans."
+    ],
+    "L": {
+     "txt": "< 3 %",
+     "sub": "avant 2032<br>équilibre en 2037"
+    },
+    "R": {
+     "txt": "< 3 %",
+     "sub": "en 2031<br>loi organique sur 5 ans"
+    }
+   },
+   {
+    "title": "Les économies",
+    "chip": "Les économies",
+    "icon": "bank",
+    "s": [
+     "Les économies.",
+     "Attal prévoit cent-cinquante milliards d'euros d'économies, aux deux tiers sur les dépenses sociales, avec une année blanche en deux-mille-vingt-huit.",
+     "Villepin supprime par paliers les quatre-cents niches fiscales et sociales, qui pèsent environ cent-soixante-quinze milliards d'euros par an."
+    ],
+    "L": {
+     "txt": "150 Md€",
+     "sub": "d'économies<br>2/3 sur le social"
+    },
+    "R": {
+     "txt": "400 niches",
+     "sub": "supprimées par paliers<br>≈ 175 Md€ par an"
+    }
+   },
+   {
+    "title": "Tes impôts",
+    "chip": "Tes impôts",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : tes impôts.",
+     "Attal s'engage à n'augmenter aucun impôt pendant les cinq ans du mandat.",
+     "Villepin exige une majorité des trois cinquièmes au Parlement pour créer un nouvel impôt ou une nouvelle niche."
+    ],
+    "L": {
+     "txt": "0 hausse",
+     "sub": "d'impôt<br>pendant 5 ans"
+    },
+    "R": {
+     "txt": "3/5",
+     "sub": "des voix pour créer<br>un impôt ou une niche"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Attal, moins de trois pour cent avant deux-mille-trente-deux, cent-cinquante milliards d'économies et aucune hausse d'impôt.",
+    "Villepin, moins de trois pour cent en deux-mille-trente-et-un, la fin des niches par paliers et trois cinquièmes des voix pour tout nouvel impôt."
+   ],
+   "L": {
+    "txt": "150 Md€",
+    "sub": "< 3 % avant 2032<br>0 hausse d'impôt"
+   },
+   "R": {
+    "txt": "400 niches",
+    "sub": "< 3 % en 2031<br>3/5 pour un impôt"
+   }
+  },
+  "hq": "LA DETTE DU PAYS ?",
+  "hook2": [
+   "La dette du pays en 2027 ? Ça dépend de qui gagne : Attal ou Villepin.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : programme de Gabriel Attal (24/12/2026), LCP (20/11/2026), L'Hémicycle (23/12/2026)."
+ },
+ {
+  "id": "23-lisnard-glucksmann-immigration",
+  "file": "23 Immigration - Lisnard vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "Immigration : Lisnard ou Glucksmann ?",
+  "profils": [
+   "David Lisnard, Nouvelle Énergie.",
+   "Raphaël Glucksmann, Place publique et PS."
+  ],
+  "themes": [
+   {
+    "title": "Les titres de séjour",
+    "chip": "Titres de séjour",
+    "icon": "passport",
+    "s": [
+     "Les titres de séjour.",
+     "Lisnard veut en délivrer moins de cent-mille par an, contre environ trois-cent-quatre-vingt-mille aujourd'hui selon lui.",
+     "Glucksmann veut faciliter la régularisation des travailleurs sans papiers et généraliser la carte de séjour pluriannuelle."
+    ],
+    "L": {
+     "txt": "< 100 000",
+     "sub": "par an<br>contre ≈ 380 000"
+    },
+    "R": {
+     "txt": "Régularisation",
+     "sub": "des travailleurs<br>carte pluriannuelle"
+    }
+   },
+   {
+    "title": "L'asile",
+    "chip": "L'asile",
+    "icon": "shield",
+    "s": [
+     "L'asile.",
+     "Lisnard veut traiter une partie des demandes d'asile à l'étranger, avec des centres de rétention hors de France.",
+     "Glucksmann veut remplacer le règlement de Dublin par un mécanisme européen de répartition des demandeurs d'asile."
+    ],
+    "L": {
+     "txt": "À l'étranger",
+     "sub": "demandes traitées<br>et rétention hors de France"
+    },
+    "R": {
+     "txt": "Répartition",
+     "sub": "européenne<br>à la place de Dublin"
+    }
+   },
+   {
+    "title": "La loi",
+    "chip": "La loi",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : la loi.",
+     "Lisnard veut un référendum sur l'immigration, pour changer les règles d'admission et de séjour.",
+     "Glucksmann veut abroger la loi immigration de deux-mille-vingt-quatre."
+    ],
+    "L": {
+     "txt": "Référendum",
+     "sub": "sur l'immigration"
+    },
+    "R": {
+     "txt": "Abrogation",
+     "sub": "de la loi<br>immigration de 2024"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Lisnard, moins de cent-mille titres par an, l'asile traité en partie à l'étranger et un référendum.",
+    "Glucksmann, la régularisation des travailleurs, une répartition européenne de l'asile et l'abrogation de la loi de deux-mille-vingt-quatre."
+   ],
+   "L": {
+    "txt": "< 100 000",
+    "sub": "asile à l'étranger<br>référendum"
+   },
+   "R": {
+    "txt": "Régularisation",
+    "sub": "répartition européenne<br>loi 2024 abrogée"
+   }
+  },
+  "hq": "L'IMMIGRATION EN 2027 ?",
+  "hook2": [
+   "L'immigration en 2027 ? Ça dépend de qui gagne : Lisnard ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : Observ'Algérie (29/11/2026, d'après Le Figaro Magazine), L'Hémicycle (23/12/2026)."
+ },
+ {
+  "id": "31-melenchon-philippe-securite",
+  "file": "31 Securite - Melenchon vs Philippe",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "hook": "Sécurité : Mélenchon ou Philippe ?",
+  "profils": [
+   "Jean-Luc Mélenchon, La France insoumise.",
+   "Édouard Philippe, Horizons."
+  ],
+  "themes": [
+   {
+    "title": "La reconnaissance faciale",
+    "chip": "Caméras",
+    "icon": "shield",
+    "s": [
+     "La reconnaissance faciale.",
+     "Mélenchon l'interdit, comme toute surveillance biométrique généralisée dans l'espace public.",
+     "Philippe l'autorise de façon ciblée, dans un état d'urgence contre le narcotrafic et en cas d'émeutes."
+    ],
+    "L": {
+     "txt": "Interdite",
+     "sub": "surveillance biométrique<br>dans l'espace public"
+    },
+    "R": {
+     "txt": "Ciblée",
+     "sub": "état d'urgence narco<br>et émeutes"
+    }
+   },
+   {
+    "title": "La police au quotidien",
+    "chip": "La police",
+    "icon": "check",
+    "s": [
+     "La police au quotidien.",
+     "Mélenchon rétablit la police de proximité et démantèle les brigades anticriminalité.",
+     "Philippe donne aux maires un pouvoir de sanction contre les incivilités, avec des amendes rapides."
+    ],
+    "L": {
+     "txt": "Proximité",
+     "sub": "police rétablie<br>BAC démantelées"
+    },
+    "R": {
+     "txt": "Maires",
+     "sub": "pouvoir de sanction<br>amendes rapides"
+    }
+   },
+   {
+    "title": "Les manifestations",
+    "chip": "Les manifestations",
+    "icon": "clock",
+    "s": [
+     "Et le dernier point : les manifestations.",
+     "Mélenchon interdit les tasers, les grenades de désencerclement et les LBD pour la police du quotidien et les rassemblements.",
+     "Philippe veut utiliser contre les casseurs les mêmes mesures de prévention que contre le terrorisme."
+    ],
+    "L": {
+     "txt": "Tasers, LBD",
+     "sub": "interdits<br>police du quotidien"
+    },
+    "R": {
+     "txt": "Antiterrorisme",
+     "sub": "mesures de prévention<br>contre les casseurs"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, pas de reconnaissance faciale, la police de proximité et pas de tasers ni de LBD au quotidien.",
+    "Philippe, la reconnaissance faciale ciblée, le pouvoir de sanction des maires et les outils antiterroristes contre les casseurs."
+   ],
+   "L": {
+    "txt": "Proximité",
+    "sub": "pas de reconnaissance<br>faciale ni de LBD"
+   },
+   "R": {
+    "txt": "Maires",
+    "sub": "reconnaissance ciblée<br>outils antiterroristes"
+   }
+  },
+  "hq": "TA SÉCURITÉ EN 2027 ?",
+  "hook2": [
+   "Ta sécurité en 2027 ? Ça dépend de qui gagne : Mélenchon ou Philippe.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : programme de Jean-Luc Mélenchon, chapitre 2 (24/12/2026), programme d'Édouard Philippe (18/11/2026)."
+ },
+ {
+  "id": "74-attal-lisnard-sante",
+  "file": "74 Sante - Attal vs Lisnard",
+  "label": "POINT",
+  "L": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "R": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "hook": "Santé : Attal ou Lisnard ?",
+  "profils": [
+   "Gabriel Attal, Renaissance.",
+   "David Lisnard, Nouvelle Énergie."
+  ],
+  "themes": [
+   {
+    "title": "Ton rendez-vous médical",
+    "chip": "Ton rendez-vous",
+    "icon": "clock",
+    "s": [
+     "Ton rendez-vous médical.",
+     "Attal te rattache à une équipe de premier recours, chargée de te trouver une réponse médicale en quarante-huit heures pour les soins non urgents.",
+     "Lisnard laisse les médecins libres de s'installer, avec des incitations contre les déserts médicaux."
+    ],
+    "L": {
+     "txt": "48 h",
+     "sub": "pour une réponse<br>médicale non urgente"
+    },
+    "R": {
+     "txt": "Liberté",
+     "sub": "d'installation<br>et incitations"
+    }
+   },
+   {
+    "title": "Ton parcours de soins",
+    "chip": "Ton parcours",
+    "icon": "check",
+    "s": [
+     "Ton parcours de soins.",
+     "Attal donne à chaque Français un assistant médical d'intelligence artificielle, en appui des médecins, sans les remplacer.",
+     "Lisnard ouvre l'accès direct aux spécialistes."
+    ],
+    "L": {
+     "txt": "Assistant IA",
+     "sub": "pour chaque Français<br>en appui des médecins"
+    },
+    "R": {
+     "txt": "Accès direct",
+     "sub": "aux spécialistes"
+    }
+   },
+   {
+    "title": "Qui gère ta santé",
+    "chip": "L'organisation",
+    "icon": "bank",
+    "s": [
+     "Et le dernier point : qui gère ta santé.",
+     "Attal fixe pour cinq ans les règles de financement de la santé et de la prévention, dans une loi de programmation.",
+     "Lisnard supprime les agences régionales de santé, et met fin à la double gestion entre la Sécurité sociale et les complémentaires, avec un guichet unique."
+    ],
+    "L": {
+     "num": 5,
+     "suf": " ans",
+     "sub": "de règles de financement<br>fixées par une loi"
+    },
+    "R": {
+     "txt": "ARS supprimées",
+     "sub": "guichet unique<br>Sécu et complémentaires"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Attal, une réponse médicale en quarante-huit heures, un assistant d'intelligence artificielle et un financement fixé pour cinq ans.",
+    "Lisnard, la liberté d'installation, l'accès direct aux spécialistes et la fin des agences régionales de santé."
+   ],
+   "L": {
+    "txt": "48 h",
+    "sub": "assistant IA<br>financement sur 5 ans"
+   },
+   "R": {
+    "txt": "ARS supprimées",
+    "sub": "liberté d'installation<br>accès direct"
+   }
+  },
+  "hq": "TA SANTÉ EN 2027 ?",
+  "hook2": [
+   "Ta santé en 2027 ? Ça dépend de qui gagne : Attal ou Lisnard.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : programme de Gabriel Attal (24/12/2026), LCP (14/12/2026)."
+ },
+ {
+  "id": "72-melenchon-glucksmann-energie",
+  "file": "72 Energie - Melenchon vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "Énergie : Mélenchon ou Glucksmann ?",
+  "profils": [
+   "Jean-Luc Mélenchon, La France insoumise.",
+   "Raphaël Glucksmann, Place publique et PS."
+  ],
+  "themes": [
+   {
+    "title": "Le nucléaire",
+    "chip": "Nucléaire",
+    "icon": "chart",
+    "s": [
+     "Le nucléaire.",
+     "Mélenchon organise une sortie progressive du nucléaire, et abandonne les nouveaux réacteurs EPR2.",
+     "Glucksmann veut pérenniser le nucléaire, dans un plan de deux-cents milliards d'euros d'investissements publics sur le quinquennat."
+    ],
+    "L": {
+     "txt": "Sortie",
+     "sub": "progressive<br>fin des EPR2"
+    },
+    "R": {
+     "txt": "Maintenu",
+     "sub": "nucléaire pérennisé<br>plan de 200 Md€"
+    }
+   },
+   {
+    "title": "Les renouvelables",
+    "chip": "Renouvelables",
+    "icon": "check",
+    "s": [
+     "Les renouvelables.",
+     "Mélenchon vise cent pour cent d'énergies renouvelables en deux-mille-soixante.",
+     "Glucksmann veut plus que doubler la production d'énergie renouvelable d'ici deux-mille-trente-cinq."
+    ],
+    "L": {
+     "txt": "100 %",
+     "sub": "renouvelable<br>en 2060"
+    },
+    "R": {
+     "txt": "× 2",
+     "sub": "et plus<br>d'ici 2035"
+    }
+   },
+   {
+    "title": "Ta facture",
+    "chip": "Ta facture",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta facture.",
+     "Mélenchon rétablit des tarifs réglementés de l'électricité et du gaz, calculés sur les coûts de production, pour les particuliers comme pour les entreprises.",
+     "Glucksmann verse un chèque énergie exceptionnel de cinq-cents euros à six millions de familles, et de deux-cents euros à dix millions d'autres."
+    ],
+    "L": {
+     "txt": "Tarifs réglementés",
+     "sub": "calculés sur<br>les coûts de production"
+    },
+    "R": {
+     "txt": "500 €",
+     "sub": "de chèque énergie<br>pour 6 millions de familles"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, la sortie du nucléaire, cent pour cent de renouvelables en deux-mille-soixante et des tarifs réglementés pour tous.",
+    "Glucksmann, le nucléaire maintenu, deux fois plus de renouvelables d'ici deux-mille-trente-cinq et un chèque énergie jusqu'à cinq-cents euros."
+   ],
+   "L": {
+    "txt": "100 % renouvelable",
+    "sub": "sortie du nucléaire<br>tarifs réglementés"
+   },
+   "R": {
+    "txt": "Nucléaire maintenu",
+    "sub": "renouvelables × 2<br>chèque de 500 €"
+   }
+  },
+  "hq": "TON ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ton énergie en 2027 ? Ça dépend de qui gagne : Mélenchon ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : Les Énergies Renouvelables (10/11/2026), L'Info Durable avec l'AFP (10/11/2026)."
+ },
+ {
+  "id": "73-retailleau-roussel-logement",
+  "file": "73 Logement - Retailleau vs Roussel",
+  "label": "POINT",
+  "L": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "R": {
+   "name": "Fabien Roussel",
+   "short": "ROUSSEL",
+   "ini": "FR",
+   "party": "Parti communiste"
+  },
+  "hook": "Logement : Retailleau ou Roussel ?",
+  "profils": [
+   "Bruno Retailleau, Les Républicains.",
+   "Fabien Roussel, Parti communiste."
+  ],
+  "themes": [
+   {
+    "title": "Construire",
+    "chip": "Construire",
+    "icon": "chart",
+    "s": [
+     "Construire.",
+     "Retailleau vise un million de logements en cinq ans, avec une loi d'urgence sur le modèle de la reconstruction de Notre-Dame.",
+     "Roussel vise deux millions de logements en cinq ans, avec deux fois plus de logements sociaux : deux-cent-mille par an."
+    ],
+    "L": {
+     "txt": "1 million",
+     "sub": "en 5 ans<br>loi d'urgence"
+    },
+    "R": {
+     "txt": "2 millions",
+     "sub": "en 5 ans<br>200 000 HLM par an"
+    }
+   },
+   {
+    "title": "Ton loyer",
+    "chip": "Ton loyer",
+    "icon": "euro",
+    "s": [
+     "Ton loyer.",
+     "Retailleau supprime l'encadrement des loyers, et accélère les expulsions en cas d'impayés.",
+     "Roussel encadre les loyers partout en France, avec un plafond à vingt pour cent des revenus."
+    ],
+    "L": {
+     "txt": "Fin",
+     "sub": "de l'encadrement<br>des loyers"
+    },
+    "R": {
+     "txt": "20 %",
+     "sub": "des revenus au maximum<br>loyers encadrés partout"
+    }
+   },
+   {
+    "title": "Ton HLM",
+    "chip": "Ton HLM",
+    "icon": "bank",
+    "s": [
+     "Et le dernier point : ton HLM.",
+     "Retailleau veut vendre leur logement aux locataires HLM qui le souhaitent, et recentrer le logement social sur les actifs et les familles.",
+     "Roussel interdit la vente des logements HLM, et refuse la priorité nationale dans le logement social."
+    ],
+    "L": {
+     "txt": "Vente",
+     "sub": "aux locataires<br>qui le souhaitent"
+    },
+    "R": {
+     "txt": "Interdite",
+     "sub": "la vente<br>des logements HLM"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Retailleau, un million de logements, la fin de l'encadrement des loyers et des HLM vendus aux locataires.",
+    "Roussel, deux millions de logements, les loyers encadrés partout et la vente des HLM interdite."
+   ],
+   "L": {
+    "txt": "1 million",
+    "sub": "fin de l'encadrement<br>HLM vendus"
+   },
+   "R": {
+    "txt": "2 millions",
+    "sub": "loyers encadrés<br>vente interdite"
+   }
+  },
+  "hq": "TON LOGEMENT EN 2027 ?",
+  "hook2": [
+   "Ton logement en 2027 ? Ça dépend de qui gagne : Retailleau ou Roussel.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : CNews (13/12/2026), site de Bruno Retailleau (24/12/2026), L'Hémicycle (23/12/2026)."
+ },
+ {
+  "id": "09-glucksmann-zemmour-pouvoir-achat",
+  "file": "09 Pouvoir d'achat - Glucksmann vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Pouvoir d'achat : Glucksmann ou Zemmour ?",
+  "profils": [
+   "Raphaël Glucksmann, Place publique et PS.",
+   "Éric Zemmour, Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "Ton salaire net",
+    "chip": "Ton salaire",
+    "icon": "euro",
+    "s": [
+     "Ton salaire net.",
+     "Glucksmann baisse la CSG : de quatre-vingt-cinq à cent-cinquante euros nets de plus par mois dès septembre deux-mille-vingt-sept, sous quatre-mille euros de salaire.",
+     "Zemmour supprime la CSG d'activité : selon lui, mille-cinq-cents euros nets deviendraient mille-sept-cents."
+    ],
+    "L": {
+     "txt": "+85 à 150 €",
+     "sub": "nets par mois<br>sous 4 000 €"
+    },
+    "R": {
+     "txt": "+10 %",
+     "sub": "selon lui<br>CSG d'activité supprimée"
+    }
+   },
+   {
+    "title": "Qui paie",
+    "chip": "Qui paie",
+    "icon": "bank",
+    "s": [
+     "Qui paie.",
+     "Glucksmann compense avec une contribution sur les très grosses successions.",
+     "Zemmour chiffre sa mesure à quatre-vingt-dix milliards d'euros, payés par des économies publiques."
+    ],
+    "L": {
+     "txt": "Grosses successions",
+     "sub": "contribution<br>supplémentaire"
+    },
+    "R": {
+     "txt": "90 Md€",
+     "sub": "financés par des<br>économies publiques"
+    }
+   },
+   {
+    "title": "Ton plein",
+    "chip": "Ton plein",
+    "icon": "chart",
+    "s": [
+     "Et le dernier point : ton plein.",
+     "Glucksmann propose un leasing social de voitures électriques, à cent euros par mois sans apport.",
+     "Zemmour baisse d'un tiers la taxe sur les carburants et supprime les certificats d'économies d'énergie : environ quarante centimes de moins par litre."
+    ],
+    "L": {
+     "txt": "100 € par mois",
+     "sub": "leasing électrique<br>1 million de voitures"
+    },
+    "R": {
+     "txt": "−40 cts",
+     "sub": "par litre<br>selon lui"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Glucksmann, jusqu'à cent-cinquante euros nets de plus, payés par les grosses successions, et l'électrique à cent euros par mois.",
+    "Zemmour, la fin de la CSG d'activité, quatre-vingt-dix milliards d'économies et quarante centimes de moins à la pompe."
+   ],
+   "L": {
+    "txt": "+150 €",
+    "sub": "au maximum par mois<br>leasing à 100 €"
+   },
+   "R": {
+    "txt": "+10 %",
+    "sub": "fin de la CSG<br>−40 cts le litre"
+   }
+  },
+  "hq": "TON POUVOIR D'ACHAT ?",
+  "hook2": [
+   "Ton pouvoir d'achat en 2027 ? Ça dépend de qui gagne : Glucksmann ou Zemmour.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "24 décembre 2026",
+  "srcline": "Sources : Econostrum (7/12/2026), Europe 1 (26/11/2026), L'Info Durable avec l'AFP (10/11/2026)."
+ }
+]

@@ -9,7 +9,7 @@ Duels en motion design (~85–90 s, 1080×1920) comparant les programmes de deux
 - Chaque chiffre et chaque mesure vient d'une source de presse ou officielle datée, vérifiée le jour de la production. Pas de source → pas de carte (écrire « Pas encore chiffré » / « Programme à venir » plutôt qu'inventer).
 - Jaune (#FFB020) = candidat de gauche de l'écran, bleu (#36C2FF) = candidat de droite de l'écran. Pions stylisés sans visage. **Jamais** de photo, caricature ou dessin d'un candidat, **jamais** de logo de parti.
 - La vidéo se termine par : « Les programmes peuvent encore bouger. Et toi, quel duel tu veux voir ensuite ? Dis-le en commentaire. »
-- Pause des publications la veille et le jour de chaque tour (17–18 avril et 1er–2 mai 2027).
+- Pause des publications la veille et le jour de chaque tour : 10–11 avril et 24–25 avril 2027 (nouvelles dates annoncées par l'Élysée le 23/12/2026 selon service-public.gouv.fr, au lieu des 18 avril et 2 mai ; outre-mer : vote les samedis 10 et 24 avril).
 
 ## Outils (`tools/`)
 
@@ -82,6 +82,13 @@ Nouveaux fichiers, les outils ci-dessus restent inchangés :
 - Duel à 4 points au même débit : `RATE=22 python3 gen_v2_rythme.py <id>` (gen_v2.py accélère la voix au-delà de 68 s).
 - Configs du lot du 21/12 (thème école) : `tools/solo/lot-2026-12-21.json`, `tools/v2_lot_2026-12-21.json`.
 - Constat : après la fin de la voix, l'écran reste vide jusqu'à la fin de la vidéo (1,2 s au minimum). Écrire des scripts dont la voix finit après 60,4 s pour éviter une fin vide plus longue.
+
+## Variantes du 24/12/2026 (nouveaux fichiers, les outils existants restent inchangés)
+
+- `tools/template_v2_hold.html` : copie de `template_v2_date.html` dont l'écran final reste affiché jusqu'à la dernière image (plus d'écran vide après la voix). Lancer : `TEMPLATE=template_v2_hold.html DUELS=x.json python3 render_v2_tpl.py <id>`.
+- `tools/solo_neutre.html` : copie de `solo.html` avec un badge blanc « NEUTRE ET SOURCÉ · PRÉSIDENTIELLE 2027 » en haut de l'image 0 (seule différence). Lancer : `TEMPLATE=solo_neutre.html DUELS=solo/x.json python3 render_solo_fit.py <id>`.
+- Configs du lot du 24/12 : `tools/solo/lot-2026-12-24.json`, `tools/v2_lot_2026-12-24.json` (le duel 41 a 4 points : `RATE=22 python3 gen_v2_rythme.py`).
+- Rappel : `gen_v2.py` et `gen_solo.py` accélèrent la voix au-delà de 68 s (+26 %, +30 %) ; pour garder la formule (+22 %), raccourcir le texte et relancer plutôt que d'accepter l'accélération.
 
 ## Journal des séances
 
