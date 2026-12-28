@@ -1,0 +1,281 @@
+[
+ {
+  "id": "solo-melenchon-perds",
+  "file": "Si Melenchon gagne en 2027 - Ce que tu perds",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Sources : France Transactions (17/11/2026), LCP (1/09/2026), Les Énergies Renouvelables (10/11/2026)",
+  "hook": [
+   "Si Jean-Luc Mélenchon gagne en 2027, qu'est-ce que tu perds ?",
+   "Et attends la dernière, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON AIRBNB",
+    "icon": "house",
+    "txt": "60 JOURS",
+    "sub": "par an au maximum pour un meublé de tourisme",
+    "s": [
+     "Ton Airbnb.",
+     "Si tu loues en meublé de tourisme, ce serait soixante jours par an au maximum.",
+     "Le reste du temps, le logement devrait servir à habiter."
+    ]
+   },
+   {
+    "title": "TA COMMUNE",
+    "icon": "bank",
+    "txt": "30 %",
+    "sub": "de logements sociaux exigés par commune",
+    "s": [
+     "Ta commune.",
+     "Elle devrait compter au moins trente pour cent de logements sociaux,",
+     "C'est le seuil que fixe son programme, présenté en novembre."
+    ]
+   },
+   {
+    "title": "LES NOUVEAUX RÉACTEURS",
+    "icon": "chart",
+    "txt": "STOP EPR2",
+    "sub": "les 6 réacteurs prévus annulés",
+    "s": [
+     "Les nouveaux réacteurs.",
+     "Le programme des six EPR deux serait arrêté,",
+     "et aucun réacteur ne serait prolongé au-delà de soixante ans."
+    ]
+   },
+   {
+    "title": "TON FOURNISSEUR",
+    "icon": "euro",
+    "txt": "FIN DU MARCHÉ",
+    "sub": "libéralisation de l'électricité et du gaz annulée",
+    "s": [
+     "Ton fournisseur d'énergie.",
+     "La libéralisation de l'électricité et du gaz serait annulée,",
+     "avec un pôle public autour d'EDF, et Engie renationalisé."
+    ]
+   },
+   {
+    "title": "TON HÉRITAGE",
+    "icon": "family",
+    "txt": "> 12 M€",
+    "sub": "l'héritage taxé plus fort au-delà de 12 millions",
+    "s": [
+     "Et la dernière : ton héritage.",
+     "Au-delà de douze millions d'euros, il serait taxé plus fort.",
+     "LFI en attend dix milliards d'euros par an."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût de l'arrêt des EPR2 et de la fin du marché non chiffrés : chiffrage annoncé pour début 2027 (Les Énergies Renouvelables, 10/11/2026).",
+   "s": [
+    "Le coût de ces mesures sur l'énergie n'est pas encore chiffré :",
+    "son mouvement annonce un chiffrage complet début deux-mille-vingt-sept."
+   ]
+  },
+  "outro": {
+   "team": "Team Mélenchon ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Lisnard",
+    "Attal"
+   ],
+   "s": [
+    "Team Mélenchon ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-lepen-perds",
+  "file": "Si Le Pen gagne en 2027 - Ce que tu perds",
+  "C": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "source": "Sources : Public Sénat (17/11/2026), France Transactions (17/11/2026)",
+  "hook": [
+   "Si Marine Le Pen gagne en 2027, qu'est-ce que tu perds ?",
+   "Et attends la dernière, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "SI TU PARS TROP TÔT",
+    "icon": "hourglass",
+    "txt": "−5 %",
+    "sub": "par trimestre manquant, jusqu'à 50 % de décote",
+    "s": [
+     "Si tu pars sans tous tes trimestres.",
+     "La décote passerait à cinq pour cent par trimestre manquant,",
+     "dans la limite de cinquante pour cent."
+    ]
+   },
+   {
+    "title": "TON CHÔMAGE",
+    "icon": "chart",
+    "txt": "MOINS DE DROITS",
+    "sub": "à la retraite pour les périodes de chômage",
+    "s": [
+     "Ton chômage.",
+     "Les droits à la retraite gagnés pendant le chômage seraient réduits.",
+     "L'article ne précise pas de combien ils baisseraient."
+    ]
+   },
+   {
+    "title": "TES AIDES À LA RETRAITE",
+    "icon": "euro",
+    "txt": "> 3 000 €",
+    "sub": "de pension : APA et Aspa suspendues",
+    "s": [
+     "Tes aides à la retraite.",
+     "Avec plus de trois-mille euros de pension,",
+     "l'APA et l'Aspa seraient suspendues."
+    ]
+   },
+   {
+    "title": "TA RÉNOVATION",
+    "icon": "house",
+    "txt": "PRÊT",
+    "sub": "au lieu de l'aide MaPrimeRénov'",
+    "s": [
+     "Ta rénovation.",
+     "L'aide MaPrimeRénov' serait remplacée",
+     "par un prêt à taux zéro, appelé « cent pour cent rénov »."
+    ]
+   },
+   {
+    "title": "SI TU ES PAPA",
+    "icon": "family",
+    "txt": "−10 %",
+    "sub": "la majoration pour 3 enfants supprimée peu à peu pour les pères",
+    "s": [
+     "Et la dernière : si tu es papa.",
+     "Les dix pour cent de pension en plus pour trois enfants disparaîtraient peu à peu pour les pères,",
+     "pour passer à douze pour cent pour les mères."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "POURQUOI",
+   "txt": "ÉCONOMIES",
+   "sub": "Décote et durée minimale doivent financer le retour à 60-62 ans : 2,7 Md€ et 5,8 Md€ selon le RN (Public Sénat, 17/11/2026).",
+   "s": [
+    "Ces mesures doivent financer le départ entre soixante et soixante-deux ans,",
+    "par exemple deux virgule sept milliards d'euros pour la décote, selon le RN."
+   ]
+  },
+  "outro": {
+   "team": "Team Le Pen ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Lisnard",
+    "Attal"
+   ],
+   "s": [
+    "Team Le Pen ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-lisnard-perds",
+  "file": "Si Lisnard gagne en 2027 - Ce que tu perds",
+  "C": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "source": "Source : LCP (14/12/2026)",
+  "hook": [
+   "Si David Lisnard gagne en 2027, qu'est-ce que tu perds ?",
+   "Et attends la dernière, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES 35 HEURES",
+    "icon": "hourglass",
+    "txt": "FIN",
+    "sub": "du « carcan » des 35 heures",
+    "s": [
+     "Tes trente-cinq heures.",
+     "Il veut sortir de ce qu'il appelle le carcan rigide des trente-cinq heures,",
+     "avec un contrat de travail unique."
+    ]
+   },
+   {
+    "title": "TES AIDES",
+    "icon": "euro",
+    "txt": "PLAFONNÉE",
+    "sub": "une allocation unique au lieu des minima cumulés",
+    "s": [
+     "Tes aides.",
+     "Les minima sociaux cumulés seraient remplacés",
+     "par une allocation unique et plafonnée."
+    ]
+   },
+   {
+    "title": "SI TU ES FONCTIONNAIRE",
+    "icon": "bank",
+    "txt": "−450 000",
+    "sub": "postes de fonctionnaires d'ici la fin du mandat",
+    "s": [
+     "Si tu es fonctionnaire.",
+     "Quatre-cent-cinquante-mille postes en moins d'ici la fin du mandat,",
+     "et quatre-vingts milliards de dépenses de l'État en moins d'ici deux-mille-vingt-huit."
+    ]
+   },
+   {
+    "title": "SI TU ES ÉTRANGER",
+    "icon": "passport",
+    "txt": "10 ANS",
+    "sub": "de séjour régulier pour les aides non contributives",
+    "s": [
+     "Si tu es étranger.",
+     "Les aides non contributives exigeraient dix ans de séjour régulier,",
+     "et ton titre de séjour serait retiré après six mois de chômage."
+    ]
+   },
+   {
+    "title": "LA NATIONALITÉ",
+    "icon": "scale",
+    "txt": "FIN",
+    "sub": "du droit du sol automatique",
+    "s": [
+     "Et la dernière : la nationalité.",
+     "Naître en France ne donnerait plus automatiquement la nationalité :",
+     "Ce serait la fin du droit du sol automatique, comme il l'écrit dans son programme."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "POURQUOI",
+   "txt": "−80 MD€",
+   "sub": "Objectif : 80 Md€ de dépenses de l'État en moins d'ici 2028, avec moins d'agences et d'opérateurs (LCP, 14/12/2026).",
+   "s": [
+    "Son objectif : baisser les dépenses de l'État,",
+    "et supprimer des agences et des opérateurs publics."
+   ]
+  },
+  "outro": {
+   "team": "Team Lisnard ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Le Pen",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Lisnard ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]
