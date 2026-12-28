@@ -90,6 +90,11 @@ Nouveaux fichiers, les outils ci-dessus restent inchangés :
 - Configs du lot du 24/12 : `tools/solo/lot-2026-12-24.json`, `tools/v2_lot_2026-12-24.json` (le duel 41 a 4 points : `RATE=22 python3 gen_v2_rythme.py`).
 - Rappel : `gen_v2.py` et `gen_solo.py` accélèrent la voix au-delà de 68 s (+26 %, +30 %) ; pour garder la formule (+22 %), raccourcir le texte et relancer plutôt que d'accepter l'accélération.
 
+## Variantes du 28/12/2026 (nouveaux fichiers, les outils existants restent inchangés)
+
+- `tools/gen_solo_rythme.py` : comme `gen_solo.py`, mais débit de voix fixe (`RATE`, défaut +22 %), sans accélération au-delà de 68 s, pour tester un solo plus long au même débit. Lancer : `RATE=22 DUELS=solo/x.json python3 gen_solo_rythme.py <id>` puis `render_solo_fit.py`.
+- Configs du lot du 28/12 : `tools/solo/lot-2026-12-28.json`, `tools/v2_lot_2026-12-28.json` (duel 75 à 4 points : `RATE=22 python3 gen_v2_rythme.py` ; duels rendus avec `TEMPLATE=template_v2_date.html python3 render_v2_tpl.py`).
+
 ## Journal des séances
 
 - 21/12/2026 : début de la séance de production du lundi (créneaux à partir du samedi 26/12). Détail des tests et des résultats : carnet `ops/carnets/face-a-face.md` du dépôt mon-qg.
@@ -97,3 +102,4 @@ Nouveaux fichiers, les outils ci-dessus restent inchangés :
 - 24/12/2026 : début de la séance de production du jeudi (créneaux du lundi 28/12 au vendredi 01/01). Détail des tests et des résultats : carnet `ops/carnets/face-a-face.md` du dépôt mon-qg.
 - 24/12/2026 : lot de 20 vidéos pour les 20 créneaux du lundi 28/12 au vendredi 01/01 (10 solos, 10 duels, dont 6 tests d'une variable : fin « laquelle te concerne » 2e essai, duel à 4 points 2e essai, badge « neutre et sourcé » ×2, écran final maintenu ×2). 6 vidéos sur le logement, 1er duel santé.
 - 28/12/2026 : début de la séance de production du lundi (créneaux à partir du samedi 02/01/2027 12 h). Détail des tests et des résultats : carnet `ops/carnets/face-a-face.md` du dépôt mon-qg.
+- 28/12/2026 : lot de 11 vidéos pour les créneaux du samedi 02/01 12 h au lundi 04/01 19 h (6 solos, 5 duels, dont 3 tests d'une variable : durée de 74 s au même débit, duel à 4 points 3e essai, vrai ou faux 2e essai). Thème nouveau : l'Europe et la guerre en Ukraine (6 vidéos), plus 3 vidéos sur les retraites.
