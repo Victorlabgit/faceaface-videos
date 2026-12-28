@@ -1,0 +1,530 @@
+[
+ {
+  "id": "28-lisnard-zemmour-securite",
+  "file": "28 Securite - Lisnard vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "hook": "Sécurité : Lisnard ou Zemmour ?",
+  "profils": [
+   "David Lisnard, Nouvelle Énergie.",
+   "Éric Zemmour, Reconquête."
+  ],
+  "themes": [
+   {
+    "title": "Les prisons",
+    "chip": "Prisons",
+    "icon": "bank",
+    "s": [
+     "Les prisons.",
+     "Lisnard construit vingt-mille places de prison en plus, et double les effectifs des tribunaux correctionnels.",
+     "Zemmour veut expulser les détenus étrangers, qui font un quart des détenus selon lui."
+    ],
+    "L": {
+     "num": 20000,
+     "suf": "",
+     "sub": "places de prison<br>en plus"
+    },
+    "R": {
+     "txt": "Expulsés",
+     "sub": "les détenus étrangers<br>25 % selon lui"
+    }
+   },
+   {
+    "title": "Les peines",
+    "chip": "Peines",
+    "icon": "shield",
+    "s": [
+     "Les peines.",
+     "Lisnard rétablit les peines planchers pour les récidivistes et pour ceux qui frappent un policier.",
+     "Zemmour veut aussi des peines planchers, et moins de pouvoir pour le juge d'application des peines."
+    ],
+    "L": {
+     "txt": "Planchers",
+     "sub": "récidive et<br>agression de policier"
+    },
+    "R": {
+     "txt": "Planchers",
+     "sub": "et moins de pouvoir<br>au juge des peines"
+    }
+   },
+   {
+    "title": "Les délinquants",
+    "chip": "Délinquants",
+    "icon": "passport",
+    "s": [
+     "Et le dernier point : les délinquants.",
+     "Lisnard abaisse la majorité pénale à seize ans, et l'excuse de minorité peut sauter dès treize ans pour les crimes les plus graves.",
+     "Zemmour retire la nationalité française aux trafiquants binationaux, comme aux terroristes, et les renvoie dans leur pays."
+    ],
+    "L": {
+     "num": 16,
+     "suf": " ans",
+     "sub": "majorité pénale<br>excuse levée dès 13 ans"
+    },
+    "R": {
+     "txt": "Déchéance",
+     "sub": "de nationalité<br>trafiquants binationaux"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Lisnard, vingt-mille places de prison, les peines planchers et la majorité pénale à seize ans au lieu de dix-huit.",
+    "Zemmour, l'expulsion des détenus étrangers, les peines planchers et la déchéance pour les trafiquants."
+   ],
+   "L": {
+    "txt": "20 000 places",
+    "sub": "peines planchers<br>majorité pénale 16 ans"
+   },
+   "R": {
+    "txt": "Expulsions",
+    "sub": "peines planchers<br>déchéance des trafiquants"
+   }
+  },
+  "hq": "TA SÉCURITÉ EN 2027 ?",
+  "hook2": [
+   "Ta sécurité en 2027 ? Ça dépend de qui gagne : Lisnard ou Zemmour.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "28 décembre 2026",
+  "srcline": "Sources : LCP (14/12/2026), Europe 1 (19/05/2026), Public Sénat (18/09/2026)."
+ },
+ {
+  "id": "75-philippe-retailleau-retraites-4pts",
+  "file": "75 Retraites - Philippe vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Retraites : Philippe ou Retailleau ?",
+  "profils": [
+   "Édouard Philippe, Horizons.",
+   "Bruno Retailleau, Les Républicains."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "Âge",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Philippe vise soixante-cinq ans, en moins de dix ans.",
+     "Retailleau fixe l'âge minimum de départ à soixante-trois ans."
+    ],
+    "L": {
+     "num": 65,
+     "suf": " ans",
+     "sub": "visés en<br>moins de dix ans"
+    },
+    "R": {
+     "num": 63,
+     "suf": " ans",
+     "sub": "âge minimum<br>de départ"
+    }
+   },
+   {
+    "title": "Le taux plein",
+    "chip": "Taux plein",
+    "icon": "clock",
+    "s": [
+     "Le taux plein.",
+     "Philippe demande quarante-cinq années de cotisation.",
+     "Retailleau donne le taux plein à soixante-cinq ans, avec une décote de sept pour cent par an si tu pars avant."
+    ],
+    "L": {
+     "num": 45,
+     "suf": " ans",
+     "sub": "de cotisation"
+    },
+    "R": {
+     "num": 65,
+     "suf": " ans",
+     "sub": "pour le taux plein<br>décote de 7 % par an"
+    }
+   },
+   {
+    "title": "La pénibilité",
+    "chip": "Pénibilité",
+    "icon": "shield",
+    "s": [
+     "La pénibilité.",
+     "Avec Philippe, un tiers des Français pourraient partir entre soixante et soixante-quatre ans.",
+     "Retailleau renvoie la pénibilité à une concertation avec les partenaires sociaux."
+    ],
+    "L": {
+     "txt": "1 sur 3",
+     "sub": "pourrait partir<br>entre 60 et 64 ans"
+    },
+    "R": {
+     "txt": "Concertation",
+     "sub": "avec les<br>partenaires sociaux"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "Capitalisation",
+    "icon": "bank",
+    "s": [
+     "Et le dernier point : la capitalisation.",
+     "Philippe crée un fonds collectif obligatoire, et l'État met cinq-cents euros sur ton épargne à ton premier contrat.",
+     "Retailleau vise vingt-cinq à trente pour cent de capitalisation dans la pension des nouveaux entrants."
+    ],
+    "L": {
+     "num": 500,
+     "suf": " €",
+     "sub": "de l'État<br>à ton premier contrat"
+    },
+    "R": {
+     "txt": "25 à 30 %",
+     "sub": "de la pension<br>des nouveaux entrants"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, soixante-cinq ans, quarante-cinq ans de cotisation et cinq-cents euros pour ton épargne.",
+    "Retailleau, soixante-trois ans minimum, le taux plein à soixante-cinq ans et une part de capitalisation."
+   ],
+   "L": {
+    "txt": "65 ans",
+    "sub": "45 ans de cotisation<br>500 € d'épargne"
+   },
+   "R": {
+    "txt": "63 à 65 ans",
+    "sub": "taux plein à 65 ans<br>25 à 30 % capitalisés"
+   }
+  },
+  "hq": "TA RETRAITE, À QUEL ÂGE ?",
+  "hook2": [
+   "Ta retraite, à quel âge ? Ça dépend de qui gagne : Philippe ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "28 décembre 2026",
+  "srcline": "Sources : Public Sénat (30/09/2026), Euronews (18/11/2026)."
+ },
+ {
+  "id": "63-melenchon-glucksmann-ecole",
+  "file": "63 Ecole - Melenchon vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "École : Mélenchon ou Glucksmann ?",
+  "profils": [
+   "Jean-Luc Mélenchon, La France insoumise.",
+   "Raphaël Glucksmann, Place publique."
+  ],
+  "themes": [
+   {
+    "title": "Le salaire des profs",
+    "chip": "Salaires",
+    "icon": "euro",
+    "s": [
+     "Le salaire des profs.",
+     "Mélenchon augmente les salaires des enseignants de vingt pour cent dès la première année.",
+     "Glucksmann les augmente de dix à vingt-cinq pour cent selon la carrière, pour six milliards d'euros."
+    ],
+    "L": {
+     "num": 20,
+     "suf": " %",
+     "sub": "dès la<br>première année"
+    },
+    "R": {
+     "txt": "10 à 25 %",
+     "sub": "selon la carrière<br>6 Md€"
+    }
+   },
+   {
+    "title": "Les bâtiments",
+    "chip": "Bâtiments",
+    "icon": "bank",
+    "s": [
+     "Les bâtiments.",
+     "Mélenchon met cinquante milliards d'euros sur dix ans pour adapter les écoles à la chaleur : climatisation, stores et cours végétalisées.",
+     "Glucksmann prévoit leur rénovation dans un plan de sauvetage de l'école publique sur cinq ans."
+    ],
+    "L": {
+     "num": 50,
+     "suf": " Md€",
+     "sub": "sur dix ans<br>contre la chaleur"
+    },
+    "R": {
+     "txt": "Plan de 5 ans",
+     "sub": "rénovation<br>montant non précisé"
+    }
+   },
+   {
+    "title": "La classe",
+    "chip": "La classe",
+    "icon": "chart",
+    "s": [
+     "Et le dernier point : la classe de ton enfant.",
+     "Mélenchon vise dix-neuf élèves par classe en moyenne à la fin du mandat, avec cent-soixante-mille enseignants recrutés.",
+     "Glucksmann promet des classes plus petites en primaire, sans chiffre précis."
+    ],
+    "L": {
+     "num": 19,
+     "suf": " élèves",
+     "sub": "par classe en moyenne<br>160 000 profs recrutés"
+    },
+    "R": {
+     "txt": "Plus petites",
+     "sub": "en primaire<br>non chiffré"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, vingt pour cent de salaire en plus, cinquante milliards pour les écoles et dix-neuf élèves par classe.",
+    "Glucksmann, dix à vingt-cinq pour cent de salaire en plus et un plan de sauvetage de l'école publique sur cinq ans."
+   ],
+   "L": {
+    "txt": "+20 %",
+    "sub": "50 Md€ bâtiments<br>19 par classe"
+   },
+   "R": {
+    "txt": "+10 à 25 %",
+    "sub": "plan de 5 ans<br>classes réduites"
+   }
+  },
+  "hq": "L'ÉCOLE DE TES ENFANTS ?",
+  "hook2": [
+   "L'école de tes enfants en 2027 ? Ça dépend de qui gagne : Mélenchon ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "28 décembre 2026",
+  "srcline": "Sources : LCP (1/09/2026), Public Sénat (31/08/2026)."
+ },
+ {
+  "id": "76-lepen-villepin-ukraine",
+  "file": "76 Ukraine - Le Pen vs Villepin",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Dominique de Villepin",
+   "short": "VILLEPIN",
+   "ini": "DV",
+   "party": "La France humaniste"
+  },
+  "hook": "Ukraine : Le Pen ou Villepin ?",
+  "profils": [
+   "Marine Le Pen, Rassemblement national.",
+   "Dominique de Villepin, La France humaniste."
+  ],
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "L'aide",
+    "icon": "euro",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Le Pen arrête l'aide financière dans les six mois, et ne garde qu'une aide matérielle ou humanitaire ponctuelle, comme la formation de soldats.",
+     "Villepin veut un soutien financier et militaire de long terme, porté par une initiative européenne."
+    ],
+    "L": {
+     "txt": "Stop en 6 mois",
+     "sub": "pour l'aide financière<br>aide matérielle ponctuelle"
+    },
+    "R": {
+     "txt": "Long terme",
+     "sub": "financier et militaire<br>par l'Europe"
+    }
+   },
+   {
+    "title": "L'avenir de l'Ukraine",
+    "chip": "L'avenir",
+    "icon": "passport",
+    "s": [
+     "L'avenir de l'Ukraine.",
+     "Le Pen s'oppose à l'entrée de l'Ukraine dans l'OTAN.",
+     "Villepin propose une entrée de l'Ukraine dans l'Union européenne par étapes, avec des droits accordés peu à peu."
+    ],
+    "L": {
+     "txt": "Pas d'OTAN",
+     "sub": "pour l'Ukraine"
+    },
+    "R": {
+     "txt": "UE par étapes",
+     "sub": "adhésion<br>progressive"
+    }
+   },
+   {
+    "title": "La paix",
+    "chip": "La paix",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : la paix.",
+     "Le Pen propose une conférence de paix à Paris : pour elle, la France n'a plus les moyens d'aider l'Ukraine.",
+     "Villepin n'a pas présenté de plan de paix détaillé dans les sources consultées."
+    ],
+    "L": {
+     "txt": "À Paris",
+     "sub": "une conférence<br>de paix"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "dans les sources<br>consultées"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, la fin de l'aide financière en six mois, pas d'OTAN pour l'Ukraine et une conférence de paix à Paris.",
+    "Villepin, un soutien de long terme porté par l'Europe, et l'Ukraine dans l'Union européenne par étapes, avec des droits accordés peu à peu."
+   ],
+   "L": {
+    "txt": "Stop en 6 mois",
+    "sub": "pas d'OTAN<br>paix à Paris"
+   },
+   "R": {
+    "txt": "Long terme",
+    "sub": "par l'Europe<br>UE par étapes"
+   }
+  },
+  "hq": "LA GUERRE EN UKRAINE ?",
+  "hook2": [
+   "La guerre en Ukraine : la France continue d'aider ? Ça dépend de qui gagne : Le Pen ou Villepin.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "28 décembre 2026",
+  "srcline": "Sources : LCP (23/12/2026), Public Sénat (16/11/2026)."
+ },
+ {
+  "id": "77-lisnard-attal-retraites-vraifaux",
+  "file": "77 Retraites - Lisnard vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Retraites : Lisnard ou Attal ?",
+  "profils": [
+   "David Lisnard, Nouvelle Énergie.",
+   "Gabriel Attal, Renaissance."
+  ],
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "Âge",
+    "icon": "hourglass",
+    "s": [
+     "Réponse : vrai. Chez les deux, ton âge de départ dépend de tes cotisations.",
+     "Lisnard te laisse choisir ton âge de départ, selon les cotisations versées.",
+     "Attal supprime l'âge légal : tu pars tôt, tu touches moins ; tu pars tard, tu touches plus."
+    ],
+    "L": {
+     "txt": "Âge libre",
+     "sub": "selon tes<br>cotisations"
+    },
+    "R": {
+     "txt": "Plus d'âge légal",
+     "sub": "décote ou surcote<br>selon ta durée"
+    },
+    "banner": {
+     "txt": "VRAI : l'âge dépend de tes cotisations",
+     "si": 0,
+     "dt": 0.4
+    }
+   },
+   {
+    "title": "Le système",
+    "chip": "Système",
+    "icon": "bank",
+    "s": [
+     "Le système.",
+     "Lisnard garde un socle de répartition, comme un filet de sécurité.",
+     "Attal crée un nouveau système universel à points, encore peu détaillé."
+    ],
+    "L": {
+     "txt": "Socle",
+     "sub": "de répartition<br>filet de sécurité"
+    },
+    "R": {
+     "txt": "À points",
+     "sub": "système universel<br>détails à venir"
+    }
+   },
+   {
+    "title": "La capitalisation",
+    "chip": "Capitalisation",
+    "icon": "chart",
+    "s": [
+     "Et le dernier point : la capitalisation.",
+     "Lisnard ajoute un étage obligatoire et individuel, dont une partie serait transmissible à tes enfants.",
+     "Attal veut un vrai pilier de capitalisation, sans en préciser encore la taille."
+    ],
+    "L": {
+     "txt": "Obligatoire",
+     "sub": "individuelle<br>transmissible"
+    },
+    "R": {
+     "txt": "Un vrai pilier",
+     "sub": "taille<br>non précisée"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Lisnard, l'âge libre, un socle de répartition et une capitalisation obligatoire transmissible.",
+    "Attal, plus d'âge légal, un système universel à points et un pilier de capitalisation."
+   ],
+   "L": {
+    "txt": "Âge libre",
+    "sub": "socle de répartition<br>capitalisation obligatoire"
+   },
+   "R": {
+    "txt": "À points",
+    "sub": "plus d'âge légal<br>pilier de capitalisation"
+   }
+  },
+  "hq": "VRAI OU FAUX : LES DEUX SUPPRIMENT L'ÂGE LÉGAL ?",
+  "hook2": [
+   "Vrai ou faux : Lisnard et Attal veulent tous les deux en finir avec l'âge légal de départ ?",
+   "La réponse au premier point. Et attends le dernier, il te concerne directement."
+  ],
+  "asof": "28 décembre 2026",
+  "srcline": "Sources : LCP (16/09 et 14/12/2026), Public Sénat (30/09/2026)."
+ }
+]

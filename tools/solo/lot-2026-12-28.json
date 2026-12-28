@@ -1,0 +1,562 @@
+[
+ {
+  "id": "solo-lepen-ta-retraite",
+  "file": "Si Le Pen gagne en 2027 - Ta retraite",
+  "C": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "source": "Sources : Public Sénat (17/11/2026), Euronews (17/11/2026)",
+  "hook": [
+   "Si Marine Le Pen gagne en 2027, voilà ce qui change pour ta retraite.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON ÂGE DE DÉPART",
+    "icon": "hourglass",
+    "txt": "60 À 62 ANS",
+    "sub": "selon l'âge de ton premier emploi stable",
+    "s": [
+     "Ton âge de départ.",
+     "Entre soixante et soixante-deux ans, selon l'âge de ton premier emploi stable.",
+     "La réforme Borne serait abrogée en deux-mille-vingt-huit."
+    ]
+   },
+   {
+    "title": "TES TRIMESTRES",
+    "icon": "chart",
+    "txt": "160 À 168",
+    "sub": "trimestres selon ta catégorie ; un trimestre = au moins un mi-temps",
+    "s": [
+     "Tes trimestres.",
+     "Il t'en faudrait cent-soixante à cent-soixante-huit, selon ta catégorie.",
+     "Et un trimestre se validerait avec un mi-temps minimum."
+    ]
+   },
+   {
+    "title": "TA PENSION",
+    "icon": "euro",
+    "txt": "INDEXÉE",
+    "sub": "toutes les pensions indexées pendant cinq ans ; taux plein garanti à 67 ans",
+    "s": [
+     "Ta pension.",
+     "Toutes les pensions seraient indexées pendant cinq ans.",
+     "Et le taux plein resterait acquis à soixante-sept ans."
+    ]
+   },
+   {
+    "title": "SI TU ES MAMAN",
+    "icon": "family",
+    "txt": "+12 %",
+    "sub": "de pension pour les mères de trois enfants ou plus (10 % aujourd'hui)",
+    "s": [
+     "Si tu es maman.",
+     "Pour trois enfants, ta pension serait majorée de douze pour cent.",
+     "Pour les pères, la majoration disparaîtrait peu à peu."
+    ]
+   },
+   {
+    "title": "52 ANS OU MOINS",
+    "icon": "bank",
+    "txt": "≈ 81 000 €",
+    "sub": "de capital à la retraite selon le RN, pour un premier emploi en 2028",
+    "s": [
+     "Et la dernière : si tu as cinquante-deux ans ou moins.",
+     "Une capitalisation obligatoire en plus, environ cinq-cents euros par an.",
+     "Soit quatre-vingt-un-mille euros à la retraite selon le RN, si tu débutes en deux-mille-vingt-huit."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT ELLE PAIE",
+   "txt": "18,6 MD€",
+   "sub": "Coût brut en 2032, compensé par des économies sur les retraites et la moitié de l'excédent de l'Unédic, selon le RN (Public Sénat, 17/11/2026).",
+   "s": [
+    "Coût brut : dix-huit virgule six milliards d'euros en deux-mille-trente-deux.",
+    "Compensé par des économies, selon le RN."
+   ]
+  },
+  "outro": {
+   "team": "Team Le Pen ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Attal",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Le Pen ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-glucksmann-europe",
+  "file": "Si Glucksmann gagne en 2027 - L'Europe",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "source": "Sources : Toute l'Europe (8/12/2026), LCP (23/12/2026), Public Sénat (16/11/2026)",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, voilà ce qui change pour l'Europe et pour la guerre en Ukraine.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "L'UKRAINE",
+    "icon": "euro",
+    "txt": "PLUS D'AIDE",
+    "sub": "militaire et financière, et un bouclier antiaérien au-dessus de l'Ukraine",
+    "s": [
+     "L'Ukraine.",
+     "Il veut augmenter nettement l'aide militaire et financière à Kiev, sans que cela coûte aux contribuables, selon lui.",
+     "Il propose aussi de créer un bouclier antiaérien au-dessus du territoire ukrainien."
+    ]
+   },
+   {
+    "title": "LES AVOIRS RUSSES",
+    "icon": "bank",
+    "num": 210,
+    "suf": " MD€",
+    "sub": "d'avoirs russes gelés en Europe, saisis pour la défense de l'Ukraine",
+    "s": [
+     "Les avoirs russes.",
+     "Il veut saisir plus de deux-cent-dix milliards d'euros d'avoirs russes gelés, pour la défense de l'Ukraine.",
+     "Pour l'instant, la Belgique bloque cette saisie au niveau européen."
+    ]
+   },
+   {
+    "title": "TA DÉFENSE",
+    "icon": "shield",
+    "num": 500,
+    "suf": " MD€",
+    "sub": "d'emprunt européen commun pour réarmer l'Europe, avec du matériel européen",
+    "s": [
+     "Ta défense.",
+     "Il propose un grand emprunt européen commun de cinq-cents milliards d'euros pour réarmer l'Europe,",
+     "en achetant d'abord des équipements fabriqués en Europe."
+    ]
+   },
+   {
+    "title": "LA DISSUASION",
+    "icon": "globe",
+    "txt": "PARAPLUIE NUCLÉAIRE",
+    "sub": "français étendu aux partenaires européens",
+    "s": [
+     "La dissuasion.",
+     "Il veut étendre le parapluie nucléaire français à nos partenaires européens,",
+     "comme une nouvelle architecture de sécurité pour tout le continent."
+    ]
+   },
+   {
+    "title": "TON VOTE EN EUROPE",
+    "icon": "scale",
+    "txt": "MAJORITÉ QUALIFIÉE",
+    "sub": "au lieu de l'unanimité, en politique étrangère et sur les impôts",
+    "s": [
+     "Et la dernière : ton vote en Europe.",
+     "Il veut plus de décisions à la majorité qualifiée, et non plus à l'unanimité, en politique étrangère et sur les impôts.",
+     "Et il parle d'aller vers des États-Unis d'Europe."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "txt": "EMPRUNT COMMUN",
+   "sub": "Les avoirs russes gelés pour l'Ukraine, un emprunt européen commun pour la défense (Toute l'Europe, 8/12 ; LCP, 23/12/2026).",
+   "s": [
+    "Il compte d'abord sur les avoirs russes gelés pour financer l'Ukraine,",
+    "et sur un emprunt européen commun pour la défense du continent."
+   ]
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Attal",
+    "Mélenchon"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-attal-europe",
+  "file": "Si Attal gagne en 2027 - L'Europe",
+  "C": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "source": "Sources : Toute l'Europe (16/12/2026), LCP (23/12/2026)",
+  "hook": [
+   "Si Gabriel Attal gagne en 2027, voilà ce qui change pour l'Europe et pour la guerre en Ukraine.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "L'UKRAINE",
+    "icon": "euro",
+    "txt": "AIDE CONTINUE",
+    "sub": "« Soutenir l'Ukraine, c'est investir pour la France »",
+    "s": [
+     "L'Ukraine.",
+     "Il continuerait de soutenir Kiev : pour lui, c'est investir pour la France.",
+     "Et l'Ukraine pourrait frapper en profondeur en Russie avec les armes livrées."
+    ]
+   },
+   {
+    "title": "LES AVOIRS RUSSES",
+    "icon": "bank",
+    "txt": "SAISIS",
+    "sub": "pour financer l'effort militaire et la reconstruction de l'Ukraine",
+    "s": [
+     "Les avoirs russes.",
+     "Il veut saisir les avoirs russes gelés en Europe,",
+     "pour financer la défense et la reconstruction de l'Ukraine."
+    ]
+   },
+   {
+    "title": "TA PROTECTION",
+    "icon": "shield",
+    "txt": "DÔME DE FER",
+    "sub": "européen contre missiles et drones ; dissuasion française étendue aux partenaires",
+    "s": [
+     "Ta protection.",
+     "Un « dôme de fer européen » contre les missiles et les drones,",
+     "et la dissuasion nucléaire française étendue aux partenaires."
+    ]
+   },
+   {
+    "title": "L'IA",
+    "icon": "chart",
+    "txt": "3 % → 20 %",
+    "sub": "part de l'Europe dans la puissance de calcul mondiale",
+    "s": [
+     "L'intelligence artificielle.",
+     "Il veut porter la part de l'Europe dans la puissance de calcul mondiale de trois à vingt pour cent.",
+     "Et réviser la loi européenne sur l'IA."
+    ]
+   },
+   {
+    "title": "TON ASSIETTE",
+    "icon": "leaf",
+    "txt": "NON AU MERCOSUR",
+    "sub": "et des clauses miroirs dans les accords commerciaux",
+    "s": [
+     "Et la dernière : ton assiette.",
+     "Il dit non à l'accord avec le Mercosur,",
+     "et veut que les produits importés respectent nos règles."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "COMMENT IL PAIE",
+   "txt": "DETTE COMMUNE",
+   "sub": "Emprunts européens communs pour le climat et l'IA ; déficit sous 3 % avant 2032 (Toute l'Europe, 16/12/2026).",
+   "s": [
+    "Des emprunts européens communs pour le climat et l'IA,",
+    "et un déficit sous les trois pour cent avant deux-mille-trente-deux."
+   ]
+  },
+  "outro": {
+   "team": "Team Attal ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Glucksmann",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Attal ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-retailleau-europe",
+  "file": "Si Retailleau gagne en 2027 - L'Europe",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Sources : Toute l'Europe (4/12/2026, mis à jour le 21/12), LCP (23/12/2026)",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change pour l'Europe et pour toi.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "LA CONSTITUTION",
+    "icon": "scale",
+    "txt": "AU-DESSUS",
+    "sub": "du droit européen, sous le contrôle du Conseil constitutionnel",
+    "s": [
+     "La Constitution.",
+     "Le droit européen ne s'appliquerait plus quand il la contredit.",
+     "Mais pas question de quitter l'Union."
+    ]
+   },
+   {
+    "title": "L'UKRAINE",
+    "icon": "euro",
+    "txt": "AIDE MAINTENUE",
+    "sub": "au même niveau, surtout en livraisons de matériel",
+    "s": [
+     "L'Ukraine.",
+     "Il garderait l'aide au même niveau, surtout en matériel.",
+     "Et on négocierait quand Poutine saura qu'il ne peut pas gagner militairement."
+    ]
+   },
+   {
+    "title": "TES AGRICULTEURS",
+    "icon": "leaf",
+    "txt": "NON",
+    "sub": "à un accès plus large des produits agricoles ukrainiens au marché européen",
+    "s": [
+     "Tes agriculteurs.",
+     "Il refuse d'ouvrir plus le marché européen aux produits agricoles ukrainiens,",
+     "et veut les mêmes pesticides autorisés que chez nos voisins."
+    ]
+   },
+   {
+    "title": "L'IMMIGRATION",
+    "icon": "passport",
+    "txt": "≈ 4 MD€",
+    "sub": "par an pour contrôler l'immigration, contre 1,6 milliard aujourd'hui",
+    "s": [
+     "L'immigration.",
+     "Le règlement européen sur les retours appliqué tout de suite,",
+     "et environ quatre milliards par an pour contrôler l'immigration, contre un virgule six."
+    ]
+   },
+   {
+    "title": "TON LOGEMENT",
+    "icon": "house",
+    "txt": "10 ANS",
+    "sub": "de gel des nouvelles normes de construction",
+    "s": [
+     "Et la dernière : ton logement.",
+     "Les nouvelles normes de construction gelées pendant dix ans,",
+     "et aucune règle française plus stricte que celles de l'Union."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Financement de la hausse du budget de l'immigration (environ 4 Md€ par an) non précisé dans les sources consultées (Toute l'Europe, 4/12/2026).",
+   "s": [
+    "La hausse du budget de l'immigration n'a pas de financement précisé,",
+    "dans les sources consultées."
+   ]
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Philippe",
+    "Le Pen",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-philippe-ukraine",
+  "file": "Si Philippe gagne en 2027 - L'Ukraine",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "source": "Sources : Public Sénat (16/11/2026), LCP (23/12/2026), Europe 1 (26/05/2026), Toute l'Europe (16/12/2026)",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour la guerre en Ukraine.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "L'AIDE À L'UKRAINE",
+    "icon": "euro",
+    "txt": "SOUTIEN PLEIN",
+    "sub": "« jusqu'à la paix, et au-delà »",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Son programme promet un soutien plein à l'Ukraine,",
+     "Il dit vouloir rester aux côtés des Ukrainiens jusqu'à la paix, et au-delà."
+    ]
+   },
+   {
+    "title": "LES AVOIRS RUSSES",
+    "icon": "bank",
+    "txt": "SAISIS",
+    "sub": "il soutient la saisie des avoirs russes gelés en Europe",
+    "s": [
+     "Les avoirs russes.",
+     "Il soutient la saisie des avoirs russes gelés en Europe.",
+     "L'Union n'en utilise aujourd'hui que certains revenus."
+    ]
+   },
+   {
+    "title": "L'OTAN",
+    "icon": "globe",
+    "txt": "L'UKRAINE DEDANS",
+    "sub": "l'Alliance atlantique, « sa meilleure garantie de sécurité »",
+    "s": [
+     "L'OTAN.",
+     "Il travaillerait à faire entrer l'Ukraine dans l'Alliance atlantique,",
+     "selon lui sa meilleure garantie de sécurité."
+    ]
+   },
+   {
+    "title": "L'UNION EUROPÉENNE",
+    "icon": "scale",
+    "txt": "ARRIMÉE",
+    "sub": "l'Ukraine a « vocation » à s'arrimer à l'Europe",
+    "s": [
+     "L'Union européenne.",
+     "Pour lui, l'Ukraine a vocation à s'arrimer à l'Europe,",
+     "et sa résistance compte pour la sécurité de la France."
+    ]
+   },
+   {
+    "title": "TA SÉCURITÉ",
+    "icon": "shield",
+    "txt": "TROUPES EUROPÉENNES",
+    "sub": "déployées en Ukraine une fois la paix revenue",
+    "s": [
+     "Et la dernière : ta sécurité.",
+     "Il veut des troupes européennes en Ukraine une fois la paix revenue,",
+     "pour dissuader la Russie de recommencer."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Montant de l'aide et nombre de soldats européens non précisés dans les sources consultées (Public Sénat, 16/11 ; Europe 1, 26/05/2026).",
+   "s": [
+    "Le montant de l'aide n'est pas chiffré,",
+    "ni le nombre de soldats européens, dans les sources consultées."
+   ]
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Mélenchon",
+    "Attal"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-melenchon-ukraine",
+  "file": "Si Melenchon gagne en 2027 - L'Ukraine",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Sources : Public Sénat (16/11/2026), LCP (23/12/2026)",
+  "hook": [
+   "Si Jean-Luc Mélenchon gagne en 2027, voilà ce qui change pour la guerre en Ukraine.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "L'AIDE À L'UKRAINE",
+    "icon": "euro",
+    "txt": "MAINTENUE",
+    "sub": "tant que dure l'agression russe",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Il continuerait d'aider l'Ukraine contre l'invasion russe,",
+     "aussi longtemps que durera l'agression, selon La France insoumise."
+    ]
+   },
+   {
+    "title": "LES SOLDATS",
+    "icon": "shield",
+    "txt": "PAS AU SOL",
+    "sub": "pas de troupes françaises au sol en Ukraine",
+    "s": [
+     "Les soldats.",
+     "Pas de troupes françaises au sol en Ukraine.",
+     "C'est une ligne rouge fixée par son mouvement le neuf novembre."
+    ]
+   },
+   {
+    "title": "LES MISSILES",
+    "icon": "chart",
+    "txt": "PAS DE LONGUE PORTÉE",
+    "sub": "pas de livraison de missiles à longue portée",
+    "s": [
+     "Les missiles.",
+     "Pas de livraison de missiles à longue portée.",
+     "C'est une autre ligne rouge."
+    ]
+   },
+   {
+    "title": "L'UKRAINE DANS L'UE",
+    "icon": "globe",
+    "txt": "NON",
+    "sub": "l'adhésion de l'Ukraine à l'Union européenne est aussi une ligne rouge",
+    "s": [
+     "L'Ukraine dans l'Union européenne.",
+     "C'est non : l'adhésion fait aussi partie de ces lignes rouges.",
+     "Elles figurent dans le même communiqué."
+    ]
+   },
+   {
+    "title": "LA PAIX",
+    "icon": "scale",
+    "txt": "CESSEZ-LE-FEU",
+    "sub": "retrait des troupes russes, garanties de sécurité collective, frontières de l'Ukraine respectées",
+    "s": [
+     "Et la dernière : la paix, et ta sécurité.",
+     "Un cessez-le-feu, le retrait des troupes russes et des garanties de sécurité collective.",
+     "Avec les Écologistes, il défend les frontières de l'Ukraine et une paix acceptée par les Ukrainiens."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON DÉTAILLÉ",
+   "sub": "Montant de l'aide et sanctions contre la Russie non précisés dans les sources consultées (Public Sénat, 16/11 ; LCP, 23/12/2026).",
+   "s": [
+    "Le montant de l'aide n'est pas détaillé,",
+    "ni les sanctions contre la Russie, dans les sources consultées."
+   ]
+  },
+  "outro": {
+   "team": "Team Mélenchon ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Philippe",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Mélenchon ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]
