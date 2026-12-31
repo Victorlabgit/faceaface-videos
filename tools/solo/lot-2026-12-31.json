@@ -1,0 +1,188 @@
+[
+ {
+  "id": "solo-lisnard-sante",
+  "file": "Si Lisnard gagne en 2027 - Ta sante",
+  "C": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "source": "Source : LCP (14/12/2026)",
+  "hook": [
+   "Si David Lisnard gagne en 2027, voilà ce qui change pour ta santé.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON MÉDECIN",
+    "icon": "health",
+    "txt": "LIBRE INSTALLATION",
+    "sub": "des médecins, avec des incitations contre les déserts médicaux",
+    "s": [
+     "Ton médecin.",
+     "Les médecins resteraient libres de s'installer où ils veulent,",
+     "avec des incitations contre les déserts médicaux."
+    ]
+   },
+   {
+    "title": "TON SPÉCIALISTE",
+    "icon": "health",
+    "txt": "ACCÈS DIRECT",
+    "sub": "aux médecins spécialistes",
+    "s": [
+     "Ton spécialiste.",
+     "Il ouvrirait l'accès direct aux spécialistes,",
+     "l'une des mesures listées à son meeting de Lyon, le treize décembre."
+    ]
+   },
+   {
+    "title": "LES ARS",
+    "icon": "bank",
+    "txt": "SUPPRIMÉES",
+    "sub": "les agences régionales de santé",
+    "s": [
+     "Les agences régionales de santé.",
+     "Les ARS seraient supprimées.",
+     "Ce sont elles qui pilotent aujourd'hui la santé dans chaque région."
+    ]
+   },
+   {
+    "title": "TA MUTUELLE SANTÉ",
+    "icon": "euro",
+    "txt": "FIN DE LA DOUBLE GESTION",
+    "sub": "entre la Sécurité sociale et les complémentaires",
+    "s": [
+     "Ta mutuelle.",
+     "Il veut mettre fin à la double gestion,",
+     "entre la Sécurité sociale et les complémentaires santé, comme ta mutuelle."
+    ]
+   },
+   {
+    "title": "TON REMBOURSEMENT",
+    "icon": "family",
+    "txt": "GUICHET UNIQUE",
+    "sub": "au libre choix des assurés",
+    "s": [
+     "Et la dernière : ton remboursement.",
+     "Il veut un guichet unique pour les assurés,",
+     "et ce guichet unique, c'est toi qui le choisirais librement."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Programme officiel pas encore présenté ; coût de ces mesures non détaillé dans la source consultée (LCP, 14/12/2026).",
+   "s": [
+    "Son programme officiel pour la présidentielle n'est pas encore présenté,",
+    "et le coût de ces mesures n'est pas détaillé dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Lisnard ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Glucksmann",
+    "Philippe"
+   ],
+   "s": [
+    "Team Lisnard ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-villepin-energie",
+  "file": "Si Villepin gagne en 2027 - Ton energie",
+  "C": {
+   "name": "Dominique de Villepin",
+   "short": "VILLEPIN",
+   "ini": "DV",
+   "party": "La France humaniste"
+  },
+  "source": "Source : L'Hémicycle (consulté le 31/12/2026)",
+  "hook": [
+   "Si Dominique de Villepin gagne en 2027, voilà ce qui change pour ton énergie.",
+   "Et attends la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "LE NUCLÉAIRE",
+    "icon": "chart",
+    "txt": "6 EPR2",
+    "sub": "nouveaux réacteurs à construire",
+    "s": [
+     "Le nucléaire.",
+     "Il construirait six réacteurs EPR deux.",
+     "C'est le nouveau nucléaire, sur lequel il mise."
+    ]
+   },
+   {
+    "title": "L'ÉOLIEN EN MER",
+    "icon": "leaf",
+    "txt": "INDUSTRIALISÉ",
+    "sub": "l'autre source d'électricité sur laquelle il mise",
+    "s": [
+     "L'éolien en mer.",
+     "Il veut industrialiser l'éolien en mer.",
+     "Avec le nucléaire, c'est l'autre source sur laquelle il mise."
+    ]
+   },
+   {
+    "title": "L'ÉLECTRICITÉ PARTOUT",
+    "icon": "car",
+    "txt": "ÉLECTRIFICATION",
+    "sub": "massive des usages",
+    "s": [
+     "L'électricité partout.",
+     "Il prévoit une électrification massive des usages,",
+     "en clair : faire tourner davantage de choses à l'électricité."
+    ]
+   },
+   {
+    "title": "L'EUROPE",
+    "icon": "globe",
+    "txt": "UNE AGENCE",
+    "sub": "européenne de souveraineté énergétique, régulateurs et réseaux réunis",
+    "s": [
+     "L'Europe.",
+     "Il veut créer une agence européenne de souveraineté énergétique,",
+     "qui réunirait les régulateurs et les gestionnaires de réseaux."
+    ]
+   },
+   {
+    "title": "TA FACTURE D'ÉLECTRICITÉ",
+    "icon": "euro",
+    "txt": "−15 %",
+    "sub": "avec des contrats au coût réel de production et la fin des quasi-taxes",
+    "s": [
+     "Et la dernière : ta facture.",
+     "Des contrats d'électricité au coût réel de production, et la fin des quasi-taxes,",
+     "pour une facture en baisse de quinze pour cent, selon son projet."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût des six EPR2 et de la baisse de 15 % de la facture non détaillé dans la source consultée (L'Hémicycle, consulté le 31/12/2026).",
+   "s": [
+    "Le coût de ces mesures, à commencer par les six EPR deux,",
+    "n'est pas détaillé dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Villepin ou team contre ?",
+   "next": [
+    "Philippe",
+    "Retailleau",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Villepin ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

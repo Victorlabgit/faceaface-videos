@@ -1,0 +1,188 @@
+[
+ {
+  "id": "solo-retailleau-perds",
+  "file": "Si Retailleau gagne en 2027 - Ce que tu perds",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Sources : Entrevue (6/11/2026), Public Sénat (12/10/2026), LCP (23/09/2026)",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, qu'est-ce que tu perds ?",
+   "Et attends la dernière, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES AIDES",
+    "icon": "euro",
+    "txt": "70 % DU SMIC",
+    "sub": "plafond des aides non contributives, par adulte",
+    "s": [
+     "Tes aides.",
+     "Le total des aides non contributives serait plafonné à soixante-dix pour cent du Smic net par adulte,",
+     "pour garder un écart avec les revenus du travail."
+    ]
+   },
+   {
+    "title": "TES 35 HEURES",
+    "icon": "hourglass",
+    "txt": "37 H 30",
+    "sub": "par semaine, à la place du cadre légal des 35 heures",
+    "s": [
+     "Tes trente-cinq heures.",
+     "Le cadre légal passerait à trente-sept heures trente par semaine,",
+     "avec les heures au-delà de trente-cinq heures exonérées de cotisations."
+    ]
+   },
+   {
+    "title": "SI TU PARS À 63 ANS",
+    "icon": "hourglass",
+    "txt": "−7 % PAR AN",
+    "sub": "de décote avant 65 ans, âge du taux plein automatique",
+    "s": [
+     "Si tu pars à soixante-trois ans.",
+     "Ce serait possible, avec une décote de sept pour cent par an,",
+     "et le taux plein serait automatique à soixante-cinq ans."
+    ]
+   },
+   {
+    "title": "SI TU ES FONCTIONNAIRE",
+    "icon": "bank",
+    "txt": "400 000",
+    "sub": "agents publics non remplacés à leur départ en retraite",
+    "s": [
+     "Si tu es fonctionnaire.",
+     "Quatre-cent-mille agents partant à la retraite ne seraient pas remplacés,",
+     "pour vingt-cinq milliards d'euros d'économies, selon son plan."
+    ]
+   },
+   {
+    "title": "TON ARRÊT MALADIE",
+    "icon": "health",
+    "txt": "1 JOUR DE CARENCE",
+    "sub": "d'ordre public dans le privé, « que personne ne pourra racheter »",
+    "s": [
+     "Et la dernière : ton arrêt maladie.",
+     "Dans le privé, il imposerait un jour de carence d'ordre public,",
+     "que personne ne pourrait te rembourser, pas même la prévoyance de ton entreprise."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "POURQUOI",
+   "txt": "≈ 200 MD€",
+   "sub": "Plan de près de 200 Md€ d'économies, dont 96 Md€ sur l'État et 91 Md€ sur la sphère sociale (Public Sénat, 12/10/2026).",
+   "s": [
+    "Pourquoi ? Son plan vise près de deux-cents milliards d'euros d'économies,",
+    "dont quatre-vingt-seize sur l'État et quatre-vingt-onze sur le social."
+   ]
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Le Pen",
+    "Philippe",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-glucksmann-perds",
+  "file": "Si Glucksmann gagne en 2027 - Ce que tu perds",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "source": "Sources : Public Sénat (9/11 et 24/08/2026), CNews (13/12/2026), Les News Eco (15/11/2026)",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, qu'est-ce que tu perds ?",
+   "Et attends la dernière, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "AU-DELÀ DE 100 M€",
+    "icon": "bank",
+    "txt": "5 %",
+    "sub": "des patrimoines de plus de 100 M€, prélevés une seule année",
+    "s": [
+     "Au-delà de cent millions d'euros de patrimoine.",
+     "Cinq pour cent seraient prélevés, pour une seule année :",
+     "cinquante milliards d'euros pour la transition climatique, selon lui."
+    ]
+   },
+   {
+    "title": "TON HÉRITAGE",
+    "icon": "family",
+    "txt": "1 %",
+    "sub": "des plus gros héritages taxés davantage : 15 Md€ selon lui",
+    "s": [
+     "Ton héritage.",
+     "Les un pour cent des plus gros héritages seraient taxés davantage,",
+     "quinze milliards d'euros reversés sur les fiches de paie, selon lui."
+    ]
+   },
+   {
+    "title": "TON LOGEMENT VIDE",
+    "icon": "house",
+    "txt": "TAXÉ PLUS",
+    "sub": "taxation renforcée des logements durablement vacants",
+    "s": [
+     "Ton logement vide.",
+     "S'il reste durablement vacant,",
+     "il serait taxé plus fortement."
+    ]
+   },
+   {
+    "title": "SI TU ES PROPRIÉTAIRE",
+    "icon": "euro",
+    "txt": "LOYERS ENCADRÉS",
+    "sub": "encadrement étendu aux zones tendues",
+    "s": [
+     "Si tu mets un logement en location.",
+     "L'encadrement des loyers serait étendu aux zones tendues,",
+     "là où les prix de location flambent."
+    ]
+   },
+   {
+    "title": "SI TU ES CADRE SUP",
+    "icon": "hourglass",
+    "txt": "PLUS TARD",
+    "sub": "départ à la retraite selon la pénibilité : plus tard pour les cadres supérieurs",
+    "s": [
+     "Et la dernière : si tu es cadre supérieur.",
+     "Dans une grande entreprise ou une grande administration, tu partirais plus tard à la retraite,",
+     "quand les métiers pénibles partiraient plus tôt."
+    ]
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "PAS ENCORE COMPLET",
+   "sub": "Programme logement pas encore complet (CNews, 13/12/2026) ; retraite selon la pénibilité sans détail technique complet (Les News Eco, 15/11/2026).",
+   "s": [
+    "Son programme logement n'est pas encore complet,",
+    "et le détail de sa retraite selon la pénibilité reste à préciser."
+   ]
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Attal",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

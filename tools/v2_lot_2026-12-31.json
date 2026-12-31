@@ -1,0 +1,507 @@
+[
+ {
+  "id": "42-lepen-melenchon-energie",
+  "file": "42 Energie - Le Pen vs Melenchon",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "hook": "Énergie : Le Pen ou Mélenchon ?",
+  "themes": [
+   {
+    "title": "Le nucléaire",
+    "chip": "Nucléaire",
+    "icon": "chart",
+    "s": [
+     "Le nucléaire.",
+     "Le Pen mise d'abord sur le nucléaire : soixante pour cent de nucléaire en deux-mille-cinquante dans son projet.",
+     "Mélenchon arrête le programme des six EPR deux, et ne prolonge aucun réacteur au-delà de soixante ans."
+    ],
+    "L": {
+     "num": 60,
+     "suf": " %",
+     "sub": "de nucléaire<br>en 2050"
+    },
+    "R": {
+     "txt": "Stop EPR2",
+     "sub": "et pas de réacteur<br>au-delà de 60 ans"
+    }
+   },
+   {
+    "title": "Éolien et solaire",
+    "chip": "Renouvelables",
+    "icon": "check",
+    "s": [
+     "L'éolien et le solaire.",
+     "Le Pen arrête le développement de l'éolien et du photovoltaïque en France.",
+     "Mélenchon vise cent pour cent d'énergies renouvelables, au plus tard en deux-mille-soixante."
+    ],
+    "L": {
+     "txt": "Stop",
+     "sub": "éolien et<br>photovoltaïque"
+    },
+    "R": {
+     "num": 100,
+     "suf": " %",
+     "sub": "renouvelables<br>en 2060 au plus tard"
+    }
+   },
+   {
+    "title": "Ta facture",
+    "chip": "Facture",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta facture.",
+     "Le Pen baisse la TVA sur l'électricité et le gaz de vingt à cinq virgule cinq pour cent : environ cent-trente euros de moins par an pour un foyer moyen, selon une simulation du site Les Énergies renouvelables.",
+     "Mélenchon rétablit des tarifs réglementés calculés sur les coûts de production, et rend gratuites les premières quantités d'énergie."
+    ],
+    "L": {
+     "txt": "TVA 5,5 %",
+     "sub": "au lieu de 20 %<br>électricité et gaz"
+    },
+    "R": {
+     "txt": "Tarifs réglementés",
+     "sub": "sur les coûts de production<br>1res quantités gratuites"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, d'abord le nucléaire, l'arrêt de l'éolien et du solaire, et la TVA à cinq virgule cinq pour cent.",
+    "Mélenchon, la sortie progressive du nucléaire, cent pour cent de renouvelables en deux-mille-soixante, et des tarifs réglementés pour tous."
+   ],
+   "L": {
+    "txt": "Nucléaire",
+    "sub": "stop éolien et solaire<br>TVA 5,5 %"
+   },
+   "R": {
+    "txt": "100 % renouvelable",
+    "sub": "stop EPR2<br>tarifs réglementés"
+   }
+  },
+  "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ta facture d'énergie en 2027 ? Ça dépend de qui gagne : Le Pen ou Mélenchon.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "31 décembre 2026",
+  "srcline": "Sources : Les Énergies Renouvelables (19/10 et 10/11/2026), L'Hémicycle (consulté le 31/12/2026).",
+  "profils": [
+   "Marine Le Pen, Rassemblement national.",
+   "Jean-Luc Mélenchon, La France insoumise."
+  ]
+ },
+ {
+  "id": "35-zemmour-attal-budget",
+  "file": "35 Budget - Zemmour vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "EZ",
+   "party": "Reconquête"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Budget : Zemmour ou Attal ?",
+  "themes": [
+   {
+    "title": "Les économies",
+    "chip": "Économies",
+    "icon": "chart",
+    "s": [
+     "Les économies.",
+     "Zemmour veut des économies sur les dépenses publiques, sans total détaillé dans nos sources.",
+     "Attal promet cent-cinquante milliards d'euros d'économies sur le quinquennat, et l'équilibre des comptes publics en deux-mille-trente-sept."
+    ],
+    "L": {
+     "txt": "Non détaillé",
+     "sub": "total des économies<br>dans nos sources"
+    },
+    "R": {
+     "num": 150,
+     "suf": " Md€",
+     "sub": "d'économies sur 5 ans<br>équilibre en 2037"
+    }
+   },
+   {
+    "title": "Les fonctionnaires",
+    "chip": "Fonctionnaires",
+    "icon": "bank",
+    "s": [
+     "Les fonctionnaires.",
+     "Zemmour ne renouvelle pas huit-cent-mille postes, mais garde les enseignants, les militaires, les policiers et les soignants.",
+     "Attal supprime cent-mille postes dans l'État, avec un plan de départs volontaires."
+    ],
+    "L": {
+     "num": 800000,
+     "suf": "",
+     "sub": "postes non renouvelés<br>profs et soignants gardés"
+    },
+    "R": {
+     "num": 100000,
+     "suf": "",
+     "sub": "postes en moins<br>départs volontaires"
+    }
+   },
+   {
+    "title": "Tes impôts",
+    "chip": "Impôts",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : tes impôts.",
+     "Zemmour supprime la CSG sur les revenus du travail. Selon ses calculs, un salarié au SMIC passerait de mille-cinq-cents à mille-sept-cents euros net, pour un coût de quatre-vingt-dix milliards.",
+     "Attal promet qu'aucun impôt n'augmentera pendant cinq ans, et veut continuer à baisser les impôts de production."
+    ],
+    "L": {
+     "txt": "Fin de la CSG",
+     "sub": "d'activité<br>+10 % de revenu selon lui"
+    },
+    "R": {
+     "txt": "Aucune hausse",
+     "sub": "d'impôt pendant<br>le quinquennat"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Zemmour, la fin de la CSG d'activité et huit-cent-mille postes de fonctionnaires non renouvelés.",
+    "Attal, aucune hausse d'impôt, cent-mille postes en moins et cent-cinquante milliards d'économies."
+   ],
+   "L": {
+    "txt": "CSG supprimée",
+    "sub": "800 000 postes<br>non renouvelés"
+   },
+   "R": {
+    "txt": "0 hausse d'impôt",
+    "sub": "100 000 postes en moins<br>150 Md€ d'économies"
+   }
+  },
+  "hq": "TES IMPÔTS EN 2027 ?",
+  "hook2": [
+   "Tes impôts et la dette en 2027 ? Ça dépend de qui gagne : Zemmour ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "31 décembre 2026",
+  "srcline": "Sources : Europe 1 (26/11/2026), franceinfo via Quartz (12/11/2026), programme de Gabriel Attal (consulté le 31/12/2026).",
+  "profils": [
+   "Éric Zemmour, Reconquête.",
+   "Gabriel Attal, Renaissance."
+  ]
+ },
+ {
+  "id": "53-philippe-glucksmann-europe",
+  "file": "53 Europe - Philippe vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique · PS"
+  },
+  "hook": "Ukraine : Philippe ou Glucksmann ?",
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "Aide",
+    "icon": "shield",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Philippe promet un soutien plein à Kiev : pour lui, la France doit prendre toute sa part.",
+     "Glucksmann veut augmenter nettement l'aide militaire et financière sans faire payer le contribuable, en saisissant les avoirs russes gelés en Europe."
+    ],
+    "L": {
+     "txt": "Soutien plein",
+     "sub": "à Kiev<br>selon son programme"
+    },
+    "R": {
+     "txt": "Plus d'aide",
+     "sub": "financée par les<br>avoirs russes gelés"
+    }
+   },
+   {
+    "title": "L'avenir de l'Ukraine",
+    "chip": "OTAN et UE",
+    "icon": "passport",
+    "s": [
+     "L'avenir de l'Ukraine.",
+     "Philippe veut que l'Ukraine entre dans l'OTAN, et l'arrimer solidement à l'Union européenne.",
+     "Glucksmann est favorable à l'entrée de l'Ukraine dans l'Union européenne."
+    ],
+    "L": {
+     "txt": "OTAN",
+     "sub": "l'Ukraine a vocation<br>à y entrer"
+    },
+    "R": {
+     "txt": "UE",
+     "sub": "pour l'entrée<br>de l'Ukraine"
+    }
+   },
+   {
+    "title": "La sécurité de l'Europe",
+    "chip": "Défense",
+    "icon": "bank",
+    "s": [
+     "Et le dernier point : la sécurité de l'Europe.",
+     "Philippe est favorable à des troupes européennes en Ukraine une fois la paix revenue, pour que la Russie ne soit pas tentée de reprendre ses attaques.",
+     "Glucksmann propose un emprunt européen commun de cinq-cents milliards d'euros pour la défense."
+    ],
+    "L": {
+     "txt": "Troupes",
+     "sub": "européennes en Ukraine<br>après la paix"
+    },
+    "R": {
+     "num": 500,
+     "suf": " Md€",
+     "sub": "emprunt européen<br>pour la défense"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, un soutien plein à Kiev, l'Ukraine dans l'OTAN, et des troupes européennes après la paix.",
+    "Glucksmann, plus d'aide, l'Ukraine dans l'Union européenne, et un emprunt européen de cinq-cents milliards pour la défense."
+   ],
+   "L": {
+    "txt": "OTAN",
+    "sub": "soutien plein<br>troupes après la paix"
+   },
+   "R": {
+    "txt": "500 Md€",
+    "sub": "plus d'aide<br>Ukraine dans l'UE"
+   }
+  },
+  "hq": "L'UKRAINE EN 2027 ?",
+  "hook2": [
+   "La guerre en Ukraine en 2027 ? Ça dépend de qui gagne : Philippe ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "31 décembre 2026",
+  "srcline": "Sources : Public Sénat (16/11/2026), LCP (23/12/2026).",
+  "profils": [
+   "Édouard Philippe, Horizons.",
+   "Raphaël Glucksmann, Place publique et PS."
+  ]
+ },
+ {
+  "id": "61-melenchon-philippe-ecole",
+  "file": "61 Ecole - Melenchon vs Philippe",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "EP",
+   "party": "Horizons"
+  },
+  "hook": "École : Mélenchon ou Philippe ?",
+  "themes": [
+   {
+    "title": "Les profs",
+    "chip": "Profs",
+    "icon": "check",
+    "s": [
+     "Les profs.",
+     "Mélenchon recrute cent-soixante-mille enseignants, pour avoir moins d'élèves par classe.",
+     "Philippe augmente de vingt pour cent en moyenne le salaire des enseignants pendant le quinquennat."
+    ],
+    "L": {
+     "num": 160000,
+     "suf": "",
+     "sub": "enseignants<br>recrutés"
+    },
+    "R": {
+     "num": 20,
+     "suf": " %",
+     "sub": "de rémunération<br>moyenne en plus"
+    }
+   },
+   {
+    "title": "La classe",
+    "chip": "Classe",
+    "icon": "clock",
+    "s": [
+     "La classe.",
+     "Mélenchon vise dix-neuf élèves par classe en moyenne à la fin du quinquennat.",
+     "Philippe donne plus d'autonomie aux établissements, qui pourraient adapter leurs emplois du temps, avec en contrepartie des résultats rendus publics."
+    ],
+    "L": {
+     "num": 19,
+     "suf": "",
+     "sub": "élèves par classe<br>en moyenne"
+    },
+    "R": {
+     "txt": "Autonomie",
+     "sub": "des établissements<br>résultats publics"
+    }
+   },
+   {
+    "title": "Toi, parent",
+    "chip": "Parents",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : toi, parent.",
+     "Mélenchon rend la cantine gratuite, comme les manuels, les fournitures et le transport scolaire.",
+     "Philippe crée une amende de responsabilisation scolaire pour certains parents, par exemple d'élèves absentéistes ou violents."
+    ],
+    "L": {
+     "txt": "Gratuit",
+     "sub": "cantine, manuels<br>fournitures, transport"
+    },
+    "R": {
+     "txt": "Amende",
+     "sub": "pour certains parents<br>absentéisme, violences"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, cent-soixante-mille enseignants recrutés, dix-neuf élèves par classe, et l'école vraiment gratuite.",
+    "Philippe, plus vingt pour cent pour les profs, des établissements autonomes, et une amende pour certains parents."
+   ],
+   "L": {
+    "txt": "160 000 profs",
+    "sub": "19 élèves par classe<br>école gratuite"
+   },
+   "R": {
+    "txt": "+20 %",
+    "sub": "autonomie<br>amende pour parents"
+   }
+  },
+  "hq": "L'ÉCOLE DE TES ENFANTS EN 2027 ?",
+  "hook2": [
+   "L'école de tes enfants en 2027 ? Ça dépend de qui gagne : Mélenchon ou Philippe.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "31 décembre 2026",
+  "srcline": "Sources : Public Sénat (31/08/2026), 75 Secondes (28/08/2026), votons-2027.fr (consulté le 31/12/2026).",
+  "profils": [
+   "Jean-Luc Mélenchon, La France insoumise.",
+   "Édouard Philippe, Horizons."
+  ]
+ },
+ {
+  "id": "50-retailleau-attal-europe",
+  "file": "50 Europe - Retailleau vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Europe : Retailleau ou Attal ?",
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "Ukraine",
+    "icon": "shield",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Retailleau maintient l'aide financière et militaire à Kiev au même niveau, pour garder un rapport de force face à la Russie.",
+     "Attal continue de soutenir Kiev, et veut mobiliser les avoirs russes gelés en Europe pour la financer."
+    ],
+    "L": {
+     "txt": "Même niveau",
+     "sub": "d'aide financière<br>et militaire"
+    },
+    "R": {
+     "txt": "Avoirs russes",
+     "sub": "gelés, mobilisés<br>pour Kiev"
+    }
+   },
+   {
+    "title": "Les règles européennes",
+    "chip": "Règles de l'UE",
+    "icon": "bank",
+    "s": [
+     "Les règles européennes.",
+     "Retailleau veut interdire d'appliquer en France les règles et décisions de justice européennes jugées contraires à la Constitution.",
+     "Attal propose un saut fédéral : rapprocher les impôts et les règles sociales, et lancer douze grands projets européens."
+    ],
+    "L": {
+     "txt": "Constitution",
+     "sub": "avant les règles<br>européennes contraires"
+    },
+    "R": {
+     "num": 12,
+     "suf": "",
+     "sub": "projets européens<br>saut fédéral"
+    }
+   },
+   {
+    "title": "Ton assiette",
+    "chip": "Agriculture",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : ton assiette.",
+     "Retailleau refuse l'intégration de l'Ukraine au marché agricole européen, et veut des budgets agricoles nationaux garantis sur sept ans.",
+     "Attal s'oppose à l'accord avec le Mercosur, et veut imposer aux produits importés certaines normes demandées aux agriculteurs européens."
+    ],
+    "L": {
+     "txt": "Non",
+     "sub": "à l'Ukraine dans<br>le marché agricole"
+    },
+    "R": {
+     "txt": "Non",
+     "sub": "au Mercosur<br>clauses miroirs"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Retailleau, l'aide à Kiev au même niveau, la Constitution avant les règles européennes contraires, et non à l'Ukraine dans le marché agricole.",
+    "Attal, les avoirs russes pour Kiev, un saut fédéral européen, et non au Mercosur."
+   ],
+   "L": {
+    "txt": "Constitution",
+    "sub": "aide au même niveau<br>non au marché agricole"
+   },
+   "R": {
+    "txt": "Saut fédéral",
+    "sub": "avoirs russes<br>non au Mercosur"
+   }
+  },
+  "hq": "L'EUROPE EN 2027 ?",
+  "hook2": [
+   "L'Europe et ton assiette en 2027 ? Ça dépend de qui gagne : Retailleau ou Attal.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "31 décembre 2026",
+  "srcline": "Sources : Toute l'Europe (4 et 16/12/2026), Public Sénat (16/11/2026), LCP (23/12/2026).",
+  "profils": [
+   "Bruno Retailleau, Les Républicains.",
+   "Gabriel Attal, Renaissance."
+  ]
+ }
+]
