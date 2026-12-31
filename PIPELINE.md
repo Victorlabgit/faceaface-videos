@@ -45,7 +45,7 @@ Icônes disponibles : hourglass, euro, passport, bank, chart, clock, shield, che
 3. `python3 gen.py <id>` puis contrôle visuel `python3 render2.py <id> 3 20 50` (regarder les images), puis `python3 render2.py <id>`.
 4. Copier les MP4 dans `videos/AAAA-MM-JJ/` (noms sans accents ni espaces), commit + push sur `main`. Lien public : `https://raw.githubusercontent.com/Victorlabgit/faceaface-videos/main/videos/…`.
 5. Mettre à jour le calendrier : statut « Produite », sources, date de publication prévue.
-6. Envoyer le lot à l'utilisateur pour validation (vidéos + sources + légendes). **Ne rien programmer avant son « ok ».**
+6. Validation : depuis le 31/12/2026 (décision du propriétaire), plus de demande de validation lot par lot. Une fois les contrôles faits (sources datées, images dont l'image 0, durée d'au moins 61 s, liens raw en 200), les lignes du lot passent directement en « Validée » (consigne Face à Face du dépôt mon-qg, partie B). Jamais de publication immédiate : la programmation passe par la recharge quotidienne.
 7. Après validation : programmer dans Buffer (organisation 682f7fb2792ca6778c6a2f85, chaîne TikTok mypharmaia 6b1467d58541f09ecb5b3c94), `mode: customScheduled`, `schedulingType: automatic`, `metadata.tiktok.isAiGenerated: true`, aux créneaux 12 h, 17 h, 21 h (Europe/Paris, 3 posts par jour depuis le 6/12/2026). L'offre Buffer gratuite limite à 10 posts programmés : ne pas dépasser. Passer les lignes en « Validée ».
 
 ### Légende type
