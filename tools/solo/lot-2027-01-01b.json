@@ -1,0 +1,381 @@
+[
+ {
+  "id": "solo-melenchon-pouvoir-achat",
+  "file": "Si Melenchon gagne en 2027 - Pouvoir d'achat",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Source : programme de Jean-Luc Mélenchon (melenchon2027.fr), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Jean-Luc Mélenchon gagne en 2027, voilà ce qui change pour ton pouvoir d'achat.",
+   "Et reste jusqu'à la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TES COURSES",
+    "icon": "euro",
+    "sub": "cinq fruits et légumes de saison, et les produits de base encadrés",
+    "s": [
+     "Tes courses.",
+     "Cinq fruits et légumes de saison seraient toujours à prix bloqué,",
+     "et les prix des produits de première nécessité seraient encadrés."
+    ],
+    "txt": "PRIX BLOQUÉS"
+   },
+   {
+    "title": "TON PLEIN",
+    "icon": "pump",
+    "sub": "le carburant compte parmi les produits de première nécessité",
+    "s": [
+     "Ton plein.",
+     "Le carburant fait partie des produits",
+     "dont il veut bloquer et encadrer le prix."
+    ],
+    "txt": "PRIX ENCADRÉ"
+   },
+   {
+    "title": "TA FACTURE",
+    "icon": "house",
+    "sub": "la première tranche d'électricité, de gaz, d'eau et de chaleur",
+    "s": [
+     "Ta facture.",
+     "La première tranche de consommation serait gratuite,",
+     "pour l'électricité, le gaz, l'eau et la chaleur."
+    ],
+    "txt": "GRATUITE"
+   },
+   {
+    "title": "TON LOYER",
+    "icon": "bank",
+    "sub": "le temps d'installer un encadrement partout en France",
+    "s": [
+     "Ton loyer.",
+     "Il serait gelé, le temps de mettre en place",
+     "un encadrement des loyers partout sur le territoire."
+    ],
+    "txt": "GELÉ"
+   },
+   {
+    "title": "TON SALAIRE",
+    "icon": "chart",
+    "sub": "net par mois pour le Smic, et des salaires qui suivent les prix",
+    "s": [
+     "Et la dernière : ton salaire.",
+     "Le Smic passerait tout de suite à mille-sept-cents euros net par mois,",
+     "et les salaires suivraient l'inflation, dans le privé comme dans le public."
+    ],
+    "num": 1700,
+    "suf": " €"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût et calendrier de ces mesures non détaillés dans la source consultée.",
+   "s": [
+    "Le coût et le calendrier de ces mesures",
+    "ne sont pas détaillés dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Mélenchon ou team contre ?",
+   "next": [
+    "Glucksmann",
+    "Retailleau",
+    "Villepin"
+   ],
+   "s": [
+    "Team Mélenchon ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-glucksmann-pouvoir-achat",
+  "file": "Si Glucksmann gagne en 2027 - Pouvoir d'achat",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique"
+  },
+  "source": "Source : programme de Place publique (place-publique.eu), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, voilà ce qui change pour ton pouvoir d'achat.",
+   "Et reste jusqu'à la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "chart",
+    "sub": "net par mois pour le Smic : un brut plus haut, une CSG plus basse",
+    "s": [
+     "Ton salaire.",
+     "Un Smic à mille-sept-cents euros net par mois,",
+     "en augmentant le salaire brut et en baissant la CSG."
+    ],
+    "num": 1700,
+    "suf": " €"
+   },
+   {
+    "title": "TA FICHE DE PAIE",
+    "icon": "bank",
+    "sub": "jusqu'à 4 000 € net par mois, avant impôt",
+    "s": [
+     "Ta fiche de paie.",
+     "La CSG deviendrait progressive jusqu'à quatre-mille euros net par mois,",
+     "c'est-à-dire un taux plus bas pour les petits salaires."
+    ],
+    "txt": "CSG PROGRESSIVE"
+   },
+   {
+    "title": "TES COURSES",
+    "icon": "euro",
+    "sub": "par une autorité européenne des prix alimentaires",
+    "s": [
+     "Tes courses.",
+     "Une autorité européenne contrôlerait les prix de l'alimentation,",
+     "et les ventes à perte seraient interdites."
+    ],
+    "txt": "PRIX CONTRÔLÉS"
+   },
+   {
+    "title": "TON LOYER",
+    "icon": "family",
+    "sub": "dans les zones où le logement manque le plus",
+    "s": [
+     "Ton loyer.",
+     "Les loyers seraient encadrés dans les zones en grande tension,",
+     "et la caution gratuite Visale serait ouverte à plus de locataires."
+    ],
+    "txt": "ENCADRÉ"
+   },
+   {
+    "title": "TA FACTURE",
+    "icon": "house",
+    "sub": "de chèque énergie pour 6 millions de familles, 200 € pour 10 millions d'autres",
+    "s": [
+     "Et la dernière : ta facture d'énergie.",
+     "Un chèque de cinq-cents euros pour six millions de familles,",
+     "et de deux-cents euros pour dix millions de familles des classes moyennes."
+    ],
+    "num": 500,
+    "suf": " €"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût total et calendrier non détaillés dans la source consultée.",
+   "s": [
+    "Le coût total et le calendrier de ces mesures",
+    "ne sont pas détaillés dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Villepin",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-villepin-pouvoir-achat",
+  "file": "Si Villepin gagne en 2027 - Pouvoir d'achat",
+  "C": {
+   "name": "Dominique de Villepin",
+   "short": "VILLEPIN",
+   "ini": "DV",
+   "party": "La France humaniste"
+  },
+  "source": "Sources : programme de Dominique de Villepin (lafrancehumaniste.fr), relevé par votons-2027.fr, consulté le 01/01/2027 ; L'Hémicycle (31/12/2026)",
+  "hook": [
+   "Si Dominique de Villepin gagne en 2027, voilà ce qui change pour ton pouvoir d'achat.",
+   "Et reste jusqu'à la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON SALAIRE",
+    "icon": "chart",
+    "sub": "net de plus par mois en moyenne, à terme, selon son programme",
+    "s": [
+     "Ton salaire.",
+     "Plus de deux-cents milliards d'euros de cotisations passeraient sur la CSG, en dix ans.",
+     "À terme, il annonce deux-cents euros net de plus par mois, en moyenne."
+    ],
+    "num": 200,
+    "suf": " €"
+   },
+   {
+    "title": "TON PLEIN",
+    "icon": "pump",
+    "sub": "sur une carte, selon tes ressources, dans les petites communes",
+    "s": [
+     "Ton plein.",
+     "Une carte de cent euros pour le carburant, distribuée par le maire,",
+     "dans les communes de moins de trois-mille-cinq-cents habitants, selon les ressources."
+    ],
+    "num": 100,
+    "suf": " €"
+   },
+   {
+    "title": "TES TRAJETS",
+    "icon": "globe",
+    "sub": "au kilomètre, entre chaque préfecture et ses sous-préfectures",
+    "s": [
+     "Tes trajets.",
+     "Une liaison tous les jours entre chaque préfecture et ses sous-préfectures,",
+     "avec un prix unique au kilomètre."
+    ],
+    "txt": "PRIX UNIQUE"
+   },
+   {
+    "title": "TA PRIME",
+    "icon": "euro",
+    "sub": "de dividendes, dans les entreprises de plus de 50 salariés",
+    "s": [
+     "Ta prime.",
+     "Dans les entreprises de plus de cinquante salariés,",
+     "deux euros versés aux actionnaires donneraient un euro de participation aux salariés."
+    ],
+    "txt": "1 € POUR 2 €"
+   },
+   {
+    "title": "TA FACTURE",
+    "icon": "house",
+    "sub": "sur l'électricité, selon son projet",
+    "s": [
+     "Et la dernière : ta facture d'électricité.",
+     "Il annonce quinze pour cent de baisse,",
+     "avec la fin de ce qu'il appelle les quasi-taxes."
+    ],
+    "txt": "−15 %"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON PRÉCISÉ",
+   "sub": "Le nouveau taux de la CSG n'est pas donné dans la source consultée.",
+   "s": [
+    "Le nouveau taux de la CSG",
+    "n'est pas donné dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Villepin ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Mélenchon",
+    "Glucksmann"
+   ],
+   "s": [
+    "Team Villepin ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-retailleau-pouvoir-achat",
+  "file": "Si Retailleau gagne en 2027 - Pouvoir d'achat",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Source : programme de Bruno Retailleau (avecretailleau.fr), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change pour ton pouvoir d'achat.",
+   "Et reste jusqu'à la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TA FICHE DE PAIE",
+    "icon": "chart",
+    "sub": "net de plus par an environ, au salaire médian",
+    "s": [
+     "Ta fiche de paie.",
+     "Trente milliards d'euros de cotisations en moins par an, dont la moitié pour les salariés.",
+     "Il annonce environ cinq-cents euros net de plus par an au salaire médian."
+    ],
+    "num": 500,
+    "suf": " €"
+   },
+   {
+    "title": "TES HEURES EN PLUS",
+    "icon": "bank",
+    "sub": "au-delà de 1 623 heures de travail par an",
+    "s": [
+     "Tes heures en plus.",
+     "Au-delà de mille-six-cent-vingt-trois heures par an, plus de cotisations sociales :",
+     "le salarié garde plus de quatre-vingt-dix pour cent du brut."
+    ],
+    "txt": "ZÉRO COTISATION"
+   },
+   {
+    "title": "TES ENFANTS",
+    "icon": "family",
+    "sub": "par mois et par enfant, si tu travailles depuis au moins 5 ans",
+    "s": [
+     "Tes enfants.",
+     "Deux-cent-quarante euros par mois et par enfant, dès le premier, jusqu'à dix-huit ans.",
+     "La condition : travailler depuis au moins cinq ans."
+    ],
+    "num": 240,
+    "suf": " €"
+   },
+   {
+    "title": "TON LOYER",
+    "icon": "euro",
+    "sub": "fixé librement à la signature du bail",
+    "s": [
+     "Ton loyer.",
+     "L'encadrement des loyers serait supprimé :",
+     "le prix serait fixé librement, à la signature du bail."
+    ],
+    "txt": "SANS PLAFOND"
+   },
+   {
+    "title": "TA FACTURE",
+    "icon": "house",
+    "sub": "de facture d'électricité, selon son site",
+    "s": [
+     "Et la dernière : ta facture d'électricité.",
+     "Il promet l'équivalent de deux mois de facture en moins,",
+     "selon son site de campagne."
+    ],
+    "txt": "−2 MOIS"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "197 MD€",
+   "sub": "d'économies visées en 2032 pour réduire le déficit et financer ces baisses",
+   "s": [
+    "Le tout repose sur cent-quatre-vingt-dix-sept milliards d'euros d'économies visées en deux-mille-trente-deux,",
+    "selon son projet."
+   ]
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Villepin",
+    "Glucksmann",
+    "Mélenchon"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]
