@@ -221,34 +221,34 @@
     "icon": "shield",
     "s": [
      "L'aide à l'Ukraine.",
-     "Philippe promet un soutien plein à Kiev, et veut rester aux côtés des Ukrainiens jusqu'à la paix, et au-delà.",
-     "Zemmour veut couper toute forme de soutien à l'Ukraine, et donner la priorité à la diplomatie."
+     "Philippe promet un soutien plein à Kiev : pour lui, la France doit y prendre toute sa part.",
+     "Pour Zemmour, l'Ukraine, ce n'est pas la guerre de la France. Il garderait les livraisons d'armes françaises, au nom de l'industrie nationale."
     ],
     "L": {
      "txt": "Soutien plein",
      "sub": "la France prend<br>toute sa part"
     },
     "R": {
-     "txt": "Plus d'aide",
-     "sub": "fin de toute forme<br>de soutien"
+     "txt": "Armes livrées",
+     "sub": "au nom de<br>l'industrie nationale"
     }
    },
    {
-    "title": "La Russie",
-    "chip": "La Russie",
+    "title": "L'OTAN et l'Europe",
+    "chip": "OTAN et UE",
     "icon": "bank",
     "s": [
-     "La Russie.",
-     "Philippe est favorable à la saisie des avoirs russes gelés en Europe. Aujourd'hui, l'Union n'en utilise que certains revenus.",
-     "Zemmour demande au contraire de lever les sanctions prises contre la Russie, et voit en Zelensky un obstacle à la paix."
+     "L'OTAN et l'Europe.",
+     "Philippe juge que l'Ukraine a vocation à entrer dans l'OTAN, et veut l'arrimer solidement à l'Union européenne.",
+     "Zemmour : le programme européen de son parti, en deux-mille-vingt-quatre, refusait tout nouvel élargissement de l'Union."
     ],
     "L": {
-     "txt": "Saisir",
-     "sub": "les avoirs russes<br>gelés en Europe"
+     "txt": "OTAN : oui",
+     "sub": "et arrimée à<br>l'Union européenne"
     },
     "R": {
-     "txt": "Lever",
-     "sub": "les sanctions<br>contre la Russie"
+     "txt": "UE : non",
+     "sub": "à tout élargissement<br>(programme 2024)"
     }
    },
    {
@@ -257,31 +257,31 @@
     "icon": "check",
     "s": [
      "Et le dernier point : la paix, et ta sécurité.",
-     "Philippe veut l'Ukraine dans l'OTAN, et des troupes européennes sur place une fois la paix revenue.",
-     "Zemmour n'a pas détaillé de plan de paix dans les sources consultées : il s'en tient à la diplomatie."
+     "Philippe est favorable à des troupes européennes en Ukraine une fois la paix revenue, pour que la Russie ne soit pas tentée de reprendre ses attaques.",
+     "Zemmour donne la priorité à la diplomatie. Son plan de paix n'est pas détaillé dans les sources consultées."
     ],
     "L": {
-     "txt": "OTAN",
-     "sub": "et troupes européennes<br>après la paix"
+     "txt": "Troupes",
+     "sub": "européennes, une fois<br>la paix revenue"
     },
     "R": {
-     "txt": "Non détaillé",
-     "sub": "diplomatie<br>d'abord"
+     "txt": "Diplomatie",
+     "sub": "plan non détaillé<br>dans les sources"
     }
    }
   ],
   "recap": {
    "s": [
-    "En résumé : Philippe, un soutien plein, la saisie des avoirs russes et l'Ukraine dans l'OTAN.",
-    "Zemmour, la fin de l'aide, la levée des sanctions et la diplomatie d'abord."
+    "En résumé : Philippe, un soutien plein, et l'Ukraine dans l'OTAN.",
+    "Zemmour, la diplomatie d'abord, et des armes livrées au nom de l'industrie nationale."
    ],
    "L": {
     "txt": "Soutien plein",
-    "sub": "avoirs russes<br>OTAN"
+    "sub": "OTAN et troupes<br>après la paix"
    },
    "R": {
-    "txt": "Fin de l'aide",
-    "sub": "fin des sanctions<br>diplomatie"
+    "txt": "Diplomatie",
+    "sub": "armes livrées pour<br>l'industrie nationale"
    }
   },
   "hq": "L'UKRAINE EN 2027 ?",
@@ -290,7 +290,7 @@
    "Attends le dernier point, il parle de ta sécurité."
   ],
   "asof": "1er janvier 2027",
-  "srcline": "Sources : Public Sénat (16/11/2026), LCP (23/12/2026).",
+  "srcline": "Sources : LCP (23/12/2026), Public Sénat (16/11/2026), programme européen de Reconquête (2024).",
   "profils": [
    "Édouard Philippe, Horizons.",
    "Éric Zemmour, Reconquête."
@@ -458,12 +458,12 @@
     "icon": "euro",
     "s": [
      "Et le dernier point : ton argent pour l'Europe.",
-     "Le Pen baisse la contribution de la France à l'Union de huit virgule neuf milliards d'euros nets.",
+     "Le Pen plafonne la contribution nette de la France à l'Union à cinq milliards d'euros par an.",
      "Attal veut un budget commun, avec un Trésor européen capable d'emprunter."
     ],
     "L": {
-     "txt": "−8,9 Md€",
-     "sub": "nets pour l'Union<br>européenne"
+     "txt": "5 Md€ max",
+     "sub": "nets par an pour<br>l'Union européenne"
     },
     "R": {
      "txt": "Budget commun",
@@ -473,12 +473,12 @@
   ],
   "recap": {
    "s": [
-    "En résumé : Le Pen, la fin de l'aide financière à Kiev et une contribution à l'Europe en baisse.",
+    "En résumé : Le Pen, la fin de l'aide financière à Kiev et une contribution à l'Europe plafonnée.",
     "Attal, un soutien maintenu à l'Ukraine et un budget européen commun."
    ],
    "L": {
     "txt": "Aide arrêtée",
-    "sub": "à Kiev, en 6 mois<br>−8,9 Md€ pour l'UE"
+    "sub": "à Kiev, en 6 mois<br>UE : 5 Md€ par an max"
    },
    "R": {
     "txt": "Aide maintenue",
@@ -491,7 +491,7 @@
    "Attends le dernier point, il parle de ton argent."
   ],
   "asof": "1er janvier 2027",
-  "srcline": "Sources : LCP (23/12/2026), Toute l'Europe (16/12/2026), plan budgétaire de Marine Le Pen (6/10/2026), programme de Gabriel Attal (01/01/2027).",
+  "srcline": "Sources : LCP, Public Sénat, Toute l'Europe (nov. et déc. 2026), plan budgétaire de Marine Le Pen (6/10/2026), programme de Gabriel Attal.",
   "profils": [
    "Marine Le Pen, Rassemblement national.",
    "Gabriel Attal, Renaissance."
@@ -590,7 +590,7 @@
    "Attends le dernier point, il te concerne directement."
   ],
   "asof": "1er janvier 2027",
-  "srcline": "Sources : programme de Gabriel Attal (24/12/2026), LCP (14/12/2026), programme de Place publique relevé par votons-2027.fr (01/01/2027).",
+  "srcline": "Sources : programmes de Gabriel Attal et de Place publique, relevés par votons-2027.fr (01/01/2027).",
   "profils": [
    "Gabriel Attal, Renaissance.",
    "Raphaël Glucksmann, Place publique."
