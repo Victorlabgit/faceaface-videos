@@ -1,0 +1,760 @@
+[
+ {
+  "id": "solo-attal-securite",
+  "file": "Si Attal gagne en 2027 - Ta securite",
+  "C": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "source": "Source : programme de Gabriel Attal (attalpresident.fr), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Gabriel Attal gagne en 2027, voilà ce qui change pour ta sécurité.",
+   "Et reste jusqu'à la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "LES MINEURS",
+    "icon": "scale",
+    "sub": "possible aussi pour les mineurs délinquants",
+    "s": [
+     "Les mineurs délinquants.",
+     "Ils pourraient passer en comparution immédiate,",
+     "c'est-à-dire être jugés juste après leur garde à vue."
+    ],
+    "txt": "JUGÉS TOUT DE SUITE"
+   },
+   {
+    "title": "LE SUIVI DES PEINES",
+    "icon": "bank",
+    "sub": "le juge de l'application des peines",
+    "s": [
+     "Le suivi des peines.",
+     "Il supprime le juge de l'application des peines,",
+     "celui qui décide aujourd'hui des aménagements, comme le bracelet électronique."
+    ],
+    "txt": "JUGE SUPPRIMÉ"
+   },
+   {
+    "title": "LA RÉCIDIVE",
+    "icon": "shield",
+    "sub": "ni aménagement de peine pour les multirécidivistes",
+    "s": [
+     "La récidive.",
+     "Pour les multirécidivistes, plus aucune remise de peine,",
+     "et plus d'aménagement, même en fin de peine."
+    ],
+    "txt": "ZÉRO REMISE"
+   },
+   {
+    "title": "LES PRISONS",
+    "icon": "house",
+    "sub": "pour construire des prisons et des centres de rétention",
+    "s": [
+     "Les prisons.",
+     "Il ferait voter une loi d'urgence",
+     "pour construire des prisons, et des centres de rétention,",
+     "où sont placés les étrangers en attente d'expulsion."
+    ],
+    "txt": "LOI D'URGENCE"
+   },
+   {
+    "title": "TA VILLE",
+    "icon": "family",
+    "sub": "police municipale armée et formée dans chaque commune de plus de 10 000 habitants",
+    "s": [
+     "Et la dernière : ta ville.",
+     "Une police municipale armée et formée,",
+     "dans chaque commune de plus de dix-mille habitants."
+    ],
+    "txt": "POLICE ARMÉE"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût et calendrier de ces mesures non détaillés dans la source consultée.",
+   "s": [
+    "Le coût et le calendrier de ces mesures",
+    "ne sont pas détaillés dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Attal ou team contre ?",
+   "next": [
+    "Lisnard",
+    "Glucksmann",
+    "Philippe"
+   ],
+   "s": [
+    "Team Attal ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-melenchon-sante",
+  "file": "Si Melenchon gagne en 2027 - Ta sante",
+  "C": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "source": "Source : programme de Jean-Luc Mélenchon (melenchon2027.fr), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Jean-Luc Mélenchon gagne en 2027, voilà ce qui change pour ta santé.",
+   "Et reste jusqu'à la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "TON REMBOURSEMENT",
+    "icon": "health",
+    "sub": "de tous les soins prescrits par la Sécu",
+    "s": [
+     "Ton remboursement.",
+     "Tous les soins prescrits par un médecin",
+     "seraient remboursés à cent pour cent par la Sécurité sociale."
+    ],
+    "num": 100,
+    "suf": " %"
+   },
+   {
+    "title": "TON HÔPITAL",
+    "icon": "house",
+    "sub": "l'hôpital ne serait plus payé selon le nombre d'actes",
+    "s": [
+     "Ton hôpital.",
+     "Il ne serait plus payé selon le nombre d'actes,",
+     "mais avec une dotation, selon la population et les journées de soins.",
+     "C'est la fin de la tarification à l'activité, la T2A."
+    ],
+    "txt": "FIN DE LA T2A"
+   },
+   {
+    "title": "TON MÉDECIN",
+    "icon": "family",
+    "sub": "et des guichets uniques pour les soignants",
+    "s": [
+     "Ton médecin.",
+     "L'installation des médecins serait régulée sur le territoire,",
+     "avec des guichets uniques pour aider les soignants."
+    ],
+    "txt": "INSTALLATION RÉGULÉE"
+   },
+   {
+    "title": "TES MÉDICAMENTS",
+    "icon": "leaf",
+    "sub": "production relocalisée, vaccins compris",
+    "s": [
+     "Tes médicaments.",
+     "Il crée un pôle public du médicament,",
+     "pour relocaliser la production, vaccins compris."
+    ],
+    "txt": "PÔLE PUBLIC"
+   },
+   {
+    "title": "TA MUTUELLE",
+    "icon": "euro",
+    "sub": "les complémentaires santé rejoignent la Sécurité sociale",
+    "s": [
+     "Et la dernière : ta mutuelle.",
+     "Les complémentaires santé seraient intégrées à la Sécurité sociale.",
+     "C'est ce qu'il appelle le cent pour cent Sécu."
+    ],
+    "txt": "DANS LA SÉCU"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût et calendrier de ces mesures non détaillés dans la source consultée.",
+   "s": [
+    "Le coût et le calendrier de ces mesures",
+    "ne sont pas détaillés dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Mélenchon ou team contre ?",
+   "next": [
+    "Lisnard",
+    "Philippe",
+    "Attal"
+   ],
+   "s": [
+    "Team Mélenchon ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-retailleau-immigration",
+  "file": "Si Retailleau gagne en 2027 - L'immigration",
+  "C": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "source": "Source : programme de Bruno Retailleau (avecretailleau.fr), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Bruno Retailleau gagne en 2027, voilà ce qui change sur l'immigration.",
+   "Et reste jusqu'à la dernière mesure, c'est la plus chiffrée."
+  ],
+  "mesures": [
+   {
+    "title": "LA NATIONALITÉ",
+    "icon": "passport",
+    "sub": "et 10 ans de vie en France pour la demander",
+    "s": [
+     "La nationalité.",
+     "Le droit du sol serait supprimé.",
+     "Pour devenir français : dix ans de vie en France, un casier vierge et l'autonomie financière."
+    ],
+    "txt": "FIN DU DROIT DU SOL"
+   },
+   {
+    "title": "LES AIDES SOCIALES",
+    "icon": "euro",
+    "sub": "d'attente pour les aides sans cotisation",
+    "s": [
+     "Les aides sociales.",
+     "Un étranger devrait attendre cinq ans",
+     "avant de toucher les aides versées sans cotisation."
+    ],
+    "num": 5,
+    "suf": " ans"
+   },
+   {
+    "title": "L'AIDE MÉDICALE",
+    "icon": "health",
+    "sub": "l'aide médicale d'État, pour les étrangers sans papiers",
+    "s": [
+     "L'aide médicale d'État.",
+     "Elle serait supprimée.",
+     "C'est elle qui couvre aujourd'hui les soins des étrangers sans papiers."
+    ],
+    "txt": "SUPPRIMÉE"
+   },
+   {
+    "title": "LE TRAVAIL",
+    "icon": "chart",
+    "sub": "réservé aux talents et aux saisonniers",
+    "s": [
+     "L'immigration de travail.",
+     "Un système à points, pour les talents et les saisonniers,",
+     "et plus de régularisation par le travail."
+    ],
+    "txt": "SYSTÈME À POINTS"
+   },
+   {
+    "title": "LES RENVOIS",
+    "icon": "shield",
+    "sub": "de rétention possible pour les profils jugés dangereux",
+    "s": [
+     "Et la dernière : les renvois.",
+     "Jusqu'à vingt-quatre mois de rétention pour les profils jugés dangereux,",
+     "et environ quatre milliards d'euros par an contre l'immigration irrégulière, au lieu d'un virgule six."
+    ],
+    "num": 24,
+    "suf": " mois"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Nombre d'entrées visé et économies attendues non détaillés dans la source consultée.",
+   "s": [
+    "Le nombre d'entrées visé et les économies attendues",
+    "ne sont pas détaillés dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Retailleau ou team contre ?",
+   "next": [
+    "Roussel",
+    "Lisnard",
+    "Mélenchon"
+   ],
+   "s": [
+    "Team Retailleau ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-lisnard-securite",
+  "file": "Si Lisnard gagne en 2027 - Ta securite",
+  "C": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "source": "Source : programme de David Lisnard (unenouvelleenergie.fr), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si David Lisnard gagne en 2027, voilà ce qui change pour ta sécurité.",
+   "Et reste jusqu'à la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "LES PEINES",
+    "icon": "scale",
+    "sub": "rétablies pour les récidivistes",
+    "s": [
+     "Les peines.",
+     "Des peines planchers pour les récidivistes,",
+     "et la fin des réductions de peine automatiques."
+    ],
+    "txt": "PEINES PLANCHERS"
+   },
+   {
+    "title": "LE PREMIER DÉLIT",
+    "icon": "bank",
+    "sub": "dès la première infraction",
+    "s": [
+     "Le premier délit.",
+     "Une sanction dès la première infraction,",
+     "et deux fois plus de personnel dans les tribunaux correctionnels."
+    ],
+    "txt": "UNE SANCTION"
+   },
+   {
+    "title": "LES MINEURS",
+    "icon": "family",
+    "sub": "la majorité pénale, au lieu de 18 ans",
+    "s": [
+     "Les mineurs.",
+     "La majorité pénale passerait à seize ans, au lieu de dix-huit.",
+     "Comparution immédiate dès treize ans pour les cas graves, et internats disciplinaires fermés."
+    ],
+    "num": 16,
+    "suf": " ans"
+   },
+   {
+    "title": "LE TRAFIC DE DROGUE",
+    "icon": "shield",
+    "sub": "sous l'autorité du préfet",
+    "s": [
+     "Le trafic de drogue.",
+     "Des cellules spécialisées, sous l'autorité du préfet,",
+     "des saisies plus visibles, et des enquêteurs infiltrés sur les réseaux sociaux."
+    ],
+    "txt": "CELLULES DÉDIÉES"
+   },
+   {
+    "title": "TA VILLE",
+    "icon": "house",
+    "sub": "police municipale armée dans les communes volontaires",
+    "s": [
+     "Et la dernière : ta ville.",
+     "Les communes volontaires pourraient armer leur police municipale,",
+     "qui aurait aussi accès aux fichiers."
+    ],
+    "txt": "POLICE ARMÉE"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût et calendrier de ces mesures non détaillés dans la source consultée.",
+   "s": [
+    "Le coût et le calendrier de ces mesures",
+    "ne sont pas détaillés dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Lisnard ou team contre ?",
+   "next": [
+    "Philippe",
+    "Glucksmann",
+    "Attal"
+   ],
+   "s": [
+    "Team Lisnard ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-roussel-etudes-chiffre",
+  "file": "Si Roussel gagne en 2027 - Tes etudes",
+  "C": {
+   "name": "Fabien Roussel",
+   "short": "ROUSSEL",
+   "ini": "FR",
+   "party": "Parti communiste français"
+  },
+  "source": "Sources : programme de Fabien Roussel (fabienroussel2027.fr), relevé par votons-2027.fr, consulté le 01/01/2027 ; SeLoger (28/09/2026)",
+  "hook": [
+   "Huit-cent-cinquante euros par mois pour chaque étudiant ? Si Fabien Roussel gagne en 2027, voilà ce qui change pour tes études.",
+   "Et reste jusqu'à la dernière mesure."
+  ],
+  "mesures": [
+   {
+    "title": "TON REVENU",
+    "icon": "euro",
+    "sub": "par mois pour tous les étudiants",
+    "s": [
+     "Ton revenu.",
+     "Huit-cent-cinquante euros par mois,",
+     "pour tous les étudiants et toutes les étudiantes."
+    ],
+    "num": 850,
+    "suf": " €"
+   },
+   {
+    "title": "TON REPAS",
+    "icon": "leaf",
+    "sub": "dans tous les établissements scolaires",
+    "s": [
+     "Ton repas.",
+     "Le repas à un euro serait généralisé",
+     "à tous les établissements scolaires."
+    ],
+    "txt": "1 € LE REPAS"
+   },
+   {
+    "title": "PARCOURSUP",
+    "icon": "school",
+    "sub": "et MonMaster aussi",
+    "s": [
+     "Parcoursup.",
+     "Supprimé, comme la plateforme Mon Master.",
+     "À la place, une plateforme publique d'orientation, sans sélection à l'entrée de l'université."
+    ],
+    "txt": "SUPPRIMÉ"
+   },
+   {
+    "title": "TA PLACE",
+    "icon": "house",
+    "sub": "ouvertes dans l'enseignement supérieur public",
+    "s": [
+     "Ta place.",
+     "Trois-cent-mille places supplémentaires",
+     "seraient ouvertes dans l'enseignement supérieur public,",
+     "et cinq-cent-vingt-cinq-mille places en résidence Crous, en cinq ans."
+    ],
+    "txt": "300 000 PLACES"
+   },
+   {
+    "title": "TON MASTER",
+    "icon": "chart",
+    "sub": "pour tout titulaire d'une licence",
+    "s": [
+     "Et la dernière : ton master.",
+     "Avec une licence en poche,",
+     "ton accès au master serait garanti.",
+     "Et avec le bac, tu entrerais dans la filière de ton choix."
+    ],
+    "txt": "GARANTI"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût du revenu étudiant et des places non détaillé dans la source consultée.",
+   "s": [
+    "Le coût du revenu étudiant et des nouvelles places",
+    "n'est pas détaillé dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Roussel ou team contre ?",
+   "next": [
+    "Attal",
+    "Villepin",
+    "Retailleau"
+   ],
+   "s": [
+    "Team Roussel ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-philippe-securite",
+  "file": "Si Philippe gagne en 2027 - Ta securite",
+  "C": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "ÉP",
+   "party": "Horizons"
+  },
+  "source": "Source : programme d'Édouard Philippe (edouardphilippe.fr), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Édouard Philippe gagne en 2027, voilà ce qui change pour ta sécurité.",
+   "Et reste jusqu'à la dernière mesure, celle-là te concerne directement."
+  ],
+  "mesures": [
+   {
+    "title": "LES PEINES",
+    "icon": "scale",
+    "sub": "une peine minimale fixée par la loi",
+    "s": [
+     "Les peines.",
+     "Il rétablit les peines planchers,",
+     "c'est-à-dire une peine minimale fixée par la loi."
+    ],
+    "txt": "PEINES PLANCHERS"
+   },
+   {
+    "title": "LE PREMIER DÉLIT",
+    "icon": "bank",
+    "sub": "dès la première infraction",
+    "s": [
+     "Le premier délit.",
+     "Des peines de prison courtes",
+     "pourraient tomber dès la première infraction."
+    ],
+    "txt": "PRISON COURTE"
+   },
+   {
+    "title": "LE TRAFIC DE DROGUE",
+    "icon": "shield",
+    "sub": "moyens exceptionnels dans les zones les plus touchées",
+    "s": [
+     "Le trafic de drogue.",
+     "Il crée ce qu'il appelle un état d'urgence narco,",
+     "avec des moyens exceptionnels dans les zones les plus touchées."
+    ],
+    "txt": "ÉTAT D'URGENCE"
+   },
+   {
+    "title": "LES ENFANTS",
+    "icon": "family",
+    "sub": "pour poursuivre les crimes commis sur des mineurs",
+    "s": [
+     "La protection des enfants.",
+     "Les crimes commis sur des mineurs",
+     "pourraient être poursuivis sans limite de temps.",
+     "Aujourd'hui, les plus graves se prescrivent trente ans après la majorité de la victime."
+    ],
+    "txt": "SANS LIMITE DE TEMPS"
+   },
+   {
+    "title": "TON SERVICE NATIONAL",
+    "icon": "globe",
+    "sub": "militaire ou civil, avec 250 000 réservistes",
+    "s": [
+     "Et la dernière : ton service national.",
+     "Il redeviendrait obligatoire pour tous, militaire ou civil,",
+     "avec deux-cent-cinquante-mille réservistes.",
+     "Le service militaire obligatoire est suspendu depuis mille-neuf-cent-quatre-vingt-dix-sept."
+    ],
+    "txt": "OBLIGATOIRE"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût et calendrier de ces mesures non détaillés dans la source consultée.",
+   "s": [
+    "Le coût et le calendrier de ces mesures",
+    "ne sont pas détaillés dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Philippe ou team contre ?",
+   "next": [
+    "Mélenchon",
+    "Le Pen",
+    "Lisnard"
+   ],
+   "s": [
+    "Team Philippe ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-villepin-enfants",
+  "file": "Si Villepin gagne en 2027 - Tes enfants",
+  "C": {
+   "name": "Dominique de Villepin",
+   "short": "VILLEPIN",
+   "ini": "DV",
+   "party": "La France humaniste"
+  },
+  "source": "Source : programme de Dominique de Villepin (lafrancehumaniste.fr), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Dominique de Villepin gagne en 2027, voilà ce qui change pour tes enfants.",
+   "Et reste jusqu'à la dernière mesure."
+  ],
+  "mesures": [
+   {
+    "title": "SON ÉCOLE",
+    "icon": "school",
+    "sub": "de dépense par élève en dix ans",
+    "s": [
+     "Son école.",
+     "Environ vingt pour cent de dépense en plus par élève, en dix ans,",
+     "et un budget de l'éducation protégé jusqu'au retour à l'équilibre des comptes publics."
+    ],
+    "txt": "+20 %"
+   },
+   {
+    "title": "SA CRÈCHE",
+    "icon": "house",
+    "sub": "de la petite enfance, avec des places planifiées",
+    "s": [
+     "Sa crèche.",
+     "Un service public de la petite enfance, qui planifie les places,",
+     "et des assistantes maternelles mieux payées et mieux formées."
+    ],
+    "txt": "SERVICE PUBLIC"
+   },
+   {
+    "title": "SON PÉRISCOLAIRE",
+    "icon": "family",
+    "sub": "avec des enfants de moins de 12 ans",
+    "s": [
+     "Son périscolaire.",
+     "Jamais un seul adulte avec des enfants de moins de douze ans,",
+     "et le casier judiciaire de tout le personnel vérifié."
+    ],
+    "txt": "JAMAIS 1 SEUL ADULTE"
+   },
+   {
+    "title": "SON HANDICAP",
+    "icon": "health",
+    "sub": "un enseignant référent formé dans chaque école",
+    "s": [
+     "S'il est en situation de handicap.",
+     "Un enseignant référent formé dans chaque école,",
+     "et des accompagnants calés sur la journée de classe."
+    ],
+    "txt": "1 RÉFÉRENT"
+   },
+   {
+    "title": "TA FILLE",
+    "icon": "chart",
+    "sub": "de femmes dans les nouvelles formations d'ingénieur et du numérique en 2035",
+    "s": [
+     "Et la dernière : ta fille.",
+     "D'ici deux-mille-trente-cinq, il vise la moitié de femmes",
+     "dans les nouvelles formations d'ingénieur et du numérique."
+    ],
+    "num": 50,
+    "suf": " %"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Coût de ces mesures non détaillé dans la source consultée.",
+   "s": [
+    "Le coût de ces mesures, année par année,",
+    "n'est pas détaillé dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Villepin ou team contre ?",
+   "next": [
+    "Attal",
+    "Roussel",
+    "Le Pen"
+   ],
+   "s": [
+    "Team Villepin ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ },
+ {
+  "id": "solo-glucksmann-securite",
+  "file": "Si Glucksmann gagne en 2027 - Ta securite",
+  "C": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique"
+  },
+  "source": "Source : programme de Place publique (place-publique.eu), relevé par votons-2027.fr, consulté le 01/01/2027",
+  "hook": [
+   "Si Raphaël Glucksmann gagne en 2027, voilà ce qui change pour ta sécurité.",
+   "Et reste jusqu'à la dernière mesure."
+  ],
+  "mesures": [
+   {
+    "title": "LE TRAFIC DE DROGUE",
+    "icon": "shield",
+    "sub": "pour remonter les réseaux",
+    "s": [
+     "Le trafic de drogue.",
+     "Il crée un service national de renseignement criminel,",
+     "avec plus d'enquêteurs spécialisés.",
+     "Et une convention citoyenne débattrait de la politique des drogues."
+    ],
+    "txt": "UN SERVICE NATIONAL"
+   },
+   {
+    "title": "L'ARGENT SALE",
+    "icon": "euro",
+    "sub": "financier, plus un office national anti-blanchiment",
+    "s": [
+     "L'argent du trafic.",
+     "Tracfin, le service qui le traque, serait renforcé,",
+     "avec un office national contre le blanchiment,",
+     "et un parquet financier à l'échelle européenne."
+    ],
+    "txt": "PARQUET EUROPÉEN"
+   },
+   {
+    "title": "LES PETITS DÉLITS",
+    "icon": "scale",
+    "sub": "travaux d'intérêt général et sanctions pédagogiques",
+    "s": [
+     "Les petits délits.",
+     "Ils seraient traités sur place, par la médiation,",
+     "des travaux d'intérêt général et des sanctions pédagogiques."
+    ],
+    "txt": "MÉDIATION"
+   },
+   {
+    "title": "LE TERRORISME",
+    "icon": "bank",
+    "sub": "pour les djihadistes rapatriés",
+    "s": [
+     "Le terrorisme.",
+     "Les djihadistes rapatriés seraient jugés en France,",
+     "avec une nouvelle stratégie contre la radicalisation."
+    ],
+    "txt": "JUGÉS EN FRANCE"
+   },
+   {
+    "title": "TON QUARTIER",
+    "icon": "house",
+    "sub": "recréée, pour la prévention et la médiation",
+    "s": [
+     "Et la dernière : ton quartier.",
+     "Une police de proximité serait recréée, avec des agents ancrés localement,",
+     "tournés vers la prévention et la médiation."
+    ],
+    "txt": "POLICE DE PROXIMITÉ"
+   }
+  ],
+  "proof": {
+   "title": "CE QUI RESTE À PRÉCISER",
+   "txt": "NON CHIFFRÉ",
+   "sub": "Effectifs, coût et calendrier non détaillés dans la source consultée.",
+   "s": [
+    "Les effectifs, le coût et le calendrier",
+    "ne sont pas détaillés dans la source consultée."
+   ]
+  },
+  "outro": {
+   "team": "Team Glucksmann ou team contre ?",
+   "next": [
+    "Retailleau",
+    "Lisnard",
+    "Zemmour"
+   ],
+   "s": [
+    "Team Glucksmann ou team contre ? Dis-le en commentaire.",
+    "Le prochain, tu veux qui ?"
+   ]
+  }
+ }
+]

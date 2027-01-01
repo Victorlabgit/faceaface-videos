@@ -1,0 +1,897 @@
+[
+ {
+  "id": "78-villepin-roussel-energie",
+  "file": "78 Energie - Villepin vs Roussel",
+  "label": "POINT",
+  "L": {
+   "name": "Dominique de Villepin",
+   "short": "VILLEPIN",
+   "ini": "DV",
+   "party": "La France humaniste"
+  },
+  "R": {
+   "name": "Fabien Roussel",
+   "short": "ROUSSEL",
+   "ini": "FR",
+   "party": "Parti communiste"
+  },
+  "hook": "Énergie : Villepin ou Roussel ?",
+  "themes": [
+   {
+    "title": "Le nucléaire",
+    "chip": "Nucléaire",
+    "icon": "chart",
+    "s": [
+     "Le nucléaire.",
+     "Villepin construirait six réacteurs EPR deux, et miserait aussi sur l'éolien en mer, à l'échelle industrielle.",
+     "Roussel prévoit vingt EPR deux et douze petits réacteurs d'ici deux-mille-cinquante, avec autant de renouvelables."
+    ],
+    "L": {
+     "txt": "6 EPR2",
+     "sub": "et l'éolien<br>en mer"
+    },
+    "R": {
+     "txt": "20 EPR2",
+     "sub": "et 12 petits réacteurs<br>d'ici 2050"
+    }
+   },
+   {
+    "title": "Le prix du courant",
+    "chip": "Prix",
+    "icon": "bank",
+    "s": [
+     "Le prix du courant.",
+     "Villepin veut des contrats d'électricité au coût réel de production, et une agence européenne de l'énergie.",
+     "Roussel sort la France du marché européen de l'électricité, pour fixer les prix selon ses propres coûts."
+    ],
+    "L": {
+     "txt": "Coût réel",
+     "sub": "de production,<br>par contrat"
+    },
+    "R": {
+     "txt": "Hors marché",
+     "sub": "européen de<br>l'électricité"
+    }
+   },
+   {
+    "title": "Ta facture",
+    "chip": "Facture",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta facture.",
+     "Villepin annonce quinze pour cent de baisse sur l'électricité, avec la fin de ce qu'il appelle les quasi-taxes.",
+     "Roussel promet trente pour cent de baisse sur le gaz et l'électricité, avec moins de TVA."
+    ],
+    "L": {
+     "txt": "−15 %",
+     "sub": "sur l'électricité,<br>selon son projet"
+    },
+    "R": {
+     "txt": "−30 %",
+     "sub": "sur le gaz et<br>l'électricité"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Villepin, six EPR deux, l'éolien en mer, et moins quinze pour cent sur l'électricité.",
+    "Roussel, vingt EPR deux, la sortie du marché européen, et moins trente pour cent sur le gaz et l'électricité."
+   ],
+   "L": {
+    "txt": "6 EPR2",
+    "sub": "éolien en mer<br>−15 %"
+   },
+   "R": {
+    "txt": "20 EPR2",
+    "sub": "hors marché européen<br>−30 %"
+   }
+  },
+  "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ta facture d'énergie en 2027 ? Ça dépend de qui gagne : Villepin ou Roussel.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : L'Hémicycle (consulté le 31/12/2026), site de campagne de Fabien Roussel (24/12/2026).",
+  "profils": [
+   "Dominique de Villepin, La France humaniste.",
+   "Fabien Roussel, Parti communiste."
+  ]
+ },
+ {
+  "id": "44-glucksmann-retailleau-energie",
+  "file": "44 Energie - Glucksmann vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Énergie : Glucksmann ou Retailleau ?",
+  "themes": [
+   {
+    "title": "Le nucléaire",
+    "chip": "Nucléaire",
+    "icon": "chart",
+    "s": [
+     "Le nucléaire.",
+     "Glucksmann le garde, dans un plan de deux-cents milliards d'euros d'investissements publics sur le quinquennat.",
+     "Retailleau prolonge les centrales jusqu'à quatre-vingts ans, et ajoute huit EPR deux aux six premiers."
+    ],
+    "L": {
+     "txt": "Gardé",
+     "sub": "plan de 200 Md€<br>sur 5 ans"
+    },
+    "R": {
+     "txt": "80 ans",
+     "sub": "pour les centrales<br>et 8 EPR2 de plus"
+    }
+   },
+   {
+    "title": "Éolien et solaire",
+    "chip": "Renouvelables",
+    "icon": "check",
+    "s": [
+     "L'éolien et le solaire.",
+     "Glucksmann veut plus que doubler la production d'énergie renouvelable d'ici deux-mille-trente-cinq.",
+     "Retailleau arrête de les subventionner, et stoppe les nouveaux appels d'offres pour l'éolien comme pour le solaire."
+    ],
+    "L": {
+     "txt": "× 2",
+     "sub": "d'énergie renouvelable<br>d'ici 2035"
+    },
+    "R": {
+     "txt": "Stop",
+     "sub": "subventions et<br>appels d'offres"
+    }
+   },
+   {
+    "title": "Ta facture",
+    "chip": "Facture",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta facture.",
+     "Glucksmann verse un chèque énergie de cinq-cents euros à six millions de familles, et de deux-cents euros à dix millions d'autres.",
+     "Retailleau promet l'équivalent de deux mois de facture d'électricité en moins, selon son site, notamment en la sortant des certificats d'économies d'énergie."
+    ],
+    "L": {
+     "txt": "500 €",
+     "sub": "pour 6 M de familles<br>200 € pour 10 M"
+    },
+    "R": {
+     "txt": "−2 mois",
+     "sub": "de facture<br>d'électricité"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Glucksmann, deux fois plus de renouvelables et un chèque énergie.",
+    "Retailleau, le nucléaire d'abord, et la fin des aides à l'éolien et au solaire."
+   ],
+   "L": {
+    "txt": "Renouvelables",
+    "sub": "× 2 en 2035<br>chèque énergie"
+   },
+   "R": {
+    "txt": "Nucléaire",
+    "sub": "stop subventions<br>éolien et solaire"
+   }
+  },
+  "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ta facture d'énergie en 2027 ? Ça dépend de qui gagne : Glucksmann ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : Les Énergies Renouvelables et L'Info Durable avec l'AFP (10/11/2026), site de Bruno Retailleau (24/12/2026).",
+  "profils": [
+   "Raphaël Glucksmann, Place publique.",
+   "Bruno Retailleau, Les Républicains."
+  ]
+ },
+ {
+  "id": "49-philippe-zemmour-ukraine",
+  "file": "49 Ukraine - Philippe vs Zemmour",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "ÉP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Éric Zemmour",
+   "short": "ZEMMOUR",
+   "ini": "ÉZ",
+   "party": "Reconquête"
+  },
+  "hook": "Ukraine : Philippe ou Zemmour ?",
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "L'aide",
+    "icon": "shield",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Philippe promet un soutien plein à Kiev, et veut rester aux côtés des Ukrainiens jusqu'à la paix, et au-delà.",
+     "Zemmour veut couper toute forme de soutien à l'Ukraine, et donner la priorité à la diplomatie."
+    ],
+    "L": {
+     "txt": "Soutien plein",
+     "sub": "la France prend<br>toute sa part"
+    },
+    "R": {
+     "txt": "Plus d'aide",
+     "sub": "fin de toute forme<br>de soutien"
+    }
+   },
+   {
+    "title": "La Russie",
+    "chip": "La Russie",
+    "icon": "bank",
+    "s": [
+     "La Russie.",
+     "Philippe est favorable à la saisie des avoirs russes gelés en Europe. Aujourd'hui, l'Union n'en utilise que certains revenus.",
+     "Zemmour demande au contraire de lever les sanctions prises contre la Russie, et voit en Zelensky un obstacle à la paix."
+    ],
+    "L": {
+     "txt": "Saisir",
+     "sub": "les avoirs russes<br>gelés en Europe"
+    },
+    "R": {
+     "txt": "Lever",
+     "sub": "les sanctions<br>contre la Russie"
+    }
+   },
+   {
+    "title": "La paix",
+    "chip": "La paix",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : la paix, et ta sécurité.",
+     "Philippe veut l'Ukraine dans l'OTAN, et des troupes européennes sur place une fois la paix revenue.",
+     "Zemmour n'a pas détaillé de plan de paix dans les sources consultées : il s'en tient à la diplomatie."
+    ],
+    "L": {
+     "txt": "OTAN",
+     "sub": "et troupes européennes<br>après la paix"
+    },
+    "R": {
+     "txt": "Non détaillé",
+     "sub": "diplomatie<br>d'abord"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, un soutien plein, la saisie des avoirs russes et l'Ukraine dans l'OTAN.",
+    "Zemmour, la fin de l'aide, la levée des sanctions et la diplomatie d'abord."
+   ],
+   "L": {
+    "txt": "Soutien plein",
+    "sub": "avoirs russes<br>OTAN"
+   },
+   "R": {
+    "txt": "Fin de l'aide",
+    "sub": "fin des sanctions<br>diplomatie"
+   }
+  },
+  "hq": "L'UKRAINE EN 2027 ?",
+  "hook2": [
+   "L'Ukraine en 2027 ? La position de la France dépend de qui gagne : Philippe ou Zemmour.",
+   "Attends le dernier point, il parle de ta sécurité."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : Public Sénat (16/11/2026), LCP (23/12/2026).",
+  "profils": [
+   "Édouard Philippe, Horizons.",
+   "Éric Zemmour, Reconquête."
+  ]
+ },
+ {
+  "id": "79-philippe-roussel-retraites",
+  "file": "79 Retraites - Philippe vs Roussel",
+  "label": "POINT",
+  "L": {
+   "name": "Édouard Philippe",
+   "short": "PHILIPPE",
+   "ini": "ÉP",
+   "party": "Horizons"
+  },
+  "R": {
+   "name": "Fabien Roussel",
+   "short": "ROUSSEL",
+   "ini": "FR",
+   "party": "Parti communiste"
+  },
+  "hook": "Retraites : Philippe ou Roussel ?",
+  "themes": [
+   {
+    "title": "L'âge de départ",
+    "chip": "L'âge",
+    "icon": "hourglass",
+    "s": [
+     "L'âge de départ.",
+     "Philippe vise soixante-cinq ans, en moins de dix ans, avec des départs plus tôt pour les métiers pénibles.",
+     "Roussel abroge la réforme de deux-mille-vingt-trois, celle des soixante-quatre ans, et revient à soixante ans."
+    ],
+    "L": {
+     "num": 65,
+     "suf": " ans",
+     "sub": "en moins<br>de dix ans"
+    },
+    "R": {
+     "num": 60,
+     "suf": " ans",
+     "sub": "réforme de 2023<br>abrogée"
+    }
+   },
+   {
+    "title": "Le taux plein",
+    "chip": "Taux plein",
+    "icon": "clock",
+    "s": [
+     "Le taux plein.",
+     "Philippe demande quarante-cinq années de cotisation, deux de plus que le cadre actuel.",
+     "Roussel promet une retraite à taux plein dès soixante ans, cinq ans avant l'âge visé par Philippe."
+    ],
+    "L": {
+     "num": 45,
+     "suf": " ans",
+     "sub": "de cotisation"
+    },
+    "R": {
+     "txt": "Dès 60 ans",
+     "sub": "la retraite<br>à taux plein"
+    }
+   },
+   {
+    "title": "Ta pension",
+    "chip": "Ta pension",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta pension.",
+     "Philippe crée un fonds collectif de capitalisation obligatoire, et l'État met cinq-cents euros sur ton épargne retraite à ton premier contrat de travail.",
+     "Avec Roussel, plus de gel des pensions : la tienne augmente au même rythme que les prix, pour suivre le coût de la vie."
+    ],
+    "L": {
+     "txt": "500 €",
+     "sub": "de l'État à ton<br>premier contrat"
+    },
+    "R": {
+     "txt": "Sans gel",
+     "sub": "la pension suit<br>les prix"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Philippe, soixante-cinq ans, quarante-cinq ans de cotisation et une part de capitalisation.",
+    "Roussel, soixante ans à taux plein, et des pensions qui suivent les prix."
+   ],
+   "L": {
+    "txt": "65 ans",
+    "sub": "45 ans de cotisation<br>capitalisation"
+   },
+   "R": {
+    "txt": "60 ans",
+    "sub": "taux plein<br>indexée sur les prix"
+   }
+  },
+  "hq": "TA RETRAITE EN 2027 ?",
+  "hook2": [
+   "Ta retraite en 2027 ? Cinq ans d'écart, selon qui gagne : Philippe ou Roussel.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : Public Sénat (30/09/2026), France Transactions (17/11/2026), programmes des deux candidats relevés par votons-2027.fr (01/01/2027).",
+  "profils": [
+   "Édouard Philippe, Horizons.",
+   "Fabien Roussel, Parti communiste."
+  ]
+ },
+ {
+  "id": "52-lepen-attal-ukraine",
+  "file": "52 Ukraine et Europe - Le Pen vs Attal",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "hook": "Ukraine et Europe : Le Pen ou Attal ?",
+  "themes": [
+   {
+    "title": "L'aide financière",
+    "chip": "L'aide",
+    "icon": "bank",
+    "s": [
+     "L'aide financière à l'Ukraine.",
+     "Le Pen l'arrête dans les six mois : pour elle, la France n'a plus les moyens d'aider l'Ukraine.",
+     "Attal la maintient : pour lui, c'est investir pour la France. Et il veut la financer avec les avoirs russes gelés."
+    ],
+    "L": {
+     "txt": "Arrêtée",
+     "sub": "dans les 6 mois"
+    },
+    "R": {
+     "txt": "Maintenue",
+     "sub": "avec les avoirs russes<br>gelés en Europe"
+    }
+   },
+   {
+    "title": "Les armes",
+    "chip": "Les armes",
+    "icon": "shield",
+    "s": [
+     "Les armes.",
+     "Le Pen ne garde qu'une aide matérielle ou humanitaire ponctuelle, comme la formation de soldats, et propose une conférence de paix à Paris.",
+     "Attal accepte que l'Ukraine frappe en profondeur en Russie avec les armes livrées, et veut un dôme de fer européen contre les missiles."
+    ],
+    "L": {
+     "txt": "Ponctuelle",
+     "sub": "matériel, humanitaire,<br>formation"
+    },
+    "R": {
+     "txt": "En profondeur",
+     "sub": "frappes possibles<br>en Russie"
+    }
+   },
+   {
+    "title": "Ton argent pour l'Europe",
+    "chip": "Ton argent",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ton argent pour l'Europe.",
+     "Le Pen baisse la contribution de la France à l'Union de huit virgule neuf milliards d'euros nets.",
+     "Attal veut un budget commun, avec un Trésor européen capable d'emprunter."
+    ],
+    "L": {
+     "txt": "−8,9 Md€",
+     "sub": "nets pour l'Union<br>européenne"
+    },
+    "R": {
+     "txt": "Budget commun",
+     "sub": "et un Trésor européen<br>qui emprunte"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, la fin de l'aide financière à Kiev et une contribution à l'Europe en baisse.",
+    "Attal, un soutien maintenu à l'Ukraine et un budget européen commun."
+   ],
+   "L": {
+    "txt": "Aide arrêtée",
+    "sub": "à Kiev, en 6 mois<br>−8,9 Md€ pour l'UE"
+   },
+   "R": {
+    "txt": "Aide maintenue",
+    "sub": "avoirs russes<br>budget commun"
+   }
+  },
+  "hq": "L'UKRAINE ET L'EUROPE EN 2027 ?",
+  "hook2": [
+   "L'Ukraine et l'Europe en 2027 ? Ça dépend de qui gagne : Le Pen ou Attal.",
+   "Attends le dernier point, il parle de ton argent."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : LCP (23/12/2026), Toute l'Europe (16/12/2026), plan budgétaire de Marine Le Pen (6/10/2026), programme de Gabriel Attal (01/01/2027).",
+  "profils": [
+   "Marine Le Pen, Rassemblement national.",
+   "Gabriel Attal, Renaissance."
+  ]
+ },
+ {
+  "id": "80-attal-glucksmann-sante",
+  "file": "80 Sante - Attal vs Glucksmann",
+  "label": "POINT",
+  "L": {
+   "name": "Gabriel Attal",
+   "short": "ATTAL",
+   "ini": "GA",
+   "party": "Renaissance"
+  },
+  "R": {
+   "name": "Raphaël Glucksmann",
+   "short": "GLUCKSMANN",
+   "ini": "RG",
+   "party": "Place publique"
+  },
+  "hook": "Santé : Attal ou Glucksmann ?",
+  "themes": [
+   {
+    "title": "Le financement",
+    "chip": "L'argent",
+    "icon": "bank",
+    "s": [
+     "L'argent de la santé.",
+     "Attal fixe pour cinq ans les règles de financement des soins et de la prévention, dans une loi de programmation.",
+     "Glucksmann supprime la tarification à l'activité à l'hôpital, pour un financement global sur plusieurs années."
+    ],
+    "L": {
+     "txt": "Loi sur 5 ans",
+     "sub": "pour la santé et<br>la prévention"
+    },
+    "R": {
+     "txt": "Fin de la T2A",
+     "sub": "financement global<br>à l'hôpital"
+    }
+   },
+   {
+    "title": "Les soignants",
+    "chip": "Soignants",
+    "icon": "check",
+    "s": [
+     "Les soignants.",
+     "Attal prévoit plus de vingt-mille assistants médicaux : cinq millions de rendez-vous en plus, selon lui.",
+     "Glucksmann veut mieux les payer, améliorer leurs conditions de travail, et recentrer leur mission sur le soin."
+    ],
+    "L": {
+     "txt": "20 000",
+     "sub": "assistants médicaux"
+    },
+    "R": {
+     "txt": "Mieux payés",
+     "sub": "et recentrés<br>sur le soin"
+    }
+   },
+   {
+    "title": "Ton rendez-vous",
+    "chip": "Ton rendez-vous",
+    "icon": "clock",
+    "s": [
+     "Et le dernier point : ton rendez-vous.",
+     "Attal promet une réponse médicale sous quarante-huit heures pour les soins non urgents, et une sanction si tu rates ton rendez-vous.",
+     "Glucksmann mise sur des projets de santé locaux, construits avec les soignants, les élus et les patients."
+    ],
+    "L": {
+     "txt": "48 h",
+     "sub": "pour une réponse<br>médicale"
+    },
+    "R": {
+     "txt": "Projets locaux",
+     "sub": "avec soignants, élus<br>et patients"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Attal, une loi sur cinq ans, vingt-mille assistants médicaux et une réponse en quarante-huit heures.",
+    "Glucksmann, la fin de la tarification à l'activité, des soignants mieux payés et des projets de santé locaux."
+   ],
+   "L": {
+    "txt": "48 h",
+    "sub": "20 000 assistants<br>loi sur 5 ans"
+   },
+   "R": {
+    "txt": "Fin de la T2A",
+    "sub": "soignants mieux payés<br>projets locaux"
+   }
+  },
+  "hq": "TA SANTÉ EN 2027 ?",
+  "hook2": [
+   "Ta santé en 2027 ? Ça dépend de qui gagne : Attal ou Glucksmann.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : programme de Gabriel Attal (24/12/2026), LCP (14/12/2026), programme de Place publique relevé par votons-2027.fr (01/01/2027).",
+  "profils": [
+   "Gabriel Attal, Renaissance.",
+   "Raphaël Glucksmann, Place publique."
+  ]
+ },
+ {
+  "id": "91-lepen-melenchon-ukraine",
+  "file": "91 Ukraine - Le Pen vs Melenchon",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "hook": "Ukraine : Le Pen ou Mélenchon ?",
+  "themes": [
+   {
+    "title": "L'aide à l'Ukraine",
+    "chip": "L'aide",
+    "icon": "shield",
+    "s": [
+     "L'aide à l'Ukraine.",
+     "Le Pen arrête l'aide financière dans les six mois, et ne garde qu'une aide ponctuelle, comme la formation de soldats.",
+     "Mélenchon continue d'aider l'Ukraine tant que dure l'agression russe, mais sans soldats ni missiles à longue portée."
+    ],
+    "L": {
+     "txt": "Arrêtée",
+     "sub": "l'aide financière,<br>en 6 mois"
+    },
+    "R": {
+     "txt": "Maintenue",
+     "sub": "sans soldats ni<br>longue portée"
+    }
+   },
+   {
+    "title": "L'OTAN et l'Union",
+    "chip": "OTAN et UE",
+    "icon": "bank",
+    "s": [
+     "L'OTAN et l'Union européenne.",
+     "Le Pen s'oppose à l'entrée de l'Ukraine dans l'OTAN, l'alliance militaire.",
+     "Mélenchon s'oppose à son entrée dans l'Union européenne : c'est l'une des lignes rouges de son mouvement."
+    ],
+    "L": {
+     "txt": "Non",
+     "sub": "à l'Ukraine<br>dans l'OTAN"
+    },
+    "R": {
+     "txt": "Non",
+     "sub": "à l'Ukraine dans<br>l'Union européenne"
+    }
+   },
+   {
+    "title": "La paix",
+    "chip": "La paix",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : la paix.",
+     "Le Pen propose une conférence de paix à Paris : pour elle, la France n'a plus les moyens d'aider l'Ukraine.",
+     "Mélenchon demande un cessez-le-feu, le retrait des troupes russes et une paix acceptée par les Ukrainiens, avec des garanties de sécurité."
+    ],
+    "L": {
+     "txt": "À Paris",
+     "sub": "une conférence<br>de paix"
+    },
+    "R": {
+     "txt": "Cessez-le-feu",
+     "sub": "et retrait des<br>troupes russes"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, la fin de l'aide financière, non à l'OTAN et une conférence de paix à Paris.",
+    "Mélenchon, une aide maintenue avec des lignes rouges, non à l'Union, et le retrait des troupes russes."
+   ],
+   "L": {
+    "txt": "Fin de l'aide",
+    "sub": "non à l'OTAN<br>conférence à Paris"
+   },
+   "R": {
+    "txt": "Aide limitée",
+    "sub": "non à l'UE<br>retrait russe"
+   }
+  },
+  "hq": "L'UKRAINE EN 2027 ?",
+  "hook2": [
+   "L'Ukraine en 2027 ? La position de la France dépend de qui gagne : Le Pen ou Mélenchon.",
+   "Attends le dernier point : la paix."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : LCP (23/12/2026), Public Sénat (16/11/2026).",
+  "profils": [
+   "Marine Le Pen, Rassemblement national.",
+   "Jean-Luc Mélenchon, La France insoumise."
+  ]
+ },
+ {
+  "id": "81-melenchon-lisnard-securite",
+  "file": "81 Securite - Melenchon vs Lisnard",
+  "label": "POINT",
+  "L": {
+   "name": "Jean-Luc Mélenchon",
+   "short": "MÉLENCHON",
+   "ini": "JLM",
+   "party": "La France insoumise"
+  },
+  "R": {
+   "name": "David Lisnard",
+   "short": "LISNARD",
+   "ini": "DL",
+   "party": "Nouvelle Énergie"
+  },
+  "hook": "Sécurité : Mélenchon ou Lisnard ?",
+  "themes": [
+   {
+    "title": "La police",
+    "chip": "La police",
+    "icon": "shield",
+    "s": [
+     "La police.",
+     "Mélenchon rétablit la police de proximité, démantèle la BAC et la BRAV-M, et remplace l'IGPN par une autorité indépendante.",
+     "Lisnard permet aux communes volontaires d'armer leur police municipale, avec un accès aux fichiers et plus de verbalisation."
+    ],
+    "L": {
+     "txt": "Proximité",
+     "sub": "fin de la BAC<br>et de la BRAV-M"
+    },
+    "R": {
+     "txt": "Armée",
+     "sub": "la police municipale,<br>si la commune veut"
+    }
+   },
+   {
+    "title": "La prison",
+    "chip": "La prison",
+    "icon": "bank",
+    "s": [
+     "La prison.",
+     "Mélenchon veut réguler la surpopulation des prisons, et donner des moyens à la réinsertion.",
+     "Lisnard rétablit les peines planchers pour les récidivistes, et supprime les réductions de peine automatiques."
+    ],
+    "L": {
+     "txt": "Réguler",
+     "sub": "la surpopulation,<br>et réinsérer"
+    },
+    "R": {
+     "txt": "Peines planchers",
+     "sub": "pour les<br>récidivistes"
+    }
+   },
+   {
+    "title": "Dans ta rue",
+    "chip": "Ta rue",
+    "icon": "check",
+    "s": [
+     "Et le dernier point : dans ta rue.",
+     "Mélenchon interdit les tasers, les LBD et les grenades de désencerclement à la police.",
+     "Lisnard veut une sanction dès la première infraction, et la majorité pénale à seize ans."
+    ],
+    "L": {
+     "txt": "Interdits",
+     "sub": "tasers, LBD,<br>grenades"
+    },
+    "R": {
+     "txt": "Sanction",
+     "sub": "dès la première<br>infraction"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Mélenchon, une police de proximité, sans LBD, et une régulation des prisons.",
+    "Lisnard, une police municipale armée, et des peines planchers pour les récidivistes."
+   ],
+   "L": {
+    "txt": "Proximité",
+    "sub": "prisons régulées<br>LBD interdits"
+   },
+   "R": {
+    "txt": "Peines planchers",
+    "sub": "police municipale armée<br>sanction au 1er délit"
+   }
+  },
+  "hq": "TA SÉCURITÉ EN 2027 ?",
+  "hook2": [
+   "Ta sécurité en 2027 ? Ça dépend de qui gagne : Mélenchon ou Lisnard.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : programmes des deux candidats (melenchon2027.fr, unenouvelleenergie.fr) relevés par votons-2027.fr (01/01/2027).",
+  "profils": [
+   "Jean-Luc Mélenchon, La France insoumise.",
+   "David Lisnard, Nouvelle Énergie."
+  ]
+ },
+ {
+  "id": "92-lepen-retailleau-energie",
+  "file": "92 Energie - Le Pen vs Retailleau",
+  "label": "POINT",
+  "L": {
+   "name": "Marine Le Pen",
+   "short": "LE PEN",
+   "ini": "MLP",
+   "party": "Rassemblement national"
+  },
+  "R": {
+   "name": "Bruno Retailleau",
+   "short": "RETAILLEAU",
+   "ini": "BR",
+   "party": "Les Républicains"
+  },
+  "hook": "Énergie : Le Pen ou Retailleau ?",
+  "themes": [
+   {
+    "title": "Le nucléaire",
+    "chip": "Nucléaire",
+    "icon": "chart",
+    "s": [
+     "Le nucléaire.",
+     "Le Pen veut de nouveaux réacteurs, et soixante pour cent de nucléaire en deux-mille-cinquante.",
+     "Retailleau prolonge les centrales jusqu'à quatre-vingts ans, et confirme huit EPR deux de plus, après les six premiers."
+    ],
+    "L": {
+     "num": 60,
+     "suf": " %",
+     "sub": "de nucléaire<br>en 2050"
+    },
+    "R": {
+     "txt": "80 ans",
+     "sub": "pour les centrales<br>et 8 EPR2 de plus"
+    }
+   },
+   {
+    "title": "Éolien et solaire",
+    "chip": "Éolien, solaire",
+    "icon": "check",
+    "s": [
+     "L'éolien et le solaire.",
+     "Le Pen arrête leur développement en France, et supprime leurs tarifs de rachat.",
+     "Retailleau arrête de les subventionner, et stoppe les nouveaux appels d'offres pour l'éolien comme pour le solaire."
+    ],
+    "L": {
+     "txt": "Arrêt",
+     "sub": "et fin des tarifs<br>de rachat"
+    },
+    "R": {
+     "txt": "Arrêt",
+     "sub": "des subventions et<br>appels d'offres"
+    }
+   },
+   {
+    "title": "Ta facture",
+    "chip": "Facture",
+    "icon": "euro",
+    "s": [
+     "Et le dernier point : ta facture.",
+     "Le Pen baisse la TVA à cinq virgule cinq pour cent : environ cent-trente euros de moins par an pour un foyer moyen, selon une simulation.",
+     "Retailleau promet l'équivalent de deux mois de facture d'électricité en moins, selon son site, notamment en la sortant des certificats d'économies d'énergie."
+    ],
+    "L": {
+     "txt": "TVA 5,5 %",
+     "sub": "au lieu de 20 %<br>≈ 130 € par an"
+    },
+    "R": {
+     "txt": "−2 mois",
+     "sub": "de facture<br>d'électricité"
+    }
+   }
+  ],
+  "recap": {
+   "s": [
+    "En résumé : Le Pen, soixante pour cent de nucléaire et la TVA à cinq virgule cinq pour cent.",
+    "Retailleau, des centrales prolongées et deux mois de facture en moins."
+   ],
+   "L": {
+    "txt": "60 % nucléaire",
+    "sub": "TVA 5,5 %"
+   },
+   "R": {
+    "txt": "80 ans",
+    "sub": "centrales prolongées<br>−2 mois de facture"
+   }
+  },
+  "hq": "TA FACTURE D'ÉNERGIE EN 2027 ?",
+  "hook2": [
+   "Ta facture d'énergie en 2027 ? Ça dépend de qui gagne : Le Pen ou Retailleau.",
+   "Attends le dernier point, il te concerne directement."
+  ],
+  "asof": "1er janvier 2027",
+  "srcline": "Sources : Les Énergies Renouvelables (19/10/2026), site de Bruno Retailleau (24/12/2026), L'Hémicycle (23/12/2026).",
+  "profils": [
+   "Marine Le Pen, Rassemblement national.",
+   "Bruno Retailleau, Les Républicains."
+  ]
+ }
+]
